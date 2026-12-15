@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/client-Ck89t4sB.js","assets/client-CRpwMjvW.js","assets/rolldown-runtime-CNC7AqOf.js","assets/react-Augu_vA3.js","assets/react-C8md04RF.js","assets/copy-v2-DNc3YmKF.js","assets/copy-v2-DnTj1DxG.js","assets/facts-BbsfPfBq.js","assets/Konfigurator-DrOEw6UF.js","assets/jsx-runtime-CTknu7_t.js","assets/useIsNarrow-CuGbisuw.js","assets/setup-B9sl1unS.js","assets/vb-icon-3PjX1Xkl.js","assets/preload-helper-CPjzs9IV.js","assets/Konfigurator-DZltMisx.css","assets/KampagnenSwitcher-DFJY0e4D.js","assets/setup-BNZ5SOON.js","assets/zeichen-CidfNPu5.js"])))=>i.map(i=>d[i]);
-import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./preload-helper-CPjzs9IV.js";import{n,r}from"./kontakt-vdBKCWla.js";import{r as i}from"./brand-game-ButSa_rG.js";import{a,i as o,n as s,o as c,p as l,r as u,t as d}from"./vb-texte-1zn-5buT.js";import{t as f}from"./vb-handy-DqmkXlaR.js";/* empty css                 */var p=`<span class="b2b-motiv vb-ablauf__pfeil" data-motiv="pfeil-kurz" data-faktor="1" aria-hidden="true"></span>`,m=s.titel,h=(e,t=document)=>t.querySelector(e),g=(e,t=document)=>[...t.querySelectorAll(e)],_=(e,t)=>`<span class="b2b-motiv ${t}" data-motiv="${e}" data-faktor="1" aria-hidden="true"></span>`,v=e=>e.length?`<dl class="vb-zahlen">${e.map(e=>`<div><dt>${e.dt}</dt><dd>${e.vor?`<span class="vb-kmp-vor">${e.vor}</span>`:``}${e.dd}</dd></div>`).join(``)}</dl>`:``,y=(e,t=``)=>`<div class="vb-vergleich ${t}" role="table" aria-label="${e.spalten.join(` und `)} im Vergleich">
+import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./preload-helper-CPjzs9IV.js";import{n,r}from"./kontakt-vdBKCWla.js";import{r as i}from"./brand-game-ButSa_rG.js";import{a,i as o,n as s,o as c,p as l,r as u,t as d}from"./vb-texte-BTFxbIqK.js";import{t as f}from"./vb-handy-BEbGTPGh.js";/* empty css                 */var p=`<span class="b2b-motiv vb-ablauf__pfeil" data-motiv="pfeil-kurz" data-faktor="1" aria-hidden="true"></span>`,m=s.titel,h=(e,t=document)=>t.querySelector(e),g=(e,t=document)=>[...t.querySelectorAll(e)],_=(e,t)=>`<span class="b2b-motiv ${t}" data-motiv="${e}" data-faktor="1" aria-hidden="true"></span>`,v=e=>e.length?`<dl class="vb-zahlen">${e.map(e=>`<div><dt>${e.dt}</dt><dd>${e.vor?`<span class="vb-kmp-vor">${e.vor}</span>`:``}${e.dd}</dd></div>`).join(``)}</dl>`:``,y=(e,t=``)=>`<div class="vb-vergleich ${t}" role="table" aria-label="${e.spalten.join(` und `)} im Vergleich">
         <div class="vb-vergleich__zeile vb-vergleich__kopf" role="row"><span role="columnheader"></span>${e.spalten.map(e=>`<span role="columnheader">${e}</span>`).join(``)}</div>
         ${e.zeilen.map(([e,t,n])=>`<div class="vb-vergleich__zeile" role="row"><span role="rowheader">${e}</span><span role="cell">${t}</span><span role="cell">${n}</span></div>`).join(``)}
       </div>`,b=(e,t)=>`<article class="vb-karte vb-kmp-paket" aria-labelledby="vb-kmp-p-${e.id}">
@@ -7,7 +7,7 @@ import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./preload-helpe
         <p class="vb-kmp-paket__preis"><b>${e.preis.replace(` `,`&nbsp;`)}</b> <span>${e.preisZusatz}</span></p>
         <ul class="vb-haken vb-kmp-paket__liste">${e.punkte.map(e=>`<li>${_(`haken`,`vb-haken__zeichen`)}<span>${e}</span></li>`).join(``)}</ul>
         ${e.gesamt?`<p class="vb-kmp-paket__gesamt">${e.gesamt}</p>`:``}
-        <div class="vb-kmp-paket__neu"><p class="vb-kmp-paket__neu-titel"><span class="mg2-preis" data-preis="inklusive">${t}</span></p><p>${e.neu}</p></div>
+        ${e.neu?`<div class="vb-kmp-paket__neu"><p class="vb-kmp-paket__neu-titel"><span class="mg2-preis" data-preis="inklusive">${t}</span></p><p>${e.neu}</p></div>`:``}
         <p class="vb-kmp-paket__fuss">${e.fuss}</p>
       </article>`,x=`<span class="b2b-motiv mg2-bonus__pfeil" data-motiv="pfeil-kurz" data-dreh="90" data-faktor="1" aria-hidden="true"></span>`,S=null,C=matchMedia(`(prefers-reduced-motion: reduce)`),w=null,T=null;function E(e){T={art:e,setup:!0},w&&(w.artSetzen(e),T.art=null)}function D(){!T?.setup||!S||(T=null,setTimeout(()=>S?.container.querySelector(`.vb-kmp-setup`)?.scrollIntoView({block:`start`}),80))}async function O(e,t){let n=s.experience,r=s.pakete,i=s.launch;e.classList.add(`vb-blatt`,`vb-kampagnen`),e.innerHTML=`
     <div class="vb-kmp__oben">
@@ -39,25 +39,25 @@ import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./preload-helpe
       </div>
     </section>
 
-    <section class="vb-teil" aria-labelledby="vb-kmp-pvgl-h">
+    ${s.paketvergleich?`<section class="vb-teil" aria-labelledby="vb-kmp-pvgl-h">
       <h3 class="vb-h3" id="vb-kmp-pvgl-h">${s.paketvergleich.h3}</h3>
       ${y(s.paketvergleich,`vb-kmp-pvgl`)}
-    </section>
+    </section>`:``}
 
     <div class="vb-teil vb-kmp-switch" data-vb-switch></div>
 
     <section class="vb-kmp-format" data-format="experience" aria-labelledby="vb-kmp-exp-h">
       <h3 class="vb-h3" id="vb-kmp-exp-h">${n.h3}</h3>
-      <p class="vb-satz">${n.satz}</p>
+      ${n.satz?`<p class="vb-satz">${n.satz}</p>`:``}
       <ol class="vb-ablauf vb-kmp-ablauf" aria-label="${n.ablaufAria}">
-        ${n.ablauf.map((e,t)=>`<li class="vb-ablauf__schritt">${_(e.motiv,`vb-ablauf__motiv`)}<div><h4>${e.t}</h4><p>${e.x}</p></div>${t<n.ablauf.length-1?p:``}</li>`).join(``)}
+        ${n.ablauf.map((e,t)=>`<li class="vb-ablauf__schritt">${_(e.motiv,`vb-ablauf__motiv`)}<div><h4>${e.t}</h4>${e.x?`<p>${e.x}</p>`:``}</div>${t<n.ablauf.length-1?p:``}</li>`).join(``)}
       </ol>
       <button type="button" class="b2b-weiter vb-weiter" data-vb-blatt="${n.auswertung.blatt}"><span>${n.auswertung.text}</span></button>
     </section>
 
     <section class="vb-kmp-format" data-format="tournament" aria-labelledby="vb-kmp-bg-h" hidden>
       <h3 class="vb-h3" id="vb-kmp-bg-h">${s.brandGame.h3}</h3>
-      <p class="vb-satz">${s.brandGame.satz}</p>
+      ${s.brandGame.satz?`<p class="vb-satz">${s.brandGame.satz}</p>`:``}
       <figure class="vb-kmp-game">
         <div class="vb-kmp-game__geraet" data-vb-geraet></div>
         <figcaption class="vb-fein">${s.brandGame.zeile}</figcaption>

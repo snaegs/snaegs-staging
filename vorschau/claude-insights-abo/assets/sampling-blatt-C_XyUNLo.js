@@ -1,4 +1,4 @@
-import{s as e}from"./vb-texte-1zn-5buT.js";/* empty css                 */var t=e.titel,n=(e,t=document)=>t.querySelector(e),r=(e,t=document)=>[...t.querySelectorAll(e)],i=(e,t,n=``)=>`<span class="b2b-motiv ${t}" data-motiv="${e}" data-faktor="1" ${n} aria-hidden="true"></span>`;function a(){let t=e.weg.stationen.map((e,t)=>`<li class="vb-weg__station" data-station="${t+1}">
+import{s as e}from"./vb-texte-BTFxbIqK.js";/* empty css                 */var t=e.titel,n=(e,t=document)=>t.querySelector(e),r=(e,t=document)=>[...t.querySelectorAll(e)],i=(e,t,n=``)=>`<span class="b2b-motiv ${t}" data-motiv="${e}" data-faktor="1" ${n} aria-hidden="true"></span>`;function a(){let t=e.weg.stationen.map((e,t)=>`<li class="vb-weg__station" data-station="${t+1}">
         ${e.motive?`<span class="vb-weg__boxen" aria-hidden="true">${e.motive.map(e=>i(e,`vb-weg__bild vb-weg__bild--box`)).join(``)}</span>`:i(e.motiv,`vb-weg__bild`)}
         <b>${e.titel}</b><span>${e.zeile}</span>
       </li>`).join(``);return`<figure class="vb-weg" data-vb-weg aria-label="${e.weg.aria}">
@@ -23,11 +23,11 @@ import{s as e}from"./vb-texte-1zn-5buT.js";/* empty css                 */var t=
       <header class="vb-kopf">
         <p class="vb-kicker">${e.kicker}</p>
         <h2 class="b2b-blatt__h2">${e.h2}</h2>
-        <p class="b2b-blatt__lead">${e.lead}</p>
+        ${e.lead?`<p class="b2b-blatt__lead">${e.lead}</p>`:``}
       </header>
       <div class="vb-smp-weg">
         ${a()}
-        <p class="vb-smp-weg__satz"><b>${e.weg.h3}</b> ${e.weg.nutzen}</p>
+        <p class="vb-smp-weg__satz"><b>${e.weg.h3}</b>${e.weg.nutzen?` ${e.weg.nutzen}`:``}</p>
       </div>
     </div>
 
@@ -44,7 +44,7 @@ import{s as e}from"./vb-texte-1zn-5buT.js";/* empty css                 */var t=
 
     <section class="vb-teil" aria-labelledby="vb-smp-bed-h">
       <h3 class="vb-h3" id="vb-smp-bed-h">${e.bedingungen.h3}</h3>
-      <ul class="vb-bedingungen">${e.bedingungen.punkte.map(e=>`<li>${i(e.motiv,`vb-bedingungen__motiv`)}<div><b>${e.t}</b><p>${e.x}</p></div></li>`).join(``)}</ul>
+      <ul class="vb-bedingungen">${e.bedingungen.punkte.map(e=>`<li>${i(e.motiv,`vb-bedingungen__motiv`)}<div><b>${e.t}</b>${e.x?`<p>${e.x}</p>`:``}</div></li>`).join(``)}</ul>
       <p class="vb-abgrenzung">${e.abgrenzung} <button type="button" class="b2b-weiter" data-vb-blatt="kampagnen"><span>${e.abgrenzungLink}</span></button></p>
     </section>
 
