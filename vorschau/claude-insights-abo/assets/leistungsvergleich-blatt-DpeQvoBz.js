@@ -1,0 +1,1 @@
+var e=`Marktvergleich`,t={h2:`Klassische Marktforschung und SNÄGS im&nbsp;Vergleich.`};function n(e){let n=document.querySelector(`[data-pp-ablage] [data-pp-vergleich]`)??document.querySelector(`[data-pp-vergleich]`);e.classList.add(`pp-blatt`),e.innerHTML=`<h2 class="plakat b2b-blatt__h2">${t.h2}</h2>`,n&&e.append(n)}export{n as rendere,e as titel};
