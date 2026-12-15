@@ -1,1 +1,0 @@
-import{i as e,n as t,r as n,t as r}from"./spiel-Dzt9I916.js";export{r as FOLGE_NIEDERLAGE,t as SPIEL_FOLGE,n as simuliereSpiel,e as spielReaktionen};
