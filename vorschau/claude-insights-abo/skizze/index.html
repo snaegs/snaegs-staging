@@ -11,187 +11,150 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--tief);color:var(--tinte);font:400 15px/1.45 "TikTok Sans",system-ui,sans-serif}
 .seite{max-width:430px;margin:0 auto;background:var(--papier)}
-section{position:relative;padding:44px 20px 40px;border-bottom:1.5px dashed #c9c7bf}
-.tag{display:flex;gap:8px;align-items:center;margin-bottom:14px;font:600 11px/1 "TikTok Sans";letter-spacing:.08em;text-transform:uppercase;color:var(--neben)}
-.tag b{color:var(--tinte)}
-.pill{border:1.5px solid var(--gold);color:#8a6300;border-radius:99px;padding:3px 8px;letter-spacing:.04em}
-h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.05}
-h1{font-size:38px;margin:10px 0 12px}
-h2{font-size:28px;margin-bottom:10px}
-.klein{font-size:13px;color:var(--neben)}
-.marke{font-weight:700;font-size:14px}
-.kicker{font-weight:600;font-size:16px;color:var(--grafit);margin-top:14px}
-.satz{font-size:17px;margin-bottom:16px}
+section{padding:48px 20px 44px;border-bottom:1.5px dashed #c9c7bf}
+h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.04}
+h1{font-size:42px;margin-bottom:12px}
+h2{font-size:30px;margin-bottom:10px}
+.unter{font-size:17px;color:var(--grafit);margin-bottom:22px}
 .platz{border:1.8px dashed var(--grafit);border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;
   font:600 11px/1.3 "TikTok Sans";letter-spacing:.06em;text-transform:uppercase;color:var(--neben);padding:12px;background:rgba(25,29,22,.025)}
-.cta{display:block;white-space:nowrap;width:100%;background:var(--tinte);color:var(--papier);border-radius:12px;padding:16px;text-align:center;font-weight:700;font-size:16px;margin-top:16px}
-.zweit{display:block;white-space:nowrap;width:100%;border:1.8px solid var(--tinte);border-radius:12px;padding:12px;text-align:center;font-weight:600;margin-top:10px}
-.mikro{text-align:center;font-size:13px;margin-top:8px;color:var(--grafit)}
-.vertrauen{text-align:center;font-size:12px;margin-top:12px;color:var(--neben);letter-spacing:.02em}
-/* Hero-Bild */
-.bild{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:auto auto;gap:8px;border:1.8px dashed var(--grafit);border-radius:16px;padding:10px;position:relative;margin-top:4px}
-.art{border:1.5px solid var(--tinte);border-radius:10px;background:#fff;padding:8px;font-size:11px;line-height:1.25}
-.art .lbl{font-weight:800;font-size:11px;display:block}
-.art .sub{color:var(--neben);font-size:10px}
+.cta{display:block;width:100%;white-space:nowrap;background:var(--tinte);color:var(--papier);border-radius:12px;padding:16px;text-align:center;font-weight:700;font-size:16px;margin-top:22px}
+.zweit{display:block;width:100%;white-space:nowrap;border:1.8px solid var(--tinte);border-radius:12px;padding:12px;text-align:center;font-weight:600;margin-top:10px}
+.kopf{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1.5px dashed #c9c7bf;font-weight:800;font-size:18px}
+.kopf i{width:26px;height:14px;border-top:2.5px solid var(--tinte);border-bottom:2.5px solid var(--tinte)}
+/* Hero-Bild: echte Produkt-Artefakte als Platzhalter */
+.bild{position:relative;display:grid;grid-template-columns:1.55fr 1fr;gap:8px;border:1.8px dashed var(--grafit);border-radius:16px;padding:10px}
+.art{border:1.5px solid var(--tinte);border-radius:10px;background:#fff;padding:9px;font-size:11px;line-height:1.25}
+.art b{display:block;font-size:11px}
 .dash{grid-row:span 2}
-.dash svg{display:block;width:100%;height:70px;margin:6px 0 4px}
-.leit{font-weight:800;font-size:22px;letter-spacing:-.02em}
-.klaegs{position:absolute;right:-10px;top:-24px;width:54px;height:54px;border-radius:50%;border:1.8px dashed var(--tinte);background:var(--papier);
+.dash svg{display:block;width:100%;height:78px;margin:8px 0 6px}
+.leit{font-weight:800;font-size:24px;letter-spacing:-.02em}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.chips span{border:1.3px solid var(--tinte);border-radius:99px;padding:2px 7px;font-size:10px}
+.sterne{margin-top:6px;font-size:10px;color:var(--neben)}
+.shop{margin-top:6px;background:var(--tief);border-radius:6px;padding:4px 6px;text-align:center;font-weight:700;font-size:10px}
+.klaegs{position:absolute;right:-10px;top:-24px;width:56px;height:56px;border-radius:50%;border:1.8px dashed var(--tinte);background:var(--papier);
   display:flex;align-items:center;justify-content:center;font:700 10px "TikTok Sans";transform:rotate(-8deg)}
-.notiz{font:italic 500 12px/1.35 "TikTok Sans";color:#8a6300;margin-top:10px}
 /* KPI */
 .nacht{background:var(--nacht);color:var(--papier);border-bottom:none}
-.nacht .tag{color:#a7a59d}.nacht .tag b{color:var(--papier)}
-.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 16px}
+.nacht .unter{color:#b9b7ae}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .kpi{border:1.5px solid #3a3d35;border-radius:12px;padding:12px}
-.kpi .z{font-weight:800;font-size:30px;letter-spacing:-.03em;color:var(--gold);line-height:1}
-.kpi p{font-size:12.5px;line-height:1.3;margin-top:6px}
+.kpi .z{font-weight:800;font-size:32px;letter-spacing:-.03em;color:var(--gold);line-height:1}
+.kpi p{font-size:13px;line-height:1.28;margin-top:7px;font-weight:600}
 .kpi small{display:block;font-size:10px;color:#8d8b83;margin-top:6px}
-.bruecke{font-weight:700;font-size:17px}
 /* Sonstiges */
-.zwei{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
-.treppe{display:flex;align-items:flex-end;gap:6px;margin:16px 0 8px;height:150px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.treppe{display:flex;align-items:flex-end;gap:6px;margin-bottom:10px;height:150px}
 .stufe{flex:1;border:1.5px solid var(--tinte);border-radius:8px 8px 0 0;background:#fff;padding:6px 4px;text-align:center;font-size:10.5px;line-height:1.2}
 .stufe b{display:block;font-size:13px}
 .stufe.frei{background:var(--tinte);color:var(--papier)}
-.liste{list-style:none;margin-top:12px}
-.liste li{padding:10px 0;border-top:1px solid #d9d7cf;font-weight:600}
-.belege{display:grid;gap:8px;margin:16px 0}
-.beleg{border:1.5px solid #3a3d35;border-radius:12px;padding:12px}
-.beleg b{display:block;font-size:15px}
-.formel{font-weight:800;font-size:30px;letter-spacing:-.02em;line-height:1.05;margin-top:18px}
-.leiste{margin:0;padding:12px 20px;background:var(--tief);border-bottom:1.5px dashed #c9c7bf;font-size:12px;color:var(--grafit)}
-.leiste span{display:inline-block;border:1.5px solid var(--tinte);border-radius:8px;padding:4px 8px;font-weight:700;color:var(--tinte);margin-left:4px}
-.kopf{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1.5px dashed #c9c7bf;font-weight:800}
-.kopf i{font-style:normal;font-weight:600;font-size:12px;color:var(--neben)}
-.titel{padding:18px 20px 14px;background:var(--tinte);color:var(--papier)}
-.titel b{font-size:15px}.titel p{font-size:12px;color:#b9b7ae;margin-top:4px}
+.belege{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.beleg{border:1.5px solid #3a3d35;border-radius:12px;padding:14px 6px;text-align:center;font-weight:700;font-size:13px}
+.beleg i{display:block;width:28px;height:28px;margin:0 auto 8px;border:1.6px dashed #8d8b83;border-radius:50%}
+.liste{list-style:none}
+.liste li{padding:12px 0;border-top:1px solid #d9d7cf;font-weight:600}
 @media (min-width:1000px){
   .seite{max-width:1280px}
-  #hero{display:grid;grid-template-columns:1fr 1.05fr;grid-template-rows:repeat(8,auto) 1fr;column-gap:56px;row-gap:0;align-content:start;padding:56px 64px 64px}
-  #hero h1{font-size:64px}
-  #hero .knoepfe{display:flex;gap:12px}#hero .cta,#hero .zweit{width:auto;padding:16px 26px}
-  #hero .mikro,#hero .vertrauen{text-align:left}
-  #hero .bild{grid-row:1/-1;grid-column:2;height:470px;align-self:start;margin-top:30px}
-  #hero .dash svg{height:180px}
-  #hero > *:not(.bild){grid-column:1}
+  #hero{display:grid;grid-template-columns:1fr 1.05fr;grid-template-rows:auto auto auto 1fr;column-gap:56px;align-content:start;padding:72px 64px}
+  #hero h1{font-size:68px;grid-column:1}
+  #hero .unter{grid-column:1;font-size:20px}
+  #hero .knoepfe{grid-column:1;display:flex;gap:12px}#hero .cta,#hero .zweit{width:auto;padding:16px 26px;margin-top:10px}
+  #hero .bild{grid-column:2;grid-row:1/-1;height:440px}
+  #hero .dash svg{height:200px}
+  section{padding:64px 64px 56px}
+  .kpis{grid-template-columns:repeat(4,1fr)}
 }
 </style>
 </head>
 <body>
 <div class="seite">
 
-<div class="titel"><b>Skizze · Business-Seite neu</b><p>Konzept, kein Design. Gestrichelt = Platzhalter. Reihenfolge wie heute.</p></div>
-<div class="kopf">SNÄGS <i>Menü · Ticker steht, solange der Hero im Bild ist</i></div>
+<div class="kopf">SNÄGS <i></i></div>
 
 <section id="hero">
-  <div class="tag"><b>01 Hero</b><span class="pill">neu</span></div>
-  <div class="marke">SNÄGS – Where Brands Meet Friends.</div>
-  <p class="kicker">Ihr Markenbild bewegt sich schneller als jede Jahresstudie.</p>
   <h1>Marktforschung, die Käufer mitbringt.</h1>
-  <p class="satz">Unsere Community spielt Ihre Fragen, statt sie auszufüllen.</p>
+  <p class="unter">Junge Erwachsene spielen Ihre Fragen und finden danach per Klick in Ihren Shop.</p>
   <div class="bild">
-    <div class="art dash"><span class="lbl">Laufende Marktforschung</span><span class="sub">Marken-Dashboard, monatlich</span>
-      <svg viewBox="0 0 200 70" preserveAspectRatio="none"><polyline points="0,58 33,50 66,52 100,38 133,30 166,24 200,12" fill="none" stroke="#191d16" stroke-width="2.5"/><line x1="0" y1="69" x2="200" y2="69" stroke="#c9c7bf" stroke-width="2"/></svg>
-      <span class="leit">5.000</span> <span class="sub">Antworten im Monat · Beispieldaten</span></div>
-    <div class="art"><span class="lbl">Survey + Game</span><span class="sub">Fragekarte · Brand Stars</span></div>
-    <div class="art"><span class="lbl">Käuferzugang</span><span class="sub">Angebot · „Zum Shop“<br>große + kleine Marke</span></div>
+    <div class="art dash"><b>Marken-Dashboard</b>
+      <svg viewBox="0 0 200 78" preserveAspectRatio="none"><polyline points="0,64 33,55 66,58 100,42 133,33 166,26 200,12" fill="none" stroke="#191d16" stroke-width="2.6"/><line x1="0" y1="77" x2="200" y2="77" stroke="#c9c7bf" stroke-width="2"/></svg>
+      <span class="leit">5.000</span> Antworten / Monat</div>
+    <div class="art"><b>Frage 3 von 5</b><div class="chips"><span>A</span><span>B</span><span>C</span></div><div class="sterne">+ Brand Stars</div></div>
+    <div class="art"><b>Ihre Marke</b>Exklusives Angebot<div class="shop">Zum Shop</div></div>
     <div class="klaegs">Klägs</div>
   </div>
-  <p class="notiz">Bild = Phase B: drei Artefakte, je eins pro Argument. Klägs spielt eine Runde, dann liebäugelt er mit dem Knopf.</p>
   <div class="knoepfe">
     <span class="cta">Jetzt kostenlos Produktpartner werden</span>
     <span class="zweit">So funktioniert's ▸</span>
   </div>
-  <p class="mikro">500 Produkte gegen 5.000 Antworten in 30 Tagen.</p>
-  <p class="vertrauen">Höchstens 50.000 Mitglieder · ab 18 · Deutschland · AI first: Insights 499 € im Monat</p>
 </section>
 
 <section class="nacht" id="jetzt">
-  <div class="tag"><b>02 Warum jetzt</b><span class="pill">neu</span></div>
-  <h2>Mehr Anbieter. Weniger Konstanten.</h2>
+  <h2>Mehr Marken. Und für die Jungen ist TV tot.</h2>
+  <p class="unter">Wer jetzt wachsen will, muss laufend wissen, wie er ankommt.</p>
   <div class="kpis">
-    <div class="kpi"><div class="z">+80 %</div><p>Food-Gründungen 2025. Start-ups gesamt: Rekord.</p><small>Startup-Verband, 01/2026</small></div>
-    <div class="kpi"><div class="z">11,8 %</div><p>des Onlineumsatzes geht ins Ausland. Vorjahr: 10 %.</p><small>HDE Online-Monitor 2026</small></div>
-    <div class="kpi"><div class="z">48 %</div><p>der 30–49-Jährigen sehen täglich TV. Erstmals unter der Hälfte.</p><small>Media Perspektiven 12/2026</small></div>
-    <div class="kpi"><div class="z">fast 15</div><p>Punkte Kaufbereitschaft holten die Top-Aufsteiger in 12 Monaten.</p><small>YouGov BrandIndex, 11/2026</small></div>
+    <div class="kpi"><div class="z">+80 %</div><p>Food-Gründungen 2025</p><small>Startup-Verband, 01/2026</small></div>
+    <div class="kpi"><div class="z">+109 %</div><p>Markenanmeldungen aus dem Ausland 2025</p><small>DPMA, 03/2026</small></div>
+    <div class="kpi"><div class="z">24 Min.</div><p>TV am Tag bei unter 30-Jährigen. Online-Video: 150 Min.</p><small>ARD/ZDF-Medienstudie 2026</small></div>
+    <div class="kpi"><div class="z">48 %</div><p>der 16- bis 29-Jährigen kaufen über Social Media</p><small>Bitkom, 01/2026</small></div>
   </div>
-  <p class="bruecke">Wer jetzt bestehen will, braucht beides laufend: Antworten und Käufer.</p>
 </section>
 
 <section>
-  <div class="tag"><b>03 Full Circle</b><span class="pill">zugespitzt</span></div>
   <h2>Viel mehr als nur MaFo.</h2>
-  <p>Befragung, Sampling und Käuferzugang aus einer Community. Sonst sind das drei Dienstleister.</p>
-  <div class="platz" style="height:150px;margin-top:14px">Marktvergleich (bestehend)<br>Preisspalte am Handy sichtbar</div>
+  <p class="unter">Befragung, Sampling und Shop-Anschluss aus einer Community.</p>
+  <div class="platz" style="height:160px">Marktvergleich</div>
 </section>
 
 <section>
-  <div class="tag"><b>04 Produktpartnerschaft</b><span class="pill">bleibt</span></div>
   <h2>500 Produkte. 5 Fragen. 5.000 Antworten.</h2>
-  <p class="klein">Ihre Produkte kommen als Belohnung an: in den Reward und Winner Boxen.</p>
-  <div class="zwei">
-    <div class="platz" style="height:110px">Sie stellen</div>
-    <div class="platz" style="height:110px">Sie erhalten<br>+ Brand Discovery</div>
-  </div>
+  <p class="unter">Kostenlos: Sie zahlen mit Produkten, nicht mit Budget.</p>
+  <div class="zwei"><div class="platz" style="height:110px">Sie stellen</div><div class="platz" style="height:110px">Sie erhalten</div></div>
 </section>
 
-<div class="leiste">Am Handy ab hier feste Leiste bis zur Community: <span>Jetzt kostenlos Produktpartner werden</span></div>
-
 <section>
-  <div class="tag"><b>05 Leistungen 01–05</b><span class="pill">Preistreppe neu</span></div>
   <h2>Vom kostenlosen Start zur laufenden Marktforschung.</h2>
+  <p class="unter">Jeden Monat wissen, wie Ihre Marke ankommt.</p>
   <div class="treppe">
-    <div class="stufe frei" style="height:48%"><b>0 €</b>Produkt&shy;partnerschaft</div>
+    <div class="stufe frei" style="height:48%"><b>0 €</b>Produkt&shy;partner</div>
     <div class="stufe" style="height:62%"><b>499 €</b>Insights / Monat</div>
     <div class="stufe" style="height:80%"><b>6.999 €</b>Produkttest</div>
     <div class="stufe" style="height:100%"><b>11.999 €</b>Jahres&shy;kampagne</div>
   </div>
-  <div class="platz" style="height:120px">Kartenstapel 01–05 (bestehend)<br>Karte 02: „Ihre Zielgruppe im Abo.“</div>
+  <div class="platz" style="height:110px">Leistungskarten 01–05</div>
 </section>
 
 <section>
-  <div class="tag"><b>06 Brand Discovery</b><span class="pill">zugespitzt</span></div>
   <h2>Ihre Befragten sind einen Klick von Ihrem Shop entfernt.</h2>
-  <div class="platz" style="height:150px;margin:12px 0">Drei Handys (bestehend)<br>Markenprofil → Angebot → Shop</div>
-  <p class="klein">Profilaufrufe, Shop-Weiterleitungen und genutzte Angebote sehen Sie im Reporting.</p>
+  <p class="unter">Markenprofil, Angebot und Shop-Klick, messbar im Reporting.</p>
+  <div class="platz" style="height:160px">Drei Handys: Profil · Angebot · Shop</div>
 </section>
 
 <section>
-  <div class="tag"><b>07 Community</b><span class="pill">zugespitzt</span></div>
   <h2>50.000. Nicht mehr.</h2>
-  <p>Alle ab 18 und aktiv, weil sich Mitmachen lohnt.</p>
+  <p class="unter">Ab 18 und aktiv, weil sich Mitmachen lohnt.</p>
   <div class="zwei">
-    <div class="platz" style="height:64px">Punkte</div><div class="platz" style="height:64px">Reward Boxen</div>
-    <div class="platz" style="height:64px">Wochen&shy;challenge</div><div class="platz" style="height:64px">Brand Stars</div>
+    <div class="platz" style="height:66px">Punkte</div><div class="platz" style="height:66px">Reward Boxen</div>
+    <div class="platz" style="height:66px">Wochen&shy;challenge</div><div class="platz" style="height:66px">Brand Stars</div>
   </div>
-  <p class="klein" style="margin-top:12px">Große und kleine Marken im selben Spiel.</p>
 </section>
 
 <section class="nacht">
-  <div class="tag"><b>08 Warum SNÄGS</b><span class="pill">neu</span></div>
-  <p class="klein" style="color:#a7a59d">Markeninteraktion 2027 geht einfach anders …</p>
-  <h2 style="margin-top:6px">AI first heißt mehr Methode je Euro.</h2>
-  <div class="belege">
-    <div class="beleg"><b>AI first</b><span class="klein" style="color:#a7a59d">Kosten schlank, Preis unter Marktniveau</span></div>
-    <div class="beleg"><b>Markenübergreifend</b><span class="klein" style="color:#a7a59d">eine Community für viele Marken</span></div>
-    <div class="beleg"><b>Laufend</b><span class="klein" style="color:#a7a59d">jeden Monat statt einmal im Jahr</span></div>
-  </div>
-  <p class="formel">Marktforschung, die Käufer mitbringt.</p>
+  <h2>AI first: mehr Methode je Euro.</h2>
+  <p class="unter">Darum liegen unsere Preise unter Marktniveau.</p>
+  <div class="belege"><div class="beleg"><i></i>KI-gestützt</div><div class="beleg"><i></i>Marken&shy;übergreifend</div><div class="beleg"><i></i>Monatlich</div></div>
 </section>
 
 <section>
-  <div class="tag"><b>09 Kontakt</b><span class="pill">bleibt</span></div>
-  <h2>Größere Mengen oder Markteintritt in Deutschland?</h2>
-  <p>Sprechen Sie direkt mit Christian Scholz.</p>
-  <div class="zwei"><div class="platz" style="height:90px">Foto Christian</div><div class="platz" style="height:90px">Foto Elias</div></div>
+  <h2>Größere Mengen oder Markteintritt?</h2>
+  <p class="unter">Sprechen Sie direkt mit Christian Scholz.</p>
+  <div class="zwei"><div class="platz" style="height:96px">Foto Christian</div><div class="platz" style="height:96px">Foto Elias</div></div>
   <span class="cta">Jetzt persönlich sprechen</span>
-  <p class="mikro">Die Erstberatung ist kostenlos.</p>
 </section>
 
 <section>
-  <div class="tag"><b>10 FAQ</b><span class="pill">+ 3 Fragen</span></div>
-  <ul class="liste"><li>Wer antwortet? (ab 18)</li><li>Warum unter Marktniveau?</li><li>Wie wird ausgewertet?</li><li>… bestehende Fragen, nach Themen</li></ul>
+  <h2>Häufige Fragen</h2>
+  <ul class="liste"><li>Wer antwortet?</li><li>Warum unter Marktniveau?</li><li>Wie wird ausgewertet?</li><li>…</li></ul>
 </section>
 
 </div>
