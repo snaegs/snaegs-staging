@@ -25,4 +25,4 @@ var e=[`Jan`,`Feb`,`Mär`,`Apr`,`Mai`,`Jun`,`Jul`,`Aug`,`Sep`,`Okt`,`Nov`,`Dez`]
           <i class="ins-db__balken ins-db__balken--produkt"><i style="width:${n.befund.wert}%"></i></i>
         </span>
       </span>
-    </span>`}function o(e){e.classList.add(`ins-db`),e.innerHTML=a(),e.setAttribute(`aria-label`,`${n.aria} Beispiel-Reporting im Vollbild ansehen.`);let t=e.querySelector(`.ins-db__flaeche`),r=()=>{let n=e.clientWidth/320;n>0&&(t.style.transform=`scale(${n})`)};r();let i=new ResizeObserver(r);return i.observe(e),{weg(){i.disconnect(),e.innerHTML=``,e.classList.remove(`ins-db`)}}}export{o as t};
+    </span>`}function o(e){e.classList.add(`ins-db`),e.innerHTML=a(),e.setAttribute(`aria-label`,`${n.aria} Beispiel-Reporting im Vollbild ansehen.`);let t=e.querySelector(`.ins-db__flaeche`),r=()=>{let n=e.clientWidth/320;n>0&&(t.style.transform=`scale(${n})`)};r();let i=new ResizeObserver(r);return i.observe(e),{weg(){i.disconnect(),e.innerHTML=``,e.classList.remove(`ins-db`)}}}export{o as dashboard};
