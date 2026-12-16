@@ -14,10 +14,10 @@
     <link rel="preload" href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/snaegs-kopf-DpLZSmLl.svg" as="image" type="image/svg+xml" fetchpriority="high" />
     <!-- I1 Auftakt (08.11.) ruht seit 15.12.2026: Er spielte das Logo 10c in der Markenzeile über der H1 ab, und die Zeile
          trägt seit Chris' Hero-Paar 3 nur noch den Slogan („Du musst auch nicht SNÄGS wiederholen“, der Kopf zeigt die Marke).
-         Ohne Logo hat er keine Bühne; darum lädt die Seite weder Vorab-Skript noch auftakt.css/.js. Die Dateien bleiben für
-         einen neuen Ort; Bühne, Trailer und Klägs starten ohne die Klasse b2b-auftakt sofort (Schnittstelle in held10.js). -->
+         Ohne Logo hat er keine Bühne; auftakt.css/.js sind seit 16.12. entfernt (git-Verlauf). Bühne, Trailer und Klägs
+         starten sofort. -->
     <script src="/snaegs-staging/vorschau/claude-insights-abo-schlank/site/v2/wege/vorab.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-phTP_wIG.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-DsYufbYZ.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/preload-helper-CHqaN4zP.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/rolldown-runtime-CNC7AqOf.js">
@@ -33,17 +33,17 @@
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/brand-game-PcevXY3a.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/vb-texte-BQ8FXdwC.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/facts-BbsfPfBq.js">
-    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-lm2Eqxf1.js">
-    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/kontakt-JAFZXHwL.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-Vf_Tq4Mc.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/kontakt-CJ93UQag.js">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/brand-game-C4MJAkMy.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-C17T0kUj.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/style-CrjRCeWe.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/kontakt-FICgLqZv.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-C-jv7_4v.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/business-B86HMHA3.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/testerclub-4xrjJO7Z.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/wege-Biq-cBtr.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/seiten-C-UbtW6F.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/held11-trailer-BnwMXd2E.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/held11-trailer-DN1lxzUb.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/cta-boost-CoXwvk3J.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/reichweite-08zQfmB5.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/faq-COfSyoSt.css">
@@ -138,29 +138,6 @@
           <a class="v2-knopf b2b-start__knopf" href="#produktpartner" data-b2b-held-knopf data-naechstes="1" data-knopf="Jetzt kostenlos Produktpartner werden" data-knopf-kurz="Kostenlos Produktpartner werden|Produktpartner werden"><span class="b2b-knopf__text"><span class="b2b-start__wort-jetzt">Jetzt </span><span class="b2b-start__wort-kostenlos">kostenlos </span>Produktpartner werden</span></a>
           <button type="button" class="b2b-start__ablauf" data-b2b-blatt="ablauf" aria-haspopup="dialog"><span>So funktioniert's</span><span class="b2b-motiv b2b-start__ablauf-zeichen" data-motiv="abspielen" data-faktor="1" aria-hidden="true"></span></button>
         </div>
-        <!-- Bühne H11 (08.11.2026; held10.js, Optik held10.css) als Vorlage für das Blatt „ablauf“: fünf ruhige Etappen in einer
-             Welt mit einer Kamera, echte Bausteine (Box, Survey, Dashboard, Brand Game, Creator). -->
-        <template id="h10-vorlage">
-        <figure class="h10" data-held aria-labelledby="held-titel">
-          <div class="h10-buehne" data-h10-buehne>
-            <div class="h10-welt-rahmen"><div class="h10-welt" data-h10-welt aria-hidden="true"></div></div>
-          </div>
-          <figcaption class="h10-ablauf">
-            <span class="b2b-unsichtbar" id="held-titel">So arbeitet SNÄGS für Ihre Marke, in fünf Etappen: Ihr Produkt. Emsiger SNÄGS Testerclub. Daten. Gaming &amp; Creator. Markenwelt. Etappe 4, Gaming &amp; Creator: Ihr Produkttest. Ihr eigenes Brand Game. Erweitern Sie Ihre Produkttestkampagne um 30 Tage interaktive Markenpräsenz, individuelle Verbraucherfragen und eine exklusive Markenverlosung. Bei SNÄGS Insights und beiden SNÄGS Produkttestkampagnen inklusive. Creator-Kampagnen mit WHY 0815 sind separat buchbar.</span>
-            <ol class="h10-leiste">
-              <li><button type="button" class="h10-etappe" data-h10-etappe="0">Ihr Produkt</button></li>
-              <li><button type="button" class="h10-etappe" data-h10-etappe="1">Testerclub</button></li>
-              <li><button type="button" class="h10-etappe" data-h10-etappe="2">Daten</button></li>
-              <li><button type="button" class="h10-etappe" data-h10-etappe="3">Gaming &amp; Creator</button></li>
-              <li><button type="button" class="h10-etappe" data-h10-etappe="4">Marken&shy;welt</button></li>
-            </ol>
-            <span class="h10-steuer">
-              <button type="button" class="h10-weiter" data-h10-weiter><span>Weiter</span><i class="h10-weiter__pfeil" data-motiv="pfeil-kurz" data-faktor="1" data-ms="0" aria-hidden="true"></i></button>
-              <span class="h10-sitz" aria-hidden="true"><span class="h10-boden" data-h10-boden></span></span>
-            </span>
-          </figcaption>
-        </figure>
-        </template>
       </section>
       <!-- 1a · Warum jetzt (15.12.2026, Skizze der Business-Seite; Chris: „Mehr Marken … TV IS DEAD … justifiziere sie“): eine
            Headline, ein Unterpunkt, vier Kacheln mit Zahl, einer Zeile und der Quelle klein (G45: alle Quellen ab 12/2024;
