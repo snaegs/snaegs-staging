@@ -1,0 +1,202 @@
+{
+  "schema": "1.39.0",
+  "id": "mein-brandgame-nuessje",
+  "titel": "Markenfragen vor dem nüssje Brand Game (Mein SNÄGS, games/fragen.js)",
+  "traeger": "mein",
+  "status": "entwurf",
+  "erzeugt": {
+    "von": "generator 0.43.0",
+    "aus": "eingang/mein-brandgame-nuessje/fragebogen.json",
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
+  },
+  "auftrag": {
+    "kunde": "SNÄGS",
+    "art": "snaegs"
+  },
+  "mein": {
+    "survey": "brandgame-nuessje",
+    "art": "brandgame",
+    "lohn": "ohne",
+    "wechsel": "keiner",
+    "kennzeichnung": {
+      "art": "auftrag",
+      "marke": "nuessje"
+    },
+    "platzhalter": [
+      {
+        "kennung": "P-BRAND-FRAGEN",
+        "text": "Beispielfragen der Marken (Mein games/fragen.js); die echten Fragen je Kampagne liefert die Marke über das OS, der Server gibt sie mit GET brand-games/<id> aus."
+      }
+    ]
+  },
+  "produkte": [
+    {
+      "id": "nuessje-strawberry-cheesecake",
+      "markeId": "nuessje",
+      "marke": "nüssje",
+      "name": "Strawberry Cheesecake",
+      "kurz": "nüssje Strawberry Cheesecake",
+      "sorte": "Erdnüsse mit Strawberry-Cheesecake-Überzug",
+      "menge": "150 g",
+      "form": "dose",
+      "kategorie": "snack",
+      "alt": "Dose nüssje Strawberry Cheesecake Erdnüsse",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/survey/nuessje-strawberry-cheesecake.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/packshot-640.webp",
+          "w": 640
+        },
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/packshot-960.webp",
+          "w": 960
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/survey/nuessje-logo.webp",
+      "farben": {
+        "haupt": "#c8102e",
+        "sorte": "#e0607e",
+        "papier": "#f6e7ea",
+        "shot": "#d97c72"
+      },
+      "motiv": "erdnuss",
+      "hoeheCm": 10,
+      "notiz": "dein Testprodukt",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/mein/daten/marken.js (787995d), Bild bestand",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/packshot-640.webp",
+          "sha": "08d65ab654534bce",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      },
+      "logoGross": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/logo-480.webp",
+      "achsen": {
+        "oben": "zu süß",
+        "unten": "zu sauer",
+        "links": "zu hart",
+        "rechts": "zu weich"
+      },
+      "bereiche": [
+        "Cheesecake Flavor",
+        "Das nüssje Logo",
+        "Erdnüsse & Crunch",
+        "Farben & Look"
+      ]
+    }
+  ],
+  "marken": [
+    {
+      "id": "nuessje",
+      "name": "nüssje",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/logo-480.webp",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/logo-480.webp",
+      "farbe": "#D80A17",
+      "akzent": "#01379B",
+      "claim": "Süß trifft nussig.",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "snack"
+    }
+  ],
+  "templates": {
+    "ebene:zettel": "1.0.0"
+  },
+  "saetze": [
+    {
+      "id": "nuessje",
+      "bezug": {
+        "produkt": "nuessje-strawberry-cheesecake",
+        "marke": "nuessje",
+        "kategorie": "Snack",
+        "grund": "Gewinn des Brand Games von nüssje (Mein site/arena/beispiel.js MARKEN, gewinne „nüssje Strawberry Cheesecake“), Beispiel"
+      },
+      "fragen": [
+        "nuessje-stand",
+        "nuessje-moment"
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "nuessje-stand",
+      "satz": "nuessje",
+      "kern": "stand",
+      "quelle": {
+        "frage": "nuessje-stand",
+        "mein": "games/fragen.js JE_MARKE.nuessje[0] stand (Stand 353c4a9)"
+      },
+      "title": "Wo stehst du mit nüssje?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Schon probiert",
+        "Kenne ich vom Sehen",
+        "Neu für mich"
+      ],
+      "sinn": "neugier",
+      "kategorie": "marke",
+      "thema": "nüssje",
+      "metrik": "Stand zur Marke (probiert, gesehen, neu)",
+      "anker": {
+        "wort": "nüssje",
+        "bezug": "marke",
+        "motiv": null,
+        "farbe": "logo",
+        "quelle": "marke",
+        "asset": {
+          "art": "logo",
+          "produkt": "nuessje-strawberry-cheesecake"
+        },
+        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#c8102e"
+      }
+    },
+    {
+      "id": "nuessje-moment",
+      "satz": "nuessje",
+      "kern": "moment",
+      "quelle": {
+        "frage": "nuessje-moment",
+        "mein": "games/fragen.js JE_MARKE.nuessje[1] moment (Stand 353c4a9)"
+      },
+      "title": "Wann passt ein Snack wie dieser für dich?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Unterwegs",
+        "Nach dem Sport",
+        "Abends auf dem Sofa",
+        "Eher nie"
+      ],
+      "sinn": "neugier",
+      "kategorie": "produkt",
+      "thema": "nüssje",
+      "metrik": "Verzehranlass",
+      "anker": {
+        "wort": "Snack",
+        "bezug": "testprodukt",
+        "motiv": null,
+        "farbe": "shot",
+        "quelle": "fragebogen",
+        "asset": {
+          "art": "packshot",
+          "produkt": "nuessje-strawberry-cheesecake"
+        },
+        "grund": "Die Frage meint das Testprodukt (Festlegung im Fragebogen): sein Packshot, das echte Produkt statt eines gezeichneten Motivs."
+      }
+    }
+  ],
+  "luecken": [
+    {
+      "frage": "nuessje-sorte",
+      "text": "Welche Sorte probierst du zuerst?",
+      "art": "einzel",
+      "bedarf": "g20-brandgame",
+      "vorschlag": "Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann"
+    }
+  ]
+}

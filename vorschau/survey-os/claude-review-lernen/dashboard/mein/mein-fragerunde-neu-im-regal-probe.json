@@ -1,0 +1,353 @@
+{
+  "schema": "1.39.0",
+  "id": "mein-fragerunde-neu-im-regal-probe",
+  "titel": "Fragerunde „Prickelnd oder still?“ (Mein SNÄGS, Pack neu-im-regal-probe)",
+  "traeger": "mein",
+  "status": "entwurf",
+  "erzeugt": {
+    "von": "generator 0.43.0",
+    "aus": "eingang/mein-fragerunde-neu-im-regal-probe/fragebogen.json",
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
+  },
+  "auftrag": {
+    "kunde": "SNÄGS",
+    "art": "snaegs"
+  },
+  "mein": {
+    "survey": "neu-im-regal-probe",
+    "art": "fragerunde",
+    "lohn": "frage",
+    "wechsel": "keiner",
+    "titel": "Prickelnd oder still?",
+    "kennzeichnung": {
+      "art": "auftrag",
+      "marke": "mondbeere"
+    },
+    "sperre": "Eine Fragerunde läuft nie zum Produkt einer offenen Einladung oder eines laufenden Tests des Mitglieds (Mein docs/BRAIN.md, oberste Lehre; G31).",
+    "platzhalter": [
+      {
+        "kennung": "P-PACKS",
+        "text": "Packs, Rhythmus und Auswahl je Mitglied sind Beispieldaten; der Server liefert sie später (Fragen-Feed, Lauf je Pack, Nachfrage-Fenster)."
+      },
+      {
+        "kennung": "P-AUFTRAG",
+        "text": "Kennzeichnung „Im Auftrag von …“ statt „Anzeige“ ist eine Annahme; anwaltlich prüfen (Trennung Forschung und Werbung)."
+      },
+      {
+        "kennung": "P-PACK-VARIANTEN",
+        "text": "Designvarianten B und C von Mondbeere Sprudel Zero fehlen (fal nach Chris' OK); bis dahin Sortenvergleich mit drei Bestands-Packshots."
+      }
+    ]
+  },
+  "produkte": [
+    {
+      "id": "mondbeere-sprudel-zero",
+      "markeId": "mondbeere",
+      "marke": "Mondbeere",
+      "name": "Sprudel Zero",
+      "kurz": "Mondbeere Sprudel Zero",
+      "sorte": "Beere-Minze, ohne Zucker",
+      "menge": "330 ml",
+      "form": "flasche",
+      "kategorie": "getraenk",
+      "alt": "Mondbeere Sprudel Zero, Beere-Minze, ohne Zucker",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-640.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-640.webp",
+          "w": 640
+        },
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-960.webp",
+          "w": 960
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/logo.svg",
+      "farben": {
+        "haupt": "#2d1b45",
+        "sorte": "#f2e6a6",
+        "shot": "#c79bb4"
+      },
+      "motiv": "sprudelwasser",
+      "hoeheCm": 20,
+      "notiz": "dein Testprodukt",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/mein/daten/marken.js (787995d), Bild generiert",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-640.webp",
+          "sha": "12eac44edbf5e671",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      }
+    },
+    {
+      "id": "mondbeere-cold-brew-hafer",
+      "markeId": "mondbeere",
+      "marke": "Mondbeere",
+      "name": "Cold Brew Hafer",
+      "kurz": "Mondbeere Cold Brew Hafer",
+      "sorte": "Kaffee mit Haferdrink",
+      "menge": "250 ml",
+      "form": "slimdose",
+      "kategorie": "getraenk",
+      "alt": "Mondbeere Cold Brew Hafer, Kaffee mit Haferdrink",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/cold-brew-hafer-640.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/cold-brew-hafer-640.webp",
+          "w": 640
+        },
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/cold-brew-hafer-960.webp",
+          "w": 960
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/logo.svg",
+      "farben": {
+        "haupt": "#2d1b45",
+        "sorte": "#2d1b45",
+        "shot": "#d1bca3"
+      },
+      "motiv": "cold-brew",
+      "hoeheCm": 13,
+      "notiz": "dein Testprodukt",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/mein/daten/marken.js (787995d), Bild generiert",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/cold-brew-hafer-640.webp",
+          "sha": "ac411e2d6dea30cd",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      }
+    },
+    {
+      "id": "mondbeere-matcha-latte",
+      "markeId": "mondbeere",
+      "marke": "Mondbeere",
+      "name": "Matcha Latte",
+      "kurz": "Mondbeere Matcha Latte",
+      "sorte": "Iced Matcha mit Hafer",
+      "menge": "330 ml",
+      "form": "karton",
+      "kategorie": "getraenk",
+      "alt": "Mondbeere Matcha Latte, Iced Matcha mit Hafer",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/matcha-latte-640.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/matcha-latte-640.webp",
+          "w": 640
+        },
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/matcha-latte-960.webp",
+          "w": 960
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/logo.svg",
+      "farben": {
+        "haupt": "#2d1b45",
+        "sorte": "#4e7a3a",
+        "shot": "#849a4a"
+      },
+      "motiv": "matcha-latte",
+      "hoeheCm": 15,
+      "notiz": "dein Testprodukt",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/mein/daten/marken.js (787995d), Bild generiert",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/matcha-latte-640.webp",
+          "sha": "28a94139684d266a",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      }
+    }
+  ],
+  "marken": [
+    {
+      "id": "nuessje",
+      "name": "nüssje",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/logo-480.webp",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/nuessje/logo-480.webp",
+      "farbe": "#D80A17",
+      "akzent": "#01379B",
+      "claim": "Süß trifft nussig.",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "snack"
+    },
+    {
+      "id": "mondbeere",
+      "name": "Mondbeere",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/zeichen.svg",
+      "farbe": "#2D1B45",
+      "akzent": "#F2E6A6",
+      "claim": "Leise Getränke für den Abend.",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "getraenk"
+    },
+    {
+      "id": "kieselfein",
+      "name": "Kieselfein",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/kieselfein/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/kieselfein/zeichen.svg",
+      "farbe": "#2F3D3A",
+      "akzent": "#A7D3C6",
+      "claim": "Glatt wie vom Wasser.",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "pflege"
+    },
+    {
+      "id": "ofenwolke",
+      "name": "Ofenwolke",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/ofenwolke/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/ofenwolke/zeichen.svg",
+      "fiktiv": true,
+      "beispielmarke": true
+    },
+    {
+      "id": "glanzigel",
+      "name": "Glanzigel",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/glanzigel/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/glanzigel/zeichen.svg",
+      "fiktiv": true,
+      "beispielmarke": true
+    },
+    {
+      "id": "funkgarten",
+      "name": "Funkgarten",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/funkgarten/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/funkgarten/zeichen.svg",
+      "fiktiv": true,
+      "beispielmarke": true
+    }
+  ],
+  "templates": {
+    "fmt:erster-eindruck": "1.0.0",
+    "fmt:logo-sprint": "1.1.0",
+    "fmt:packaging-vergleich": "1.0.0"
+  },
+  "saetze": [
+    {
+      "id": "mondbeere-sprudel-zero",
+      "bezug": {
+        "produkt": "mondbeere-sprudel-zero",
+        "marke": "mondbeere",
+        "kategorie": "Getränk",
+        "grund": "Pack „Prickelnd oder still?“ einer Marke vor dem Launch (quelle marke-vor-launch), Beispiel; Logo-Sprint zuerst (bekanntheitZuerst)"
+      },
+      "fragen": [
+        "mondbeere-sprudel-zero-logo-sprint",
+        "mondbeere-sprudel-zero-erster-eindruck",
+        "mondbeere-sprudel-zero-drei-sorten"
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "mondbeere-sprudel-zero-logo-sprint",
+      "satz": "mondbeere-sprudel-zero",
+      "kern": "logo-sprint",
+      "quelle": {
+        "frage": "mondbeere-sprudel-zero-logo-sprint",
+        "mein": "formate/packs.js neu-im-regal-probe fragen[0] (Format logo-sprint)"
+      },
+      "title": "Welche Marken kennst du?",
+      "type": "format",
+      "mechanik": "fmt:logo-sprint",
+      "format": "logo-sprint",
+      "daten": {
+        "marken": [
+          "nuessje",
+          "mondbeere",
+          "kieselfein",
+          "ofenwolke",
+          "glanzigel",
+          "funkgarten"
+        ],
+        "foils": [
+          "ofenwolke",
+          "glanzigel",
+          "funkgarten"
+        ]
+      },
+      "sinn": "neugier",
+      "kategorie": "format",
+      "fragestellung": "Welche Marken kennst du?",
+      "thema": "Marken",
+      "metrik": "Gestützte Bekanntheit",
+      "anker": {
+        "ausnahme": "Der Logo-Sprint zeigt die Logos der Marken selbst; sie sind das Bild der Frage (E32)",
+        "bezug": "marke",
+        "grund": "Der Logo-Sprint zeigt die Logos der Marken selbst; sie sind das Bild der Frage (E32)"
+      }
+    },
+    {
+      "id": "mondbeere-sprudel-zero-erster-eindruck",
+      "satz": "mondbeere-sprudel-zero",
+      "kern": "erster-eindruck",
+      "quelle": {
+        "frage": "mondbeere-sprudel-zero-erster-eindruck",
+        "mein": "formate/packs.js neu-im-regal-probe fragen[1] (Format erster-eindruck)"
+      },
+      "title": "Erster Eindruck",
+      "type": "format",
+      "mechanik": "fmt:erster-eindruck",
+      "format": "erster-eindruck",
+      "daten": {
+        "produkt": "mondbeere-sprudel-zero",
+        "marke": "mondbeere"
+      },
+      "sinn": "neugier",
+      "kategorie": "format",
+      "fragestellung": "Erster Eindruck",
+      "thema": "Mondbeere Sprudel Zero",
+      "metrik": "Erster Eindruck",
+      "anker": {
+        "ausnahme": "Das Format zeigt das Produkt selbst auf seiner Bühne (Packshot über die Produkt-ID, G31)",
+        "bezug": "testprodukt",
+        "grund": "Das Format zeigt das Produkt selbst auf seiner Bühne (Packshot über die Produkt-ID, G31)"
+      }
+    },
+    {
+      "id": "mondbeere-sprudel-zero-drei-sorten",
+      "satz": "mondbeere-sprudel-zero",
+      "kern": "drei-sorten",
+      "quelle": {
+        "frage": "mondbeere-sprudel-zero-drei-sorten",
+        "mein": "formate/packs.js neu-im-regal-probe fragen[2] (Format packaging-vergleich)"
+      },
+      "title": "Welche greifst du zuerst?",
+      "type": "format",
+      "mechanik": "fmt:packaging-vergleich",
+      "format": "packaging-vergleich",
+      "daten": {
+        "art": "sorten",
+        "marke": "mondbeere",
+        "varianten": [
+          "mondbeere-sprudel-zero",
+          "mondbeere-cold-brew-hafer",
+          "mondbeere-matcha-latte"
+        ]
+      },
+      "sinn": "neugier",
+      "kategorie": "format",
+      "fragestellung": "Welche greifst du zuerst?",
+      "thema": "Mondbeere",
+      "metrik": "Präferenz der Sorten",
+      "anker": {
+        "ausnahme": "Der Sortenvergleich zeigt die drei Sorten selbst, je mit dem Packshot über die Produkt-ID (G31)",
+        "bezug": "antworten",
+        "grund": "Der Sortenvergleich zeigt die drei Sorten selbst, je mit dem Packshot über die Produkt-ID (G31)"
+      }
+    }
+  ]
+}

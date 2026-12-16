@@ -1,0 +1,332 @@
+{
+  "schema": "1.39.0",
+  "id": "mein-brandgame-allgemein",
+  "titel": "Markenfragen vor dem Brand Game, allgemein (Mein SNÄGS, games/fragen.js allgemein)",
+  "traeger": "mein",
+  "status": "entwurf",
+  "erzeugt": {
+    "von": "generator 0.43.0",
+    "aus": "eingang/mein-brandgame-allgemein/fragebogen.json",
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
+  },
+  "auftrag": {
+    "kunde": "SNÄGS",
+    "art": "snaegs"
+  },
+  "mein": {
+    "survey": "brandgame-allgemein",
+    "art": "brandgame",
+    "lohn": "ohne",
+    "wechsel": "produkt",
+    "platzhalter": [
+      {
+        "kennung": "P-BRAND-FRAGEN",
+        "text": "Beispielfragen der Marken (Mein games/fragen.js); die echten Fragen je Kampagne liefert die Marke über das OS, der Server gibt sie mit GET brand-games/<id> aus."
+      },
+      {
+        "kennung": "P-BRAND-ALLGEMEIN",
+        "text": "Die Sätze gelten den Beispielmarken ohne eigene Markenfragen; welches Produkt ein Brand Game dieser Marken hätte, ist eine Annahme."
+      }
+    ]
+  },
+  "produkte": [
+    {
+      "id": "mondbeere-sprudel-zero",
+      "markeId": "mondbeere",
+      "marke": "Mondbeere",
+      "name": "Sprudel Zero",
+      "kurz": "Mondbeere Sprudel Zero",
+      "sorte": "Beere-Minze, ohne Zucker",
+      "menge": "330 ml",
+      "form": "flasche",
+      "kategorie": "getraenk",
+      "alt": "Mondbeere Sprudel Zero, Beere-Minze, ohne Zucker",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-640.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-640.webp",
+          "w": 640
+        },
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-960.webp",
+          "w": 960
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/logo.svg",
+      "farben": {
+        "haupt": "#2d1b45",
+        "sorte": "#f2e6a6",
+        "shot": "#c79bb4"
+      },
+      "motiv": "sprudelwasser",
+      "hoeheCm": 20,
+      "notiz": "dein Testprodukt",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/mein/daten/marken.js (787995d), Bild generiert",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/mondbeere/sprudel-zero-640.webp",
+          "sha": "12eac44edbf5e671",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      }
+    },
+    {
+      "id": "kieselfein-handcreme",
+      "markeId": "kieselfein",
+      "marke": "Kieselfein",
+      "name": "Handcreme",
+      "kurz": "Kieselfein Handcreme",
+      "sorte": "Ohne Duftstoffe",
+      "menge": "75 ml",
+      "form": "tube",
+      "kategorie": "pflege",
+      "alt": "Kieselfein Handcreme, Ohne Duftstoffe",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/kieselfein/handcreme-640.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/kieselfein/handcreme-640.webp",
+          "w": 640
+        },
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/kieselfein/handcreme-960.webp",
+          "w": 960
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/kieselfein/logo.svg",
+      "farben": {
+        "haupt": "#2f3d3a",
+        "sorte": "#2f3d3a",
+        "shot": "#bbb3aa"
+      },
+      "motiv": "lippenpflege",
+      "hoeheCm": 15,
+      "notiz": "dein Testprodukt",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/mein/daten/marken.js (787995d), Bild generiert",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/kieselfein/handcreme-640.webp",
+          "sha": "33ed351ded52f9a6",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      }
+    }
+  ],
+  "marken": [
+    {
+      "id": "mondbeere",
+      "name": "Mondbeere",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/mondbeere/zeichen.svg",
+      "farbe": "#2D1B45",
+      "akzent": "#F2E6A6",
+      "claim": "Leise Getränke für den Abend.",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "getraenk"
+    },
+    {
+      "id": "kieselfein",
+      "name": "Kieselfein",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/kieselfein/logo.svg",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/marken/kieselfein/zeichen.svg",
+      "farbe": "#2F3D3A",
+      "akzent": "#A7D3C6",
+      "claim": "Glatt wie vom Wasser.",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "pflege"
+    }
+  ],
+  "templates": {
+    "ebene:zettel": "1.0.0"
+  },
+  "saetze": [
+    {
+      "id": "mondbeere",
+      "bezug": {
+        "produkt": "mondbeere-sprudel-zero",
+        "marke": "mondbeere",
+        "kategorie": "Getränk",
+        "grund": "Beispielmarke ohne eigene Markenfragen (Mein games/fragen.js allgemein); Produkt eines möglichen Brand Games von Mondbeere (Annahme, P-BRAND-ALLGEMEIN), die Fragen meinen die Marke"
+      },
+      "fragen": [
+        "mondbeere-stand",
+        "mondbeere-weg"
+      ]
+    },
+    {
+      "id": "kieselfein",
+      "bezug": {
+        "produkt": "kieselfein-handcreme",
+        "marke": "kieselfein",
+        "kategorie": "Pflege",
+        "grund": "Beispielmarke ohne eigene Markenfragen (Mein games/fragen.js allgemein); Produkt eines möglichen Brand Games von Kieselfein (Annahme, P-BRAND-ALLGEMEIN), die Fragen meinen die Marke"
+      },
+      "fragen": [
+        "kieselfein-stand",
+        "kieselfein-weg"
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "mondbeere-stand",
+      "satz": "mondbeere",
+      "kern": "stand",
+      "quelle": {
+        "frage": "mondbeere-stand",
+        "mein": "games/fragen.js allgemein[0] stand (Stand 353c4a9)"
+      },
+      "title": "Wo stehst du mit Mondbeere?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Schon probiert",
+        "Kenne ich vom Sehen",
+        "Neu für mich"
+      ],
+      "sinn": "neugier",
+      "kategorie": "marke",
+      "thema": "Mondbeere",
+      "metrik": "Stand zur Marke (probiert, gesehen, neu)",
+      "anker": {
+        "wort": "Mondbeere",
+        "bezug": "marke",
+        "motiv": null,
+        "farbe": "logo",
+        "quelle": "marke",
+        "asset": {
+          "art": "logo",
+          "produkt": "mondbeere-sprudel-zero"
+        },
+        "grund": "Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2d1b45"
+      }
+    },
+    {
+      "id": "mondbeere-weg",
+      "satz": "mondbeere",
+      "kern": "weg",
+      "quelle": {
+        "frage": "mondbeere-weg",
+        "mein": "games/fragen.js allgemein[1] weg (Stand 353c4a9)"
+      },
+      "title": "Wo bist du Mondbeere zuletzt begegnet?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Im Laden",
+        "Online",
+        "Bei Freunden",
+        "Noch nirgends"
+      ],
+      "sinn": "neugier",
+      "kategorie": "marke",
+      "thema": "Mondbeere",
+      "metrik": "Kontaktpunkt der Marke",
+      "anker": {
+        "wort": "Mondbeere",
+        "bezug": "marke",
+        "motiv": null,
+        "farbe": "logo",
+        "quelle": "marke",
+        "asset": {
+          "art": "logo",
+          "produkt": "mondbeere-sprudel-zero"
+        },
+        "grund": "Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2d1b45"
+      }
+    },
+    {
+      "id": "kieselfein-stand",
+      "satz": "kieselfein",
+      "kern": "stand",
+      "quelle": {
+        "frage": "kieselfein-stand",
+        "mein": "games/fragen.js allgemein[0] stand (Stand 353c4a9)"
+      },
+      "title": "Wo stehst du mit Kieselfein?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Schon probiert",
+        "Kenne ich vom Sehen",
+        "Neu für mich"
+      ],
+      "sinn": "neugier",
+      "kategorie": "marke",
+      "thema": "Kieselfein",
+      "metrik": "Stand zur Marke (probiert, gesehen, neu)",
+      "anker": {
+        "wort": "Kieselfein",
+        "bezug": "marke",
+        "motiv": null,
+        "farbe": "logo",
+        "quelle": "marke",
+        "asset": {
+          "art": "logo",
+          "produkt": "kieselfein-handcreme"
+        },
+        "grund": "Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2f3d3a"
+      }
+    },
+    {
+      "id": "kieselfein-weg",
+      "satz": "kieselfein",
+      "kern": "weg",
+      "quelle": {
+        "frage": "kieselfein-weg",
+        "mein": "games/fragen.js allgemein[1] weg (Stand 353c4a9)"
+      },
+      "title": "Wo bist du Kieselfein zuletzt begegnet?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Im Laden",
+        "Online",
+        "Bei Freunden",
+        "Noch nirgends"
+      ],
+      "sinn": "neugier",
+      "kategorie": "marke",
+      "thema": "Kieselfein",
+      "metrik": "Kontaktpunkt der Marke",
+      "anker": {
+        "wort": "Kieselfein",
+        "bezug": "marke",
+        "motiv": null,
+        "farbe": "logo",
+        "quelle": "marke",
+        "asset": {
+          "art": "logo",
+          "produkt": "kieselfein-handcreme"
+        },
+        "grund": "Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2f3d3a"
+      }
+    }
+  ],
+  "luecken": [
+    {
+      "frage": "mondbeere-einkauf",
+      "text": "Nimmst du Mondbeere beim nächsten Einkauf mit?",
+      "art": "einzel",
+      "bedarf": "g20-brandgame",
+      "vorschlag": "Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann"
+    },
+    {
+      "frage": "kieselfein-einkauf",
+      "text": "Nimmst du Kieselfein beim nächsten Einkauf mit?",
+      "art": "einzel",
+      "bedarf": "g20-brandgame",
+      "vorschlag": "Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann"
+    }
+  ]
+}

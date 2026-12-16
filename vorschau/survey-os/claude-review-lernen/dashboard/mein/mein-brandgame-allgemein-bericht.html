@@ -1,0 +1,76 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Bericht mein-brandgame-allgemein</title><style>body{margin:16px;background:#f7f6f2;color:#191d16;font:14px/1.5 ui-monospace,monospace}pre{white-space:pre-wrap}</style></head><body><pre># Bericht des Generators: Markenfragen vor dem Brand Game, allgemein (Mein SNÄGS, games/fragen.js allgemein)
+
+Erzeugt von generator 0.43.0 aus `eingang/mein-brandgame-allgemein/fragebogen.json`. Diese Datei wird bei jedem Lauf überschrieben.
+
+**Ergebnis:** `surveys/mein-brandgame-allgemein.json` geschrieben, 4 von 6 Fragen spielbar, Träger „mein“, Status „entwurf“. 2 Lücke(n).
+
+## Zuordnung
+
+| Frage | Art | Baustein | Wirkung | Begründung |
+|---|---|---|---|---|
+| mondbeere-stand | einzel | ebene:zettel | antippen | passt; Reife, Wirkung und Geste entscheiden |
+| mondbeere-weg | einzel | ebene:zettel | antippen | passt; Reife, Wirkung und Geste entscheiden |
+| mondbeere-einkauf | einzel | (Lücke) |  | Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann |
+| kieselfein-stand | einzel | ebene:zettel | antippen | passt; Reife, Wirkung und Geste entscheiden |
+| kieselfein-weg | einzel | ebene:zettel | antippen | passt; Reife, Wirkung und Geste entscheiden |
+| kieselfein-einkauf | einzel | (Lücke) |  | Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann |
+
+## Anker (E34, G31: Bezug zuerst, dann das konkreteste echte Bild)
+
+| Frage | Bezug | Wort (Marker) | Bild | Grund |
+|---|---|---|---|---|
+| mondbeere-stand | marke | „Mondbeere“ (logo) | – | Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo). |
+| mondbeere-weg | marke | „Mondbeere“ (logo) | – | Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo). |
+| kieselfein-stand | marke | „Kieselfein“ (logo) | – | Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo). |
+| kieselfein-weg | marke | „Kieselfein“ (logo) | – | Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo). |
+
+## Sätze (MEIN 1.2.0, Wechsel „produkt“: Satz zum Produkt der Kampagne: bezug.produkt gleich der Produkt-ID der Kampagne; fehlt der Satz, ist das eine Lücke (Eingang um das Produkt ergänzen und neu erzeugen))
+
+| Satz | Produkt (Packshot über die ID) | Ersatz | Fragen | Grund |
+|---|---|---|---|---|
+| mondbeere | mondbeere-sprudel-zero (Getränk) | – | 2: stand, weg | Beispielmarke ohne eigene Markenfragen (Mein games/fragen.js allgemein); Produkt eines möglichen Brand Games von Mondbeere (Annahme, P-BRAND-ALLGEMEIN), die Fragen meinen die Marke |
+| kieselfein | kieselfein-handcreme (Pflege) | – | 2: stand, weg | Beispielmarke ohne eigene Markenfragen (Mein games/fragen.js allgemein); Produkt eines möglichen Brand Games von Kieselfein (Annahme, P-BRAND-ALLGEMEIN), die Fragen meinen die Marke |
+
+**PLATZHALTER(DEV) in Mein:**
+
+- P-BRAND-FRAGEN: Beispielfragen der Marken (Mein games/fragen.js); die echten Fragen je Kampagne liefert die Marke über das OS, der Server gibt sie mit GET brand-games/&lt;id&gt; aus.
+- P-BRAND-ALLGEMEIN: Die Sätze gelten den Beispielmarken ohne eigene Markenfragen; welches Produkt ein Brand Game dieser Marken hätte, ist eine Annahme.
+
+**Lohn:** „ohne“ (keine Punkte (Chris 03.12.2026: „Produkttests geben keine Punkte.“; Bewerbung, Erster Eindruck, Meinung)).
+
+## Wiederverwendung (Reuse zuerst, L-18)
+
+**4 Fragen, 1 Templates aus dem Register, 0 Motive aus der Datenbank (davon 0 aus Mein motive.js), 0 neu zu bauen, 0 Tokens im Lauf.**
+
+| Frage | Quelle | Template (Fassung) | Motiv |
+|---|---|---|---|
+| mondbeere-stand | Mein: games/fragen.js allgemein[0] stand (Stand 353c4a9) | ebene:zettel 1.0.0 | – |
+| mondbeere-weg | Mein: games/fragen.js allgemein[1] weg (Stand 353c4a9) | ebene:zettel 1.0.0 | – |
+| kieselfein-stand | Mein: games/fragen.js allgemein[0] stand (Stand 353c4a9) | ebene:zettel 1.0.0 | – |
+| kieselfein-weg | Mein: games/fragen.js allgemein[1] weg (Stand 353c4a9) | ebene:zettel 1.0.0 | – |
+
+## Lücken (hier fehlt ein Baustein in Demo-Qualität)
+
+- **mondbeere-einkauf** („Nimmst du Mondbeere beim nächsten Einkauf mit?“, einzel): Bedarf `g20-brandgame`. Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann
+- **kieselfein-einkauf** („Nimmst du Kieselfein beim nächsten Einkauf mit?“, einzel): Bedarf `g20-brandgame`. Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann
+
+## Hinweise (der Generator ändert nichts davon selbst)
+
+- Satz mondbeere: mondbeere-stand: die Ebene brandgame zeichnet die Geste selbst (ebene:zettel 1.0.0: Frage und Antworten als Zettel in der Markenfarbe, eine Wahl).
+- Satz mondbeere: mondbeere-weg: die Ebene brandgame zeichnet die Geste selbst (ebene:zettel 1.0.0: Frage und Antworten als Zettel in der Markenfarbe, eine Wahl).
+- Satz mondbeere: mondbeere-stand und mondbeere-weg haben dieselbe Wirkung („antippen“) hintereinander. Wenn es inhaltlich geht, im Level eine Frage anderer Wirkung dazwischenstellen.
+- Satz mondbeere: Die erste Frage (mondbeere-stand) spielt nicht am Produkt. Der erste Kontakt gehört dem Produkt (Prinzip 1): wenn möglich mit dem Blickfang auf der Packung beginnen.
+- Satz mondbeere: 2 von höchstens 3 Fragen für brandgame: die Ebene zeigt „x von 2“.
+- Satz kieselfein: kieselfein-stand: die Ebene brandgame zeichnet die Geste selbst (ebene:zettel 1.0.0: Frage und Antworten als Zettel in der Markenfarbe, eine Wahl).
+- Satz kieselfein: kieselfein-weg: die Ebene brandgame zeichnet die Geste selbst (ebene:zettel 1.0.0: Frage und Antworten als Zettel in der Markenfarbe, eine Wahl).
+- Satz kieselfein: kieselfein-stand und kieselfein-weg haben dieselbe Wirkung („antippen“) hintereinander. Wenn es inhaltlich geht, im Level eine Frage anderer Wirkung dazwischenstellen.
+- Satz kieselfein: Die erste Frage (kieselfein-stand) spielt nicht am Produkt. Der erste Kontakt gehört dem Produkt (Prinzip 1): wenn möglich mit dem Blickfang auf der Packung beginnen.
+- Satz kieselfein: 2 von höchstens 3 Fragen für brandgame: die Ebene zeigt „x von 2“.
+
+## Nach dem Erzeugen (Pflicht, generator/README.md)
+
+1. In Mein SNÄGS geben: `node werkzeug/mein-abgleich.mjs &lt;pfad-zu-snaegs-member-area&gt; --geben`; die Ebene zeichnet den Survey (Plan gehirn/kurz/plan-mein-anbindung.md), Abnahme dort am Build.
+2. Der Prüfstand des OS spielt keinen Mein-Survey; geprüft wird in Mein am Build (Ebene, 7 Größen).
+3. Fehlende Motive stehen als Bedarf in `templates/INVENTUR.md`; gebaut wird in der Strich-Datenbank.
+4. Erst nach Chris' Abnahme: Status „freigegeben“.
+</pre></body></html>

@@ -1,0 +1,61 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Bericht mein-brandgame-spruedje</title><style>body{margin:16px;background:#f7f6f2;color:#191d16;font:14px/1.5 ui-monospace,monospace}pre{white-space:pre-wrap}</style></head><body><pre># Bericht des Generators: Markenfragen vor dem sprüdje Brand Game (Mein SNÄGS, games/fragen.js)
+
+Erzeugt von generator 0.43.0 aus `eingang/mein-brandgame-spruedje/fragebogen.json`. Diese Datei wird bei jedem Lauf überschrieben.
+
+**Ergebnis:** `surveys/mein-brandgame-spruedje.json` geschrieben, 2 von 3 Fragen spielbar, Träger „mein“, Status „entwurf“. 1 Lücke(n).
+
+## Zuordnung
+
+| Frage | Art | Baustein | Wirkung | Begründung |
+|---|---|---|---|---|
+| spruedje-stand | einzel | ebene:zettel | antippen | passt; Reife, Wirkung und Geste entscheiden |
+| spruedje-moment | einzel | ebene:zettel | antippen | passt; Reife, Wirkung und Geste entscheiden |
+| spruedje-sorte | einzel | (Lücke) |  | Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann |
+
+## Anker (E34, G31: Bezug zuerst, dann das konkreteste echte Bild)
+
+| Frage | Bezug | Wort (Marker) | Bild | Grund |
+|---|---|---|---|---|
+| spruedje-stand | marke | „sprüdje“ (logo) | – | Die Frage gilt der Marke im Titel („sprüdje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo). |
+| spruedje-moment | kategorie | – | keins (Ausnahme) | Die Frage gilt dem Anlass in der Kategorie; die Ebene zeigt im Kopf Logo und Farbe der Marke, ein zweites Bild legt sie nicht dazu (ein Bild je Frage) |
+
+## Sätze (MEIN 1.2.0, Wechsel „keiner“: ein Satz, immer derselbe)
+
+| Satz | Produkt (Packshot über die ID) | Ersatz | Fragen | Grund |
+|---|---|---|---|---|
+| spruedje | spruedje-zitrone-minze (Getränk) | – | 2: stand, moment | Gewinn des Brand Games von sprüdje (Mein site/arena/beispiel.js MARKEN, gewinne „sprüdje Zitrone Minze“), Beispiel |
+
+**PLATZHALTER(DEV) in Mein:**
+
+- P-BRAND-FRAGEN: Beispielfragen der Marken (Mein games/fragen.js); die echten Fragen je Kampagne liefert die Marke über das OS, der Server gibt sie mit GET brand-games/&lt;id&gt; aus.
+
+**Lohn:** „ohne“ (keine Punkte (Chris 03.12.2026: „Produkttests geben keine Punkte.“; Bewerbung, Erster Eindruck, Meinung)).
+
+## Wiederverwendung (Reuse zuerst, L-18)
+
+**2 Fragen, 1 Templates aus dem Register, 0 Motive aus der Datenbank (davon 0 aus Mein motive.js), 0 neu zu bauen, 0 Tokens im Lauf.**
+
+| Frage | Quelle | Template (Fassung) | Motiv |
+|---|---|---|---|
+| spruedje-stand | Mein: games/fragen.js JE_MARKE.spruedje[0] stand (Stand 353c4a9) | ebene:zettel 1.0.0 | – |
+| spruedje-moment | Mein: games/fragen.js JE_MARKE.spruedje[1] moment (Stand 353c4a9) | ebene:zettel 1.0.0 | keins (Ausnahme) |
+
+## Lücken (hier fehlt ein Baustein in Demo-Qualität)
+
+- **spruedje-sorte** („Welche Sorte probierst du zuerst?“, einzel): Bedarf `g20-brandgame`. Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann
+
+## Hinweise (der Generator ändert nichts davon selbst)
+
+- Satz spruedje: spruedje-stand: die Ebene brandgame zeichnet die Geste selbst (ebene:zettel 1.0.0: Frage und Antworten als Zettel in der Markenfarbe, eine Wahl).
+- Satz spruedje: spruedje-moment: die Ebene brandgame zeichnet die Geste selbst (ebene:zettel 1.0.0: Frage und Antworten als Zettel in der Markenfarbe, eine Wahl).
+- Satz spruedje: spruedje-stand und spruedje-moment haben dieselbe Wirkung („antippen“) hintereinander. Wenn es inhaltlich geht, im Level eine Frage anderer Wirkung dazwischenstellen.
+- Satz spruedje: Die erste Frage (spruedje-stand) spielt nicht am Produkt. Der erste Kontakt gehört dem Produkt (Prinzip 1): wenn möglich mit dem Blickfang auf der Packung beginnen.
+- Satz spruedje: 2 von höchstens 3 Fragen für brandgame: die Ebene zeigt „x von 2“.
+
+## Nach dem Erzeugen (Pflicht, generator/README.md)
+
+1. In Mein SNÄGS geben: `node werkzeug/mein-abgleich.mjs &lt;pfad-zu-snaegs-member-area&gt; --geben`; die Ebene zeichnet den Survey (Plan gehirn/kurz/plan-mein-anbindung.md), Abnahme dort am Build.
+2. Der Prüfstand des OS spielt keinen Mein-Survey; geprüft wird in Mein am Build (Ebene, 7 Größen).
+3. Fehlende Motive stehen als Bedarf in `templates/INVENTUR.md`; gebaut wird in der Strich-Datenbank.
+4. Erst nach Chris' Abnahme: Status „freigegeben“.
+</pre></body></html>

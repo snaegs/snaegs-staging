@@ -1,0 +1,174 @@
+{
+  "schema": "1.39.0",
+  "id": "mein-brandgame-beerle",
+  "titel": "Markenfragen vor dem Beerle Brand Game (Mein SNÄGS, games/fragen.js)",
+  "traeger": "mein",
+  "status": "entwurf",
+  "erzeugt": {
+    "von": "generator 0.43.0",
+    "aus": "eingang/mein-brandgame-beerle/fragebogen.json",
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
+  },
+  "auftrag": {
+    "kunde": "SNÄGS",
+    "art": "snaegs"
+  },
+  "mein": {
+    "survey": "brandgame-beerle",
+    "art": "brandgame",
+    "lohn": "ohne",
+    "wechsel": "keiner",
+    "kennzeichnung": {
+      "art": "auftrag",
+      "marke": "beerle"
+    },
+    "platzhalter": [
+      {
+        "kennung": "P-BRAND-FRAGEN",
+        "text": "Beispielfragen der Marken (Mein games/fragen.js); die echten Fragen je Kampagne liefert die Marke über das OS, der Server gibt sie mit GET brand-games/<id> aus."
+      }
+    ]
+  },
+  "produkte": [
+    {
+      "id": "beerle-heidelbeere-hafer",
+      "markeId": "beerle",
+      "marke": "Beerle",
+      "name": "Heidelbeere Hafer",
+      "kurz": "Beerle Heidelbeere Hafer",
+      "sorte": "Fruchtriegel Heidelbeere Hafer",
+      "menge": "35 g",
+      "form": "riegel",
+      "kategorie": "snack",
+      "alt": "Riegel Beerle Heidelbeere Hafer, daneben ein Stück des Riegels",
+      "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/beerle/packshot-640.webp",
+      "bildGross": [
+        {
+          "src": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/beerle/packshot-640.webp",
+          "w": 640
+        }
+      ],
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/beerle/logo-480.webp",
+      "farben": {
+        "haupt": "#2f45a8",
+        "papier": "#e3e7f6",
+        "shot": "#3f458e"
+      },
+      "notiz": "Gewinn des Brand Games (Beispiel)",
+      "herkunft": {
+        "art": "eigen",
+        "quelle": "snaegs-member-area site/arena/beispiel.js (Basis snaegs-website dc49a36, Mein 6e64ffd; Stand Mein 353c4a9), Logo und Packshot mit fal erzeugt (Seedream 5.5), dort fiktiv gekennzeichnet; Menge vom Packshot",
+        "shot": {
+          "werkzeug": "werkzeug/shot-farbe.py",
+          "bild": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/beerle/packshot-640.webp",
+          "sha": "2db66b4faee4eee2",
+          "verfahren": "Fläche je Farbton (24 Fächer, ohne Graues und Dunkles), Median im größten Fach; Herkunft Mein SNÄGS fbbc2b5"
+        }
+      }
+    }
+  ],
+  "marken": [
+    {
+      "id": "beerle",
+      "name": "Beerle",
+      "logo": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/beerle/logo-480.webp",
+      "zeichen": "/snaegs-staging/vorschau/survey-os/claude-review-lernen/produkte/beerle/logo-480.webp",
+      "farbe": "#2F45A8",
+      "fiktiv": false,
+      "beispielmarke": true,
+      "kategorie": "snack",
+      "herkunft": "snaegs-member-area site/arena/beispiel.js (Basis snaegs-website dc49a36, Mein 6e64ffd; Stand Mein 353c4a9), Logo und Packshot mit fal erzeugt (Seedream 5.5), dort fiktiv gekennzeichnet"
+    }
+  ],
+  "templates": {
+    "ebene:zettel": "1.0.0"
+  },
+  "saetze": [
+    {
+      "id": "beerle",
+      "bezug": {
+        "produkt": "beerle-heidelbeere-hafer",
+        "marke": "beerle",
+        "kategorie": "Snack",
+        "grund": "Gewinn des Brand Games von Beerle (Mein site/arena/beispiel.js MARKEN, gewinne „Beerle Heidelbeere Hafer“), Beispiel"
+      },
+      "fragen": [
+        "beerle-stand",
+        "beerle-moment"
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "beerle-stand",
+      "satz": "beerle",
+      "kern": "stand",
+      "quelle": {
+        "frage": "beerle-stand",
+        "mein": "games/fragen.js JE_MARKE.beerle[0] stand (Stand 353c4a9)"
+      },
+      "title": "Wo stehst du mit Beerle?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Schon probiert",
+        "Kenne ich vom Sehen",
+        "Neu für mich"
+      ],
+      "sinn": "neugier",
+      "kategorie": "marke",
+      "thema": "Beerle",
+      "metrik": "Stand zur Marke (probiert, gesehen, neu)",
+      "anker": {
+        "wort": "Beerle",
+        "bezug": "marke",
+        "motiv": null,
+        "farbe": "logo",
+        "quelle": "marke",
+        "asset": {
+          "art": "logo",
+          "produkt": "beerle-heidelbeere-hafer"
+        },
+        "grund": "Die Frage gilt der Marke im Titel („Beerle“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2f45a8"
+      }
+    },
+    {
+      "id": "beerle-moment",
+      "satz": "beerle",
+      "kern": "moment",
+      "quelle": {
+        "frage": "beerle-moment",
+        "mein": "games/fragen.js JE_MARKE.beerle[1] moment (Stand 353c4a9)"
+      },
+      "title": "Wann isst du am ehesten einen Fruchtriegel?",
+      "type": "choice",
+      "mechanik": "ebene:zettel",
+      "options": [
+        "Zum Frühstück",
+        "Zwischendurch",
+        "Vor dem Sport",
+        "Eher nie"
+      ],
+      "sinn": "neugier",
+      "kategorie": "produkt",
+      "thema": "Beerle",
+      "metrik": "Verzehranlass",
+      "anker": {
+        "ausnahme": "Die Frage gilt dem Anlass in der Kategorie; die Ebene zeigt im Kopf Logo und Farbe der Marke, ein zweites Bild legt sie nicht dazu (ein Bild je Frage)",
+        "bezug": "kategorie",
+        "grund": "Die Frage gilt dem Anlass in der Kategorie; die Ebene zeigt im Kopf Logo und Farbe der Marke, ein zweites Bild legt sie nicht dazu (ein Bild je Frage)"
+      }
+    }
+  ],
+  "luecken": [
+    {
+      "frage": "beerle-einkauf",
+      "text": "Nimmst du Beerle beim nächsten Einkauf mit?",
+      "art": "einzel",
+      "bedarf": "g20-brandgame",
+      "vorschlag": "Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann"
+    }
+  ]
+}
