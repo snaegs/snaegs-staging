@@ -1133,5 +1133,7 @@
     </footer>
 
     <div data-v2="daumen"></div>
-  </body>
+  <div id="vorschau-marke" aria-hidden="true" style="position:fixed;top:2px;left:50%;transform:translateX(-50%);z-index:2147483647;pointer-events:none;font:600 10px/14px system-ui,sans-serif;letter-spacing:.02em;color:#191d16;background:#f7f6f2;border:1px solid #191d16;border-radius:8px;padding:0 7px;white-space:nowrap;opacity:.94">Schlank-Pfad</div>
+<script>(()=>{const m=document.getElementById('vorschau-marke'),t=m.textContent;let n=0,a=performance.now();const f=z=>{n++;if(z-a>=1000){const kb=performance.getEntriesByType('resource').concat(performance.getEntriesByType('navigation')).reduce((s,e)=>s+(e.transferSize||0),0)/1048576;m.textContent=t+' · '+Math.round(n*1000/(z-a))+' fps · '+kb.toFixed(1).replace('.',',')+' MB';n=0;a=z;}requestAnimationFrame(f)};requestAnimationFrame(f)})();</script>
+</body>
 </html>
