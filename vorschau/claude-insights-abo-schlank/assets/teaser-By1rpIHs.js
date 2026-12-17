@@ -1,1 +1,0 @@
-import{t as e}from"./teaser-CEsUprKz.js";export{e as mountTeaser};
