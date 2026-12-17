@@ -11,7 +11,8 @@
 //
 // zeichne(host, motiv, o) → { fertig: Promise, entferne(), el, starte() }
 //   host    positioniertes Element (wird sonst position:relative); Koordinaten host-lokal, CSS-px
-//   motiv   Name aus MOTIVE (z. B. "paket") oder ein Motiv-Objekt im selben Format
+//   motiv   Name aus MOTIVE (z. B. "paket") oder ein Motiv-Objekt im selben Format. Liegt der Name in einer Motivdatei auf
+//           Abruf, die noch nicht geladen ist, kommt der Griff sofort (el erst danach), gezeichnet wird nach dem Laden.
 //   o.x, o.y      Mittelpunkt des Motivs (Standard: Mitte des host)
 //   o.groesse     Breite des Motivs in px (Standard 160); die Höhe folgt dem Seitenverhältnis des Motivs
 //   o.art         "filz" (Standard; „skizze+filz“ zeichnet seit 07.11. ebenfalls ohne Bleistift) | "sofort"
@@ -35,7 +36,8 @@
 //
 // MOTIVE  { name: Motiv } — paket, paket-offen, tuer, klingelschild, handy, reward-box, muenze, erdbeere, erdnuss,
 //         kaesekuchen, lupe, angelhaken, preisschild, preisschild-zerrissen, siegel, daumen, ohr, notizzettel,
-//         pfeil, stern; dazu 38 neue (motive-konsum.js, motive-tech.js, motive-symbole.js), Liste: katalog.js
+//         pfeil, stern; dazu 17 aus motive-tech.js und motive-symbole.js, Liste: katalog.js. Alle übrigen Motivdateien
+//         (motive-*.js, auch motive-konsum.js) kommen auf Abruf dazu (lade, bereit).
 //
 // lasur(ziel, farbe, o) → { fertig, entferne() }
 //   Aquarellfläche im Element ziel (Canvas im Element, mischt multiply auf Papier, lighten auf Schwarz).
@@ -72,10 +74,13 @@
 // DOSIS (Bleed-Regel, kern.js): Motiv-Art "darstellung" (Standard) blutet aus der Linie; Art "strich" (Pfeil,
 //   Haken, Kreuz, Checkbox, Unterstreichung, Kreis, Stern) nur ein Hauch an der Spitze. ausbluten() aus Linie oder
 //   Kante: nur ein Hauch am Ende (o.art "darstellung" für vollen Bleed). Blüten, Felder, Übergänge laufen kleiner.
-// bereit  Promise: weitere Motivdateien strich/motive-*.js anderer Seiten sind geladen und in MOTIVE angemeldet.
+// lade(namen)  Promise<MOTIVE>: die Motivdateien dieser Namen sind geladen und in MOTIVE angemeldet. Für alle, die
+//         MOTIVE[name] selbst lesen; zeichne() wartet von allein.
+// bereit  Promise: alle Motivdateien strich/motive-*.js sind geladen und in MOTIVE angemeldet (lädt sie beim ersten
+//         Warten; die Asset-Datenbank und Seiten, die viele Motive selbst lesen).
 // QUELLE  { name: Datei } · KATALOG { name: { titel, kategorie, tags, neu } } · KATEGORIEN [{ id, titel }]
 // Bausteine für neue Motive: bau.js (ecken, glatt, K, D, ellipse, rundrect, drehkoerper, …).
 // Asset-Datenbank: site/v2/strich.html
 
-export { zeichne, MOTIVE, lasur, ausbluten, uebergang, kante, markiere, notiz, FARBEN, DOSIS, bereit, QUELLE } from "./kern.js";
+export { zeichne, MOTIVE, lasur, ausbluten, uebergang, kante, markiere, notiz, FARBEN, DOSIS, bereit, lade, QUELLE } from "./kern.js";
 export { KATALOG, KATEGORIEN } from "./katalog.js";
