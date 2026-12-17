@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/snaegs-staging/vorschau/claude-preise-live/assets/snaegs-favicon-C7AnkDYR.svg" />
+    <title>Widerruf · SNÄGS</title>
+    <meta name="description" content="Widerrufsbelehrung für die kostenlose Mitgliedschaft bei SNÄGS und für Produkttests, mit Online-Widerruf und Muster-Widerrufsformular." />
+    <link rel="preload" href="/snaegs-staging/vorschau/claude-preise-live/fonts/tiktok-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/modulepreload-polyfill-Dezn_h7o.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/preload-helper-CdN2ovns.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/papier-DnQK3gNb.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/spur-BZVaPjGP.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/rolldown-runtime-CNC7AqOf.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/gesten-ixPz39Q0.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/schrift-hand-DK7j0mFe.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/emotion-DSqOXOuC.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/pinsel-BTmdkUMS.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/bau-dLzgLOR6.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/motive-konsum-CXSw0FG0.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/motive-tech-DaphEZaM.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/motive-symbole-CdDJDXFE.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/strich-Q8vesDkU.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-preise-live/assets/seite-Cvmg-weJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-preise-live/assets/seite-DtnqDgS2.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-preise-live/assets/testerclub-C9s26f_3.css">
+  </head>
+  <!-- Widerruf SNÄGS (11.11.2026, Text-Agent T3). Markup-Vertrag aus recht/_vorlage.html unverändert
+       (article.legal-content, h2[id], .re-kurz; Inhalt nur zwischen INHALT ANFANG/ENDE).
+       Aufbau: 1 Online-Widerruf (h2#widerrufen, § 356a BGB) · 2 Belehrung (Du-Einleitung, dann Muster im Gesetzeswortlaut)
+       · 3 Folgen auf Deutsch für Menschen · 4 Muster-Widerrufsformular (Anlage 2 zu Art. 246a § 1 Abs. 2 S. 1 Nr. 1 EGBGB).
+       Mustertext: Anlage 1 zu Art. 246a § 1 Abs. 2 S. 2 EGBGB, Wortlaut am 11.11.2026 von gesetze-im-internet.de
+       (bgbeg/art_253anlage_1.html) abgerufen; Gestaltungshinweis 3 in der Fassung BGBl. I 2026 (Online-Funktion).
+       Verwendete Bausteine: 1a („des Vertragsabschlusses“), 2 (Name, Anschrift, Telefon, E-Mail), 3 (Online-Funktion).
+       Weggelassen: 4 (nur Kaufvertrag), 5 (Rücksendung: wir verzichten darauf, siehe Annahme 1), 6 (Wertersatz bei
+       Dienstleistungen: es gibt keinen Preis, also keinen Wertersatz). Der Absatz zu Zahlungen ist fester Mustertext und bleibt.
+       Formular: form.re-widerruf[data-widerruf][novalidate]; Versand verdrahtet die Hauptsession. Feldnamen: name, email,
+       vertrag (mitgliedschaft | produkttest), produkttest (freiwillig), datum (freiwillig). Einstieg „Vertrag widerrufen“ ist
+       ein details/summary (zweistufig auch ohne JS: „Vertrag widerrufen“ → Formular → „Widerruf bestätigen“); seite.js kann ihn
+       bei #widerrufen öffnen. p[data-widerruf-status] ist für die Rückmeldung nach dem Absenden.
+       NICHT anwaltlich geprüft (R2 Abschnitt 7, P1 Nr. 1).
+       ANNAHMEN:
+       1. Testprodukte, Reward Boxen und Winner Boxen sind Zuwendungen: kein Zurückschicken, kein Wertersatz (Vorgabe).
+       2. Jeder Produkttest ist ein eigener Vertrag, geschlossen mit unserer Zusage; die Belehrung gilt dafür in der
+          Dienstleistungs-Variante (Frist ab Vertragsschluss). R2 6.3 empfiehlt für Warenversand ggf. eine eigene
+          Variante (Frist ab Erhalt): Anwalt prüft.
+       3. Die Mitgliedschaft kommt mit der Bestätigung der E-Mail-Adresse der Voranmeldung zustande; Vertragsbestätigung per
+          Mail. Muss zu den AGB (T2) passen.
+       4. Telefonnummer im Muster wie im Impressum (+31 6 23145291; Freigabe F21 offen).
+       5. Widerruf der Mitgliedschaft beendet Founder-Status, Punkte und Teilnahme an der Verlosung; Daten mit
+          Aufbewahrungspflicht werden gesperrt; anonymisierte Auswertungen bleiben bestehen.
+       6. Nach Ablauf der Frist ist die Mitgliedschaft jederzeit kündbar (Regel in den AGB, T2).
+       7. Zusätzliche freiwillige Felder „produkttest“ (Identifizierung des Vertrags, § 356a Abs. 2) und „datum“. -->
+  <body class="v2 re" data-seite="widerruf">
+    <a class="re-sprung" href="#inhalt">Zum Inhalt</a>
+    <header class="re-kopf">
+      <a class="re-kopf__marke" href="/snaegs-staging/vorschau/claude-preise-live/site/index.html"><img src="/snaegs-staging/vorschau/claude-preise-live/assets/snaegs-kopf-DpLZSmLl.svg" alt="SNÄGS, zur Startseite" width="124" height="34" decoding="async" /></a>
+      <span class="re-kopf__rubrik">Rechtliches</span>
+    </header>
+
+    <main id="inhalt">
+      <div class="re-titel">
+        <h1 class="plakat">Widerruf</h1>
+        <p class="re-titel__unter">Deine kostenlose Mitgliedschaft und jeden Produkttest kannst du 14 Tage lang ohne Grund widerrufen.</p>
+        <p class="re-titel__stand">Stand: 11. November 2026</p>
+      </div>
+
+      <!-- Handy: Inhaltsverzeichnis zum Aufklappen (legal-toc.js füllt und schließt nach dem Sprung) -->
+      <div class="re-toc-mobil">
+        <details class="legal-toc-mobile">
+          <summary><span>Inhalt</span><span class="re-toc-mobil__zeichen" aria-hidden="true"></span></summary>
+          <nav class="legal-toc" data-legal-toc aria-label="Inhaltsverzeichnis"></nav>
+        </details>
+      </div>
+
+      <div class="re-lesen">
+        <article class="legal-content re-text">
+          <!-- INHALT ANFANG -->
+          <section class="re-abschnitt" aria-labelledby="widerrufen">
+            <h2 id="widerrufen">1. Vertrag widerrufen</h2>
+            <div class="re-kurz">
+              <p class="re-kurz__titel">Kurz gesagt</p>
+              <p>Hier widerrufst du deine Mitgliedschaft samt Voranmeldung oder die Teilnahme an einem Produkttest direkt online. Nach dem Absenden bekommst du sofort eine Eingangsbestätigung per Mail.</p>
+            </div>
+            <p>Während der Widerrufsfrist von 14&nbsp;Tagen (Abschnitt 2) kannst du hier widerrufen. Einen Grund brauchst du nicht.</p>
+
+            <details class="re-widerruf-tor" data-widerruf-einstieg>
+              <summary>Vertrag widerrufen</summary>
+              <form class="re-widerruf" data-widerruf novalidate>
+                <div class="re-widerruf__feld">
+                  <label for="widerruf-name">Vor- und Nachname</label>
+                  <input id="widerruf-name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="re-widerruf__feld">
+                  <label for="widerruf-email">E-Mail-Adresse</label>
+                  <input id="widerruf-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="widerruf-email-hinweis" />
+                  <p class="re-widerruf__hinweis" id="widerruf-email-hinweis">Am besten die Adresse, mit der du dich bei SNÄGS angemeldet hast. Dorthin schicken wir die Eingangsbestätigung.</p>
+                </div>
+                <fieldset class="re-widerruf__feld">
+                  <legend>Welchen Vertrag widerrufst du?</legend>
+                  <div class="re-widerruf__wahl">
+                    <input id="widerruf-vertrag-mitgliedschaft" name="vertrag" type="radio" value="mitgliedschaft" required />
+                    <label for="widerruf-vertrag-mitgliedschaft">Mitgliedschaft und Voranmeldung</label>
+                  </div>
+                  <div class="re-widerruf__wahl">
+                    <input id="widerruf-vertrag-produkttest" name="vertrag" type="radio" value="produkttest" required />
+                    <label for="widerruf-vertrag-produkttest">Teilnahme an einem Produkttest</label>
+                  </div>
+                </fieldset>
+                <div class="re-widerruf__feld">
+                  <label for="widerruf-produkttest">Welcher Produkttest? (freiwillig)</label>
+                  <input id="widerruf-produkttest" name="produkttest" type="text" aria-describedby="widerruf-produkttest-hinweis" />
+                  <p class="re-widerruf__hinweis" id="widerruf-produkttest-hinweis">Nur wenn du einen Produkttest widerrufst, zum Beispiel das Produkt aus unserer Zusage.</p>
+                </div>
+                <div class="re-widerruf__feld">
+                  <label for="widerruf-datum">Datum des Vertragsschlusses (freiwillig)</label>
+                  <input id="widerruf-datum" name="datum" type="date" />
+                </div>
+                <button type="submit">Widerruf bestätigen</button>
+                <p class="re-widerruf__bestaetigung">Nach dem Absenden bekommst du sofort eine Eingangsbestätigung per Mail. Sie nennt den Inhalt deines Widerrufs sowie Datum und Uhrzeit des Eingangs.</p>
+                <p class="re-widerruf__status" data-widerruf-status role="status"></p>
+              </form>
+            </details>
+
+            <p>Du kannst auch per Mail an <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a> oder per Brief widerrufen, gern mit dem <a href="#muster-widerrufsformular">Muster-Widerrufsformular</a>.</p>
+          </section>
+
+          <section class="re-abschnitt" aria-labelledby="widerrufsbelehrung">
+            <h2 id="widerrufsbelehrung">2. Widerrufsbelehrung</h2>
+            <div class="re-kurz">
+              <p class="re-kurz__titel">Kurz gesagt</p>
+              <p>Deine Mitgliedschaft und jeden Produkttest kannst du innerhalb von 14&nbsp;Tagen ab Vertragsschluss ohne Grund widerrufen. Verbindlich ist die gesetzliche Musterbelehrung in 2.2.</p>
+            </div>
+
+            <h3 id="widerruf-geltung">2.1 Für welche Verträge sie gilt</h3>
+            <p>Für SNÄGS bezahlst du nichts. Du stellst uns aber Daten bereit, etwa dein Profil und deine Antworten. Auch für solche Verträge hast du ein Widerrufsrecht (§&nbsp;312 Abs.&nbsp;1a BGB). Die Belehrung unten gilt für zwei Arten von Verträgen:</p>
+            <ul>
+              <li>deine Mitgliedschaft bei SNÄGS, die mit der Voranmeldung zum SNÄGS Testerclub beginnt. Der Vertrag kommt zustande, sobald du deine E-Mail-Adresse bestätigst.</li>
+              <li>jeden Produkttest, für den wir dich auswählen. Jeder Produkttest ist ein eigener Vertrag, er kommt mit unserer Zusage zustande.</li>
+            </ul>
+            <p>Jeden Vertragsschluss bestätigen wir dir per Mail. Den Text der Belehrung hat der Gesetzgeber vorgegeben (Anlage&nbsp;1 zu Art.&nbsp;246a §&nbsp;1 Abs.&nbsp;2 EGBGB). Wir geben ihn im Wortlaut wieder, deshalb spricht er dich mit „Sie“ an.</p>
+
+            <h3 id="widerruf-muster">2.2 Die Belehrung im gesetzlichen Wortlaut</h3>
+            <div class="re-muster">
+              <p class="re-muster__titel"><strong>Widerrufsbelehrung</strong></p>
+              <h4 id="widerrufsrecht">Widerrufsrecht</h4>
+              <p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.</p>
+              <p>Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.</p>
+              <p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Prime Fusion B.V., Lindenstraat&nbsp;3, 6291&nbsp;AE Vaals, Niederlande, Telefon <a href="tel:+31623145291">+31&nbsp;6&nbsp;23145291</a>, E-Mail <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a>) mittels einer eindeutigen Erklärung (z.&nbsp;B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter <a href="#widerrufen">snägs.de/recht/widerruf.html, Abschnitt „Vertrag widerrufen“</a> ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z.&nbsp;B. durch eine E-Mail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs.</p>
+              <p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+              <h4 id="folgen-des-widerrufs">Folgen des Widerrufs</h4>
+              <p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.</p>
+            </div>
+          </section>
+
+          <section class="re-abschnitt" aria-labelledby="folgen">
+            <h2 id="folgen">3. Was ein Widerruf für dich bedeutet</h2>
+            <div class="re-kurz">
+              <p class="re-kurz__titel">Kurz gesagt</p>
+              <p>Du zahlst nichts und schickst nichts zurück. Wir beenden den widerrufenen Vertrag und löschen die Daten dazu, soweit uns kein Gesetz zum Aufbewahren verpflichtet.</p>
+            </div>
+
+            <h3 id="folgen-kosten">3.1 Keine Kosten</h3>
+            <p>Für SNÄGS hast du nichts bezahlt, deshalb gibt es nichts zurückzuzahlen. Du schuldest uns auch nichts, keinen Wertersatz und keine Rücksendekosten. Den Absatz zu Zahlungen in der Musterbelehrung schreibt das Gesetz vor; bei SNÄGS kommt er nicht zum Tragen.</p>
+
+            <h3 id="folgen-mitgliedschaft">3.2 Wenn du die Mitgliedschaft widerrufst</h3>
+            <p>Widerrufst du deine Mitgliedschaft samt Voranmeldung, beenden wir sie und löschen dein Konto mit deinen Daten. Damit enden auch deine Punkte, deine Founder-Vorteile und deine Teilnahme an der Verlosung der <a href="/snaegs-staging/vorschau/claude-preise-live/recht/teilnahmebedingungen.html#founder-aktion">Founder-Aktion</a>. Eine neue Voranmeldung ist danach möglich.</p>
+
+            <h3 id="folgen-produkttest">3.3 Wenn du einen Produkttest widerrufst</h3>
+            <p>Widerrufst du einen Produkttest, endet nur dieser Test, deine Mitgliedschaft bleibt bestehen. Die Daten, die du nur für diesen Test angegeben hast, löschen wir. Ergebnisse, die schon anonymisiert in Auswertungen für Marken eingeflossen sind, haben keinen Bezug mehr zu dir und bleiben bestehen.</p>
+
+            <h3 id="folgen-produkte">3.4 Produkte und Boxen behältst du</h3>
+            <p>Testprodukte, Reward Boxen und Winner Boxen, die du schon bekommen hast, behältst du. Du musst sie nicht zurückschicken und nichts dafür bezahlen.</p>
+
+            <h3 id="folgen-aufbewahrung">3.5 Was wir aufbewahren</h3>
+            <p>Daten, die wir aus rechtlichen Gründen aufbewahren müssen, sperren wir und löschen sie, sobald die Frist abgelaufen ist. Dazu gehört der Nachweis über deinen Widerruf und unsere Eingangsbestätigung. Mehr dazu steht in der <a href="/snaegs-staging/vorschau/claude-preise-live/recht/datenschutz.html">Datenschutzerklärung</a>.</p>
+
+            <h3 id="nach-der-frist">3.6 Nach Ablauf der Frist</h3>
+            <p>Auch nach den 14&nbsp;Tagen kannst du deine Mitgliedschaft jederzeit beenden. Wie das geht, steht in den <a href="/snaegs-staging/vorschau/claude-preise-live/recht/agb.html">AGB</a>.</p>
+          </section>
+
+          <section class="re-abschnitt" aria-labelledby="muster-widerrufsformular">
+            <h2 id="muster-widerrufsformular">4. Muster-Widerrufsformular</h2>
+            <div class="re-kurz">
+              <p class="re-kurz__titel">Kurz gesagt</p>
+              <p>Per Mail oder Brief kannst du mit diesem Formular widerrufen. Vorgeschrieben ist es nicht, jede eindeutige Erklärung reicht.</p>
+            </div>
+            <p>Kopiere den Text in eine Mail an <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a> oder schick ihn per Post an die Anschrift im Formular. Bei „Dienstleistung“ trägst du ein, welchen Vertrag du widerrufst, etwa „Mitgliedschaft bei SNÄGS“ oder den Produkttest.</p>
+            <div class="re-muster">
+              <p class="re-muster__titel"><strong>Muster-Widerrufsformular</strong></p>
+              <p>(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)</p>
+              <ul class="re-muster__liste">
+                <li>An Prime Fusion B.V. (SNÄGS), Lindenstraat&nbsp;3, 6291&nbsp;AE Vaals, Niederlande, E-Mail: info@snägs.de:</li>
+                <li>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)</li>
+                <li>Bestellt am (*)/erhalten am (*)</li>
+                <li>Name des/der Verbraucher(s)</li>
+                <li>Anschrift des/der Verbraucher(s)</li>
+                <li>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)</li>
+                <li>Datum</li>
+              </ul>
+              <p>(*) Unzutreffendes streichen.</p>
+            </div>
+          </section>
+          <!-- INHALT ENDE -->
+        </article>
+
+        <!-- Desktop: mitlaufende Seitenleiste mit allen Rechtstexten und „Auf dieser Seite“ (Scrollspy) -->
+        <aside class="legal-aside re-seite" aria-label="Rechtliches">
+          <div class="re-seite__karte">
+            <p class="re-seite__titel">Rechtliches</p>
+            <nav class="re-dok" aria-label="Rechtliche Dokumente">
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/agb.html">AGB</a>
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/datenschutz.html">Datenschutz</a>
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/teilnahmebedingungen.html">Teilnahmebedingungen</a>
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/widerruf.html" aria-current="page">Widerruf</a>
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/impressum.html">Impressum</a>
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/barrierefreiheit.html">Barrierefreiheit</a>
+              <a href="/snaegs-staging/vorschau/claude-preise-live/recht/datenschutz-business.html">Datenschutz Business</a>
+            </nav>
+            <p class="re-seite__titel re-seite__titel--toc">Auf dieser Seite</p>
+            <nav class="legal-toc" data-legal-toc aria-label="Inhaltsverzeichnis"></nav>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="re-fuss">
+      <ul aria-label="Rechtliches">
+        <li><a href="/snaegs-staging/vorschau/claude-preise-live/recht/agb.html">AGB</a></li>
+        <li><a href="/snaegs-staging/vorschau/claude-preise-live/recht/datenschutz.html">Datenschutz</a></li>
+        <li><a href="/snaegs-staging/vorschau/claude-preise-live/recht/teilnahmebedingungen.html">Teilnahmebedingungen</a></li>
+        <li><a href="/snaegs-staging/vorschau/claude-preise-live/recht/widerruf.html" aria-current="page">Widerruf</a></li>
+        <li><a href="/snaegs-staging/vorschau/claude-preise-live/recht/impressum.html">Impressum</a></li>
+      </ul>
+      <span>© 2026 Prime Fusion B.V.</span>
+    </footer>
+  </body>
+</html>
