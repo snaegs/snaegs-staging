@@ -26,40 +26,6 @@
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/seite-DtnqDgS2.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-insights-abo-schlank/assets/testerclub-4xrjJO7Z.css">
   </head>
-  <!-- Datenschutz SNÄGS Business, Sie-Form (Text-Agent T1, 11.11.2026). Markup-Vertrag: recht/_vorlage.html.
-       Grundlagen: recht/VERDIKT-UND-PLAN.md, research/R1-bestand-und-snaegs.md (2.3 B Nr. 1, 2, 21–24, 28; 3; 4b),
-       research/R2-trnd-und-rechtsrahmen.md (6.5, 6.11). Formularfelder, Pflichtfelder und Häkchen-Wortlaut aus
-       business/index.html:539 und business/teile/kontakt-blatt.js; Zwei-Klick-Kalender kontakt-blatt.js:132-150;
-       Browser-Speicher aus business/index.html:18, teile/auftakt.js, start.js, cta-buehne.js, moeglichkeiten.js:123-124,
-       schwestern/surprise-box-src/survey-quest-main.jsx:48 (Demo sendet nichts). Keine Rechtsberatung.
-       Tabellen: erste Zelle th[scope=row], übrige td mit data-label (Spaltenname) für Karten am Handy.
-
-       ANNAHMEN (gesetzt, wo Auftrag und Code nichts sagen):
-       1. Formular: Rechtsgrundlage Einwilligung (lit. a), weil das Häkchen heute „Ich bin einverstanden …“ sagt; bei
-          Vertragsbezug zusätzlich lit. b. Alternative: Häkchen zum reinen Hinweis umbauen, dann nur lit. b/f.
-       2. Die Anfrage läuft technisch über den Hosting-Anbieter (EU) und landet als Mail im IONOS-Postfach; kein CRM.
-          26.11.2026: FormSubmit ersetzt durch die eigene Snägs-API auf Hetzner (Server DE), Mailversand Brevo (EU), beide AV.
-          ÜBERHOLT 14.11.2026 (Jack: „kein serverside, free und clientside“, „ohne registrierung“): Der Browser schickt
-          das Formular an FormSubmit (formsubmit.co, Devro LABS; kein Konto, kein Schlüssel), FormSubmit leitet als Mail ins
-          IONOS-Postfach weiter. Laut formsubmit.co: Anfragen 30 Tage aufbewahrt; Rechtsform, Sitz, Serverstandort und
-          Unterauftragnehmer nicht angegeben; kein DPA, keine SCC, keine Aussage zur DSGVO gefunden. Deshalb hier: keine
-          Auftragsverarbeitung behauptet, Drittland-Übermittlung auf ausdrückliche Einwilligung (Art. 49 Abs. 1 lit. a) mit
-          Risikohinweis gestützt, Häkchen-Text in business/index.html entsprechend erweitert.
-          PRÜFEN vor Livegang (Rechtsberatung): ob das trägt; sonst Dienst mit DPA/SCC oder EU-Dienst wählen.
-       3. Cal.com: Auftragsverarbeitungsvertrag (DPA) abgeschlossen und DPF-Zertifizierung aktiv, beides vor Livegang
-          prüfen; Cal.com-Konto läuft auf SNÄGS. Protokolldaten beim Laden des Kalenders nach den Fristen von Cal.com.
-       4. Terminbuchung: 6 Monate nach dem Termin, bei Auftrag wie Vertragsunterlagen.
-       5. Ansprache von Unternehmen: Quellen LinkedIn, Firmenwebsite, Veranstaltungen, Empfehlungen; ohne Rückmeldung
-          Löschung 12 Monate nach der letzten Ansprache; nach Widerspruch nur Sperrvermerk (Name, E-Mail).
-       6. Nachweis einer Werbe-Einwilligung: 3 Jahre nach Widerruf (Verjährung).
-       7. Kopf und Fuß bleiben wie in der Vorlage (Logo verlinkt /snaegs-staging/vorschau/claude-insights-abo-schlank/site/index.html, Fuß ohne „Datenschutz Business“),
-          weil nur der Inhalt geändert werden durfte; aria-current deshalb nur in der Seitenleiste.
-
-       CAL.COM AUSGEBLENDET (14.11.2026, Jack: „blende alles im code aus, was mit cal.com zu tun hat“): Die Terminbuchung
-       über Cal.com ist auf der Business-Seite aus (Schalter TERMINBUCHUNG in business/teile/terminbuchung.js). Deshalb hier:
-       alter Abschnitt 5 „Terminbuchung über Cal.com“ unten als Kommentar erhalten, Abschnitte 6–10 auf 5–9 vorgerückt,
-       Cal.com aus Kurzfassung, 1.2, Browser-Speicher und Dienstleister-Tabelle genommen (dort jeweils als Kommentar).
-       Zurück: Schalter auf true, Abschnitt 5 einkommentieren, Nummern und Verweise zurück (git revert des Commits genügt). -->
   <body class="v2 re" data-seite="datenschutz-business">
     <a class="re-sprung" href="#inhalt">Zum Inhalt</a>
     <header class="re-kopf">
@@ -74,7 +40,6 @@
         <p class="re-titel__stand">Stand: 14. November 2026</p>
       </div>
 
-      <!-- Handy: Inhaltsverzeichnis zum Aufklappen (legal-toc.js füllt und schließt nach dem Sprung) -->
       <div class="re-toc-mobil">
         <details class="legal-toc-mobile">
           <summary><span>Inhalt</span><span class="re-toc-mobil__zeichen" aria-hidden="true"></span></summary>
@@ -84,9 +49,7 @@
 
       <div class="re-lesen">
         <article class="legal-content re-text">
-          <!-- INHALT ANFANG -->
 
-          <!-- 1 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="vorab">
             <h2 id="vorab">1. Das Wichtigste vorab</h2>
             <div class="re-kurz">
@@ -103,7 +66,6 @@
               <li>Analyse- oder Werbe-Cookies, Pixel und Social-Plugins setzen wir nicht ein (<a href="#browser-speicher">Abschnitt 6</a>).</li>
               <li>Ihre Anfrage aus dem Formular schickt Ihr Browser an unseren eigenen Server in Deutschland, der sie speichert und in unser Postfach bei IONOS weiterleitet (<a href="#kontaktformular">Abschnitt 4</a>).</li>
               <li>Ihre Angaben aus dem Formular bleiben in der EU (<a href="#formular-drittland">Abschnitt 4.1</a>).</li>
-              <!-- Cal.com ausgeblendet: <li>Daten verlassen die EU nur bei der Terminbuchung über Cal.com in den USA, abgesichert über das EU-US Data Privacy Framework (<a href="#terminbuchung">Abschnitt 5</a>).</li> -->
               <li>Werbende E-Mails schicken wir Ihnen nur mit Ihrer Einwilligung (<a href="#ansprache">Abschnitt 5</a>).</li>
               <li>Für Auskunft, Löschung oder Widerspruch genügt eine Mail an <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a> (<a href="#ihre-rechte">Abschnitt 8</a>).</li>
             </ul>
@@ -124,7 +86,6 @@
             </div>
           </section>
 
-          <!-- 2 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="verantwortlich">
             <h2 id="verantwortlich">2. Wer verantwortlich ist</h2>
             <div class="re-kurz">
@@ -149,7 +110,6 @@
             <p>Unsere Hauptniederlassung liegt in den Niederlanden. Federführend zuständig ist deshalb die niederländische Datenschutzbehörde, die Autoriteit Persoonsgegevens. Beschweren können Sie sich auch bei jeder deutschen Datenschutz-Aufsichtsbehörde (<a href="#rechte-beschwerde">8.4</a>).</p>
           </section>
 
-          <!-- 3 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="seitenaufruf">
             <h2 id="seitenaufruf">3. Besuch der Business-Seite</h2>
             <div class="re-kurz">
@@ -176,7 +136,6 @@
             <p>Links zu Instagram, TikTok oder Partnern sind einfache Links. Erst Ihr Klick verbindet Ihren Browser mit der fremden Seite. Ab dann gilt deren Datenschutzerklärung.</p>
           </section>
 
-          <!-- 4 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="kontaktformular">
             <h2 id="kontaktformular">4. Kontaktformular und E-Mail</h2>
             <div class="re-kurz">
@@ -222,51 +181,7 @@
             <p>Wenn Sie das Formular absenden, schickt Ihr Browser Ihre Angaben an unseren eigenen Server (api.snaegs.de). Er steht in einem Rechenzentrum der Hetzner Online GmbH in Deutschland, speichert Ihre Anfrage in unserer Datenbank und leitet sie über den Mailversand von Brevo (Sendinblue GmbH, Berlin) an unser Postfach weiter. Ihre IP-Adresse speichern wir nicht im Klartext, sondern nur als verschlüsselten Prüfwert, um Missbrauch zu erkennen. Hetzner und Brevo arbeiten in unserem Auftrag (Art.&nbsp;28 DSGVO).</p>
           </section>
 
-          <!-- 5 AUSGEBLENDET (Cal.com, 14.11.2026). Zum Wiederherstellen diesen Kommentar auflösen und die Abschnitte
-               danach wieder um eins hochzählen.
-          <section class="re-abschnitt" aria-labelledby="terminbuchung">
-            <h2 id="terminbuchung">5. Terminbuchung über Cal.com</h2>
-            <div class="re-kurz">
-              <p class="re-kurz__titel">Kurz gesagt</p>
-              <p>Termine buchen Sie über Cal.com, einen Dienst aus den USA. Den Kalender laden wir erst nach Ihrem Klick, vorher geht keine Anfrage an Cal.com.</p>
-            </div>
 
-            <h3 id="termin-wege">5.1 So funktioniert die Buchung</h3>
-            <p>Über dem Kalender steht ein Hinweis zu Cal.com. Erst wenn Sie dort klicken, lädt Ihr Browser die Buchungsseite. Dabei erhält Cal.com Ihre IP-Adresse und Angaben zu Ihrem Browser und kann Cookies oder ähnliche Techniken einsetzen. Ihre Freigabe gilt nur für diesen Seitenaufruf.</p>
-            <p>Über den Link neben dem Hinweis gelangen Sie direkt zu Cal.com, in einem neuen Tab. Dort gilt zusätzlich die Datenschutzerklärung von Cal.com.</p>
-            <p>Haben Sie vorher das Formular ausgefüllt, übernehmen wir Name, E-Mail-Adresse, Thema und Nachricht in die Buchung. Sie sehen die Angaben vor dem Buchen und können sie ändern. Möchten Sie Cal.com nicht nutzen, schreiben Sie uns, dann finden wir den Termin per E-Mail.</p>
-
-            <h3 id="termin-daten">5.2 Welche Daten wir verarbeiten</h3>
-            <div class="re-tabelle">
-              <table>
-                <thead><tr><th scope="col">Was</th><th scope="col">Welche Daten</th><th scope="col">Wozu</th><th scope="col">Rechtsgrundlage</th><th scope="col">Wie lange</th><th scope="col">Wer bekommt sie</th></tr></thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Kalender laden</th>
-                    <td data-label="Welche Daten">IP-Adresse, Angaben zum Browser, Cookies und ähnliche Techniken von Cal.com</td>
-                    <td data-label="Wozu">Buchungsseite anzeigen</td>
-                    <td data-label="Rechtsgrundlage">Einwilligung durch Ihren Klick (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO, §&nbsp;25 Abs.&nbsp;1 TDDDG)</td>
-                    <td data-label="Wie lange">Die Freigabe gilt für diesen Seitenaufruf. Protokolldaten bei Cal.com nach den Fristen des Anbieters.</td>
-                    <td data-label="Wer bekommt sie">Cal.com, Inc. (USA, Data Privacy Framework)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Terminbuchung</th>
-                    <td data-label="Welche Daten">Name, E-Mail-Adresse, gewählter Termin, Thema, Firma, Nachricht</td>
-                    <td data-label="Wozu">Termin vereinbaren, Gespräch führen</td>
-                    <td data-label="Rechtsgrundlage">Vertrag, hier die Anbahnung einer Zusammenarbeit (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO)</td>
-                    <td data-label="Wie lange">6 Monate nach dem Termin. Wird daraus ein Auftrag, wie unter „Kampagne und Vertrag“ (<a href="#kontaktformular">Abschnitt 4</a>).</td>
-                    <td data-label="Wer bekommt sie">Cal.com, Inc. (USA, Auftragsverarbeiter, Data Privacy Framework)</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h3 id="termin-drittland">5.3 Übermittlung in die USA</h3>
-            <p>Cal.com, Inc. sitzt in den USA und ist nach dem EU-US Data Privacy Framework zertifiziert. Für zertifizierte Unternehmen gilt der Angemessenheitsbeschluss der EU-Kommission vom 10. Juli 2023 (Art.&nbsp;45 DSGVO). Cal.com arbeitet für uns auf Grundlage eines Vertrags nach Art.&nbsp;28 DSGVO.</p>
-          </section>
-          -->
-
-          <!-- 5 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="ansprache">
             <h2 id="ansprache">5. Wenn wir Unternehmen ansprechen</h2>
             <div class="re-kurz">
@@ -307,7 +222,6 @@
             <p>Sie können der Ansprache jederzeit ohne Angabe von Gründen widersprechen (Art.&nbsp;21 Abs.&nbsp;2 und 3 DSGVO). Eine kurze Antwort auf unsere Nachricht oder eine Mail an <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a> genügt. Danach sprechen wir Sie nicht mehr an. Wir behalten nur einen Sperrvermerk mit Ihrem Namen und Ihrer E-Mail-Adresse, damit das so bleibt.</p>
           </section>
 
-          <!-- 6 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="browser-speicher">
             <h2 id="browser-speicher">6. Browser-Speicher statt Cookies</h2>
             <div class="re-kurz">
@@ -315,7 +229,7 @@
               <p>Die Business-Seite setzt keine Cookies für Analyse oder Werbung ein. Ihr Browser merkt sich nur ein paar Anzeige-Zustände und Ihren Stand in der Beispiel-Umfrage, alles auf Ihrem Gerät.</p>
             </div>
 
-            <p>Auf der Business-Seite laufen keine Analyse-Werkzeuge, keine Werbe-Cookies und keine Pixel. Social-Plugins betten wir nicht ein. <!-- Cal.com ausgeblendet: Cookies von Cal.com entstehen erst, wenn Sie den Kalender laden (Abschnitt 5). --></p>
+            <p>Auf der Business-Seite laufen keine Analyse-Werkzeuge, keine Werbe-Cookies und keine Pixel. Social-Plugins betten wir nicht ein. </p>
             <p>Einige Funktionen speichern kleine Einträge im Speicher Ihres Browsers (sessionStorage und localStorage). Erlaubt ist das ohne Einwilligung, wenn es für eine Funktion, die Sie ausdrücklich nutzen, unbedingt erforderlich ist (§&nbsp;25 Abs.&nbsp;2 Nr.&nbsp;2 TDDDG). Die Einträge bleiben auf Ihrem Gerät, wir bekommen sie nicht. Das gilt auch für Ihre Antworten in der Beispiel-Umfrage.</p>
             <p>Einträge für die Sitzung löscht Ihr Browser, wenn Sie den Tab schließen. Dauerhafte Einträge löschen Sie in den Einstellungen Ihres Browsers, meist unter „Websitedaten löschen“.</p>
             <div class="re-tabelle">
@@ -332,12 +246,11 @@
             </div>
           </section>
 
-          <!-- 7 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="dienstleister">
             <h2 id="dienstleister">7. Dienstleister und Drittland</h2>
             <div class="re-kurz">
               <p class="re-kurz__titel">Kurz gesagt</p>
-              <p>Unsere Dienstleister arbeiten in unserem Auftrag und nur nach unseren Weisungen, mit Sitz oder Servern in der EU. <!-- Cal.com ausgeblendet: Die einzige Ausnahme ist Cal.com für die Terminbuchung. --></p>
+              <p>Unsere Dienstleister arbeiten in unserem Auftrag und nur nach unseren Weisungen, mit Sitz oder Servern in der EU. </p>
             </div>
 
             <p>Jeder Auftragsverarbeiter arbeitet auf Grundlage eines Vertrags nach Art.&nbsp;28 DSGVO. Für das Hosting nennen wir hier die Art des Dienstleisters, den Namen des Anbieters nennen wir Ihnen auf Anfrage.</p>
@@ -349,7 +262,6 @@
                   <tr><th scope="row">Hetzner Online GmbH</th><td data-label="Wofür">Server und Datenbank für das Kontaktformular</td><td data-label="Wo">Deutschland</td><td data-label="Rolle">Auftragsverarbeiter (<a href="#formular-drittland">4.1</a>)</td></tr>
                   <tr><th scope="row">Brevo (Sendinblue GmbH)</th><td data-label="Wofür">Weiterleitung der Anfrage per Mail</td><td data-label="Wo">EU</td><td data-label="Rolle">Auftragsverarbeiter (<a href="#formular-drittland">4.1</a>)</td></tr>
                   <tr><th scope="row">IONOS SE</th><td data-label="Wofür">unser Postfach info@snägs.de</td><td data-label="Wo">Deutschland</td><td data-label="Rolle">Auftragsverarbeiter</td></tr>
-                  <!-- Cal.com ausgeblendet: <tr><th scope="row">Cal.com, Inc.</th><td>Terminbuchung</td><td>USA</td><td>Auftragsverarbeiter, Data Privacy Framework (5.3)</td></tr> -->
                   <tr><th scope="row">LinkedIn Ireland Unlimited Company</th><td data-label="Wofür">Nachrichten, wenn wir Sie dort anschreiben</td><td data-label="Wo">Irland</td><td data-label="Rolle">eigene Verantwortung</td></tr>
                   <tr><th scope="row">Behörden und Gerichte</th><td data-label="Wofür">nur, wenn ein Gesetz uns dazu verpflichtet</td><td data-label="Wo">–</td><td data-label="Rolle">gesetzliche Pflicht (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;c DSGVO)</td></tr>
                 </tbody>
@@ -358,7 +270,6 @@
             <p>Personenbezogene Daten verkaufen wir nicht. Für Werbezwecke Dritter geben wir sie an niemanden weiter.</p>
           </section>
 
-          <!-- 8 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="ihre-rechte">
             <h2 id="ihre-rechte">8. Ihre Rechte</h2>
             <div class="re-kurz">
@@ -387,7 +298,6 @@
             <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art.&nbsp;77 DSGVO). Federführend für uns ist die Autoriteit Persoonsgegevens, Postbus 93374, 2509 AJ Den Haag, Niederlande (<a href="https://autoriteitpersoonsgegevens.nl" rel="noopener">autoriteitpersoonsgegevens.nl</a>). Sie können sich aber auch an jede deutsche Aufsichtsbehörde wenden, zum Beispiel an die Behörde des Bundeslands, in dem Ihr Unternehmen sitzt. Sie stimmt sich dann mit der niederländischen Behörde ab.</p>
           </section>
 
-          <!-- 9 ────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="aenderungen">
             <h2 id="aenderungen">9. Änderungen</h2>
             <div class="re-kurz">
@@ -397,10 +307,8 @@
 
             <p>Brauchen wir für etwas Neues Ihre Einwilligung, fragen wir vorher. Diese Fassung hat den Stand 14. November 2026.</p>
           </section>
-          <!-- INHALT ENDE -->
         </article>
 
-        <!-- Desktop: mitlaufende Seitenleiste mit allen Rechtstexten und „Auf dieser Seite“ (Scrollspy) -->
         <aside class="legal-aside re-seite" aria-label="Rechtliches">
           <div class="re-seite__karte">
             <p class="re-seite__titel">Rechtliches</p>
