@@ -1,0 +1,1 @@
+import{r as e}from"./pinsel-CNxfrsZn.js";export{e as legePinsel};

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="data:," />
+    <title>Wege · Labor v2</title>
+    <link rel="preload" href="/snaegs-staging/vorschau/claude-version-chris/fonts/tiktok-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      /* Nur die Demo: Stellvertreter-Sektionen, damit Kopf, Karten, Daumenleiste und Fokus etwas zu tun haben */
+      body { margin: 0; font-family: "TikTok Sans", system-ui, sans-serif; color: #3a3d37; }
+      .demo { position: relative; padding: 64px var(--v2-rand); min-height: 82svh; display: grid; align-content: center; gap: 16px; }
+      .demo h1, .demo h2 { margin: 0; color: #191d16; font-weight: 600; font-variation-settings: "opsz" 36, "slnt" -2, "wdth" 76; line-height: 0.95; text-wrap: balance; }
+      .demo h1 { font-size: clamp(44px, 12vw, 120px); }
+      .demo h2 { font-size: clamp(36px, 9.6vw, 88px); }
+      .demo p { margin: 0; max-width: 34ch; font-size: 18px; line-height: 1.4; }
+      .demo .klein { font-size: 14px; color: #6b6a66; }
+      .demo.v2-nacht h2 { color: #f7f6f2; }
+      .demo--violett { background: rgb(124 92 191 / 0.16); }
+      .demo__chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; padding: 0; list-style: none; }
+      .demo__chips li { padding: 7px 12px; border-radius: 999px; background: #fbfaf7; box-shadow: inset 0 0 0 1px rgb(25 29 22 / 0.18); font-size: 14.5px; font-weight: 520; }
+      .demo__objekt { width: 140px; height: 180px; border-radius: 24px 24px 18px 18px; background: #e24a62; display: grid; place-items: center; color: #fbfaf7; font-weight: 640; }
+      .demo__fuss { padding: 32px var(--v2-rand) 40px; color: #6b6a66; font-size: 14px; }
+    </style>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-version-chris/assets/wege-B0nPhF8m.js"></script>
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/modulepreload-polyfill-Dezn_h7o.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/papier-CrW1Esd2.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/rolldown-runtime-CNC7AqOf.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/gesten-ixPz39Q0.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/spur-C8dCWvaU.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/platz-CDsVTY1v.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/schrift-hand-DK7j0mFe.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/emotion-DSqOXOuC.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/pinsel-CNxfrsZn.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/gefuehle-DmIQhzoI.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/haende-DtWJ-JtE.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/dynamik-CdvZviu7.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/umgebung-bblh2Vdy.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/klecks-wQxngrI3.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/seite-n3rSAB_O.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/preload-helper-CGtnkvrg.js">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/style-B_v_6glp.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/wege-BgRUmtqA.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-version-chris/assets/wege-Biq-cBtr.css">
+  </head>
+  <body data-seite="testerclub">
+    <div data-v2="kopf"></div>
+    <main id="inhalt">
+      <section class="demo" data-fokus>
+        <h1>Neue Produkte gratis testen, bevor sie im Regal stehen.</h1>
+        <p>Du testest, was es noch nicht im Laden gibt, und sagst der Marke, was du denkst.</p>
+        <ul class="demo__chips"><li>Vorregistrieren</li><li>Paket bekommen</li><li>Meinung sagen</li></ul>
+        <div><a class="sk-cta" href="/snaegs-staging/vorschau/claude-version-chris/vorregistrierung.html?von=wege-labor-hero" data-hauptknopf data-vorreg="hero" data-cta="haupt"><span class="sk-cta__text">Jetzt voranmelden</span><span class="sk-cta__bonus" aria-hidden="true"><span class="v2-muenze" data-muenze></span><span class="sk-cta__plus">+250</span></span><span class="v2-sr sk-cta__sr">, 250 Startpunkte</span></a></div>
+        <p class="klein">Ab 18. Start im Januar 2027.</p>
+      </section>
+      <section class="demo v2-nacht" data-fokus>
+        <h2>So einfach geht's.</h2>
+        <p>Schwarze Sektion mit Filzkante oben und unten (.v2-nacht). Der Stempeldruck wird hier Papier.</p>
+      </section>
+      <section class="demo" data-fokus>
+        <h2>Neu, bevor's jeder kennt.</h2>
+        <p>Ein Objekt der Seite, per tippbar(el, { art: "objekt", hinweis: "Antippen" }) als tippbar erkennbar:</p>
+        <div class="demo__objekt" id="demo-dose">nüssje</div>
+      </section>
+      <section class="demo demo--violett" data-fokus>
+        <h2>Dein Urteil zählt.</h2>
+        <p>Violettes Feld. Weiter unten liegt ein zweiter Hauptknopf, solange er im Bild ist, geht die Daumenleiste weg.</p>
+        <div><a class="sk-cta" href="/snaegs-staging/vorschau/claude-version-chris/vorregistrierung.html?von=wege-labor-urteil" data-hauptknopf data-vorreg="urteil"><span class="sk-cta__text">Jetzt voranmelden</span><span class="sk-cta__bonus" aria-hidden="true"><span class="v2-muenze" data-muenze></span><span class="sk-cta__plus">+250</span></span><span class="v2-sr sk-cta__sr">, 250 Startpunkte</span></a></div>
+      </section>
+      <section class="demo v2-nacht" data-fokus>
+        <h2>Boxen, die keiner kaufen kann.</h2>
+        <p>Zweite schwarze Sektion.</p>
+      </section>
+      <section class="demo" data-fokus>
+        <h2>Wo ist der Haken?</h2>
+        <p>Es gibt keinen. Alles ist gratis.</p>
+      </section>
+      <div data-v2="naechste"></div>
+    </main>
+    <footer class="demo__fuss">Where Brands Meet People. Marken erleben. Spielerisch verbinden.</footer>
+    <div data-v2="daumen"></div>
+  </body>
+</html>
