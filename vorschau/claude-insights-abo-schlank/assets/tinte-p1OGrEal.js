@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-Ce495POl.js";export{e as tinteSofort};

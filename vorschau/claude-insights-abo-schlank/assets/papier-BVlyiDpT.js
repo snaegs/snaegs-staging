@@ -1,1 +1,0 @@
-import{t as e}from"./papier-CWytDOf7.js";export{e as legePapier};

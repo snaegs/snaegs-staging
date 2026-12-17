@@ -1,0 +1,1 @@
+import{d as e}from"./tinte-AkuScpUI.js";export{e as tinteSofort};
