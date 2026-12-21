@@ -1,0 +1,1 @@
+import{t as e}from"./motive-symbole-D1tPpCN3.js";export{e as MOTIVE};

@@ -1,0 +1,1 @@
+import{t as e}from"./papier-CUBBaYIN.js";export{e as legePapier};
