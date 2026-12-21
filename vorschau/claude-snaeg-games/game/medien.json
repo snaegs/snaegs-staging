@@ -1,0 +1,164 @@
+{
+  "videos": [
+    {
+      "id": "snaegs-9x16",
+      "titel": "SNÄGS Game-Trailer",
+      "format": "9x16",
+      "info": "mp4 1080×1920, 19.6 s, 30 fps, 3.86 MB",
+      "poster": "game/snaegs-trailer-9x16-poster.webp",
+      "dateien": [
+        {
+          "pfad": "game/snaegs-trailer-9x16.mp4",
+          "typ": "video/mp4"
+        },
+        {
+          "pfad": "game/snaegs-trailer-9x16.webm",
+          "typ": "video/webm"
+        }
+      ]
+    },
+    {
+      "id": "nuessje-9x16",
+      "titel": "nüssje Brand Game, 9:16 (du)",
+      "format": "9x16",
+      "info": "mp4 1080×1920, 24.0 s, 30 fps, 4.91 MB",
+      "poster": "game/marke/nuessje/brand-game-9x16-poster.webp",
+      "dateien": [
+        {
+          "pfad": "game/marke/nuessje/brand-game-9x16.mp4",
+          "typ": "video/mp4"
+        },
+        {
+          "pfad": "game/marke/nuessje/brand-game-9x16.webm",
+          "typ": "video/webm"
+        }
+      ]
+    },
+    {
+      "id": "nuessje-16x9",
+      "titel": "nüssje Brand Game, 16:9 (Business, Sie)",
+      "format": "16x9",
+      "info": "mp4 1920×1080, 24.0 s, 30 fps, 4.88 MB",
+      "poster": "game/marke/nuessje/brand-game-16x9-poster.webp",
+      "dateien": [
+        {
+          "pfad": "game/marke/nuessje/brand-game-16x9.mp4",
+          "typ": "video/mp4"
+        },
+        {
+          "pfad": "game/marke/nuessje/brand-game-16x9.webm",
+          "typ": "video/webm"
+        }
+      ]
+    },
+    {
+      "id": "nuessje-kombo",
+      "titel": "Schleife: Kombo mit nüssje-Steinen",
+      "format": "9x16",
+      "info": "mp4 1080×1920, 6.7 s, 30 fps, 1.60 MB",
+      "poster": "game/marke/nuessje/schleife-kombo-poster.webp",
+      "dateien": [
+        {
+          "pfad": "game/marke/nuessje/schleife-kombo.mp4",
+          "typ": "video/mp4"
+        },
+        {
+          "pfad": "game/marke/nuessje/schleife-kombo.webm",
+          "typ": "video/webm"
+        }
+      ],
+      "webp": "game/marke/nuessje/schleife-kombo.webp"
+    },
+    {
+      "id": "nuessje-stern",
+      "titel": "Schleife: Brand Star verdient, 6 von 10",
+      "format": "9x16",
+      "info": "mp4 1080×1920, 5.6 s, 30 fps, 1.28 MB",
+      "poster": "game/marke/nuessje/schleife-stern-poster.webp",
+      "dateien": [
+        {
+          "pfad": "game/marke/nuessje/schleife-stern.mp4",
+          "typ": "video/mp4"
+        },
+        {
+          "pfad": "game/marke/nuessje/schleife-stern.webm",
+          "typ": "video/webm"
+        }
+      ],
+      "webp": "game/marke/nuessje/schleife-stern.webp"
+    }
+  ],
+  "bilder": [
+    {
+      "titel": "Gameplay in Markenhaut (9:16)",
+      "format": "9x16",
+      "alt": "Brand Game nüssje im Handy: Kombo mit nüssje-Steinen, Erdbeer-Splash",
+      "png": "game/marke/nuessje/bild-spiel-9x16.png",
+      "webp": "game/marke/nuessje/bild-spiel-9x16.webp"
+    },
+    {
+      "titel": "Drei Markenfragen vor dem Spiel (9:16)",
+      "format": "9x16",
+      "alt": "Brand Game nüssje im Handy: Markenfrage 2 von 3",
+      "png": "game/marke/nuessje/bild-fragen-9x16.png",
+      "webp": "game/marke/nuessje/bild-fragen-9x16.webp"
+    },
+    {
+      "titel": "Brand Star verdient: 6 von 10 (9:16)",
+      "format": "9x16",
+      "alt": "Brand Game nüssje im Handy: ein neuer Brand Star, Fortschritt 6 von 10",
+      "png": "game/marke/nuessje/bild-sterne-9x16.png",
+      "webp": "game/marke/nuessje/bild-sterne-9x16.webp"
+    },
+    {
+      "titel": "Endkarte (9:16)",
+      "format": "9x16",
+      "alt": "Endkarte nüssje Brand Game mit Packshot Strawberry Cheesecake",
+      "png": "game/marke/nuessje/bild-endkarte-9x16.png",
+      "webp": "game/marke/nuessje/bild-endkarte-9x16.webp"
+    },
+    {
+      "titel": "Intro: das Produkt als Held (9:16)",
+      "format": "9x16",
+      "alt": "Intro nüssje Strawberry Cheesecake mit Erdbeer-Splash",
+      "png": "game/marke/nuessje/bild-intro-9x16.png",
+      "webp": "game/marke/nuessje/bild-intro-9x16.webp"
+    },
+    {
+      "titel": "Gameplay in Markenhaut (16:9)",
+      "format": "16x9",
+      "alt": "Brand Game nüssje im Handy: Kombo mit nüssje-Steinen, Erdbeer-Splash",
+      "png": "game/marke/nuessje/bild-spiel-16x9.png",
+      "webp": "game/marke/nuessje/bild-spiel-16x9.webp"
+    },
+    {
+      "titel": "Drei Markenfragen vor dem Spiel (16:9)",
+      "format": "16x9",
+      "alt": "Brand Game nüssje im Handy: Markenfrage 2 von 3",
+      "png": "game/marke/nuessje/bild-fragen-16x9.png",
+      "webp": "game/marke/nuessje/bild-fragen-16x9.webp"
+    },
+    {
+      "titel": "Brand Star verdient: 6 von 10 (16:9)",
+      "format": "16x9",
+      "alt": "Brand Game nüssje im Handy: ein neuer Brand Star, Fortschritt 6 von 10",
+      "png": "game/marke/nuessje/bild-sterne-16x9.png",
+      "webp": "game/marke/nuessje/bild-sterne-16x9.webp"
+    },
+    {
+      "titel": "Endkarte (16:9)",
+      "format": "16x9",
+      "alt": "Endkarte nüssje Brand Game mit Packshot Strawberry Cheesecake",
+      "png": "game/marke/nuessje/bild-endkarte-16x9.png",
+      "webp": "game/marke/nuessje/bild-endkarte-16x9.webp"
+    },
+    {
+      "titel": "Intro: das Produkt als Held (16:9)",
+      "format": "16x9",
+      "alt": "Intro nüssje Strawberry Cheesecake mit Erdbeer-Splash",
+      "png": "game/marke/nuessje/bild-intro-16x9.png",
+      "webp": "game/marke/nuessje/bild-intro-16x9.webp"
+    }
+  ],
+  "stand": "2026-12-03"
+}

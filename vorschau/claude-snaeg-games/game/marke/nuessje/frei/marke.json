@@ -1,0 +1,97 @@
+{
+  "id": "nuessje",
+  "name": "nüssje",
+  "produkt": "Strawberry Cheesecake",
+  "hinweis": "Showcase-Marke (fiktiv) für Beispiele; öffentlich immer als Beispiel kennzeichnen",
+  "pfade": "relativ zu public/ (im Code: import.meta.env.BASE_URL + pfad)",
+  "farben": {
+    "rot": "#c8102e",
+    "rotHell": "#e20d18",
+    "blau": "#0434a1",
+    "gold": "#c9a24a",
+    "erdbeere": "#e2232f",
+    "rosa": "#f29bb0",
+    "rosaHell": "#fbe6e1",
+    "creme": "#fbf3e6",
+    "cheesecake": "#f0d29a",
+    "keks": "#c98146",
+    "erdnuss": "#d8b48c",
+    "beere": "#97133a"
+  },
+  "rollen": {
+    "kopf": "#c8102e",
+    "vs": "#c8102e",
+    "rahmen": "#c8102e",
+    "steine": {
+      "erdbeere": "#e2232f",
+      "creme": "#f29bb0",
+      "cheesecake": "#f0d29a",
+      "erdnuss": "#c98146"
+    },
+    "papier": "#fbf2ef",
+    "brandStar": "#c8102e"
+  },
+  "logo": "produkte/nuessje/logo-480.webp",
+  "packshot": "produkte/nuessje/packshot-960.webp",
+  "packshotKlein": "produkte/nuessje/packshot-640.webp",
+  "packshotAlt": "Dose nüssje Strawberry Cheesecake Erdnüsse",
+  "fragenKopf": "3 kurze Markenfragen",
+  "fragen": [
+    {
+      "frage": "Wo stehst du mit nüssje?",
+      "antworten": [
+        "Noch nie gesehen",
+        "Schon gesehen",
+        "Schon probiert",
+        "Schon gekauft"
+      ],
+      "gewaehlt": "Schon probiert"
+    },
+    {
+      "frage": "Wann würdest du zur Dose greifen?",
+      "antworten": [
+        "Beim Zocken",
+        "Auf dem Sofa",
+        "Unterwegs",
+        "Mit Freunden"
+      ],
+      "gewaehlt": "Beim Zocken"
+    },
+    {
+      "frage": "Welche Zeile bleibt hängen?",
+      "antworten": [
+        "Wie Cheesecake. Nur knuspriger.",
+        "Dein Snack für den nächsten Run.",
+        "Erdnüsse mit Twist."
+      ],
+      "gewaehlt": "Wie Cheesecake. Nur knuspriger."
+    }
+  ],
+  "sterne": {
+    "gesamt": 10,
+    "imSpiel": 6,
+    "farbe": "#c8102e"
+  },
+  "alt": {
+    "handy-spiel.webp": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "handy-spiel-720.webp": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "handy-spiel-snaegs.webp": "Handy mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "handy-spiel-snaegs-720.webp": "Handy mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "handy-fragen.webp": "Handy mit dem nüssje Brand Game vor dem Spiel: „3 kurze Markenfragen“, Frage „Wo stehst du mit nüssje?“, gewählt ist „Schon probiert“",
+    "handy-fragen-720.webp": "Handy mit dem nüssje Brand Game vor dem Spiel: „3 kurze Markenfragen“, Frage „Wo stehst du mit nüssje?“, gewählt ist „Schon probiert“",
+    "handy-stern.webp": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake",
+    "handy-stern-720.webp": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake",
+    "handy-verlosung.webp": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn",
+    "handy-verlosung-720.webp": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn",
+    "bildschirm-spiel.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "bildschirm-spiel-360.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "bildschirm-spiel-snaegs.webp": "Bildschirm ohne Gerät mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "bildschirm-spiel-snaegs-360.webp": "Bildschirm ohne Gerät mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett",
+    "bildschirm-fragen.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game vor dem Spiel: „3 kurze Markenfragen“, Frage „Wo stehst du mit nüssje?“, gewählt ist „Schon probiert“",
+    "bildschirm-fragen-360.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game vor dem Spiel: „3 kurze Markenfragen“, Frage „Wo stehst du mit nüssje?“, gewählt ist „Schon probiert“",
+    "bildschirm-stern.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake",
+    "bildschirm-stern-360.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake",
+    "bildschirm-verlosung.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn",
+    "bildschirm-verlosung-360.webp": "Bildschirm ohne Gerät mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
+  }
+}

@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-snaeg-games/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};

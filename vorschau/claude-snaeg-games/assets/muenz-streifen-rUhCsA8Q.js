@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-snaeg-games/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};

@@ -1,0 +1,137 @@
+{
+  "stand": "2026-12-03",
+  "fertig": true,
+  "hinweis": "Fiktive Markenbeispiele; Kamera und Zuschnitt aller Handys wie handy-spiel (frei.json zuschnitt); Pfade relativ zu public/",
+  "sterne": "markenfarbe",
+  "pops": "Produktteile: nüssje Erdnüsse, Cheesecake, Dose; sprüdje Zitrone, Minze, Bläschen, Dose; Beerle Heidelbeeren, Hafer, Riegel",
+  "dateien": [
+    {
+      "marke": "nuessje",
+      "datei": "buehne-schleife.webp",
+      "pfad": "produkte/nuessje/brand-game/buehne-schleife.webp",
+      "art": "schleife",
+      "breite": 682,
+      "hoehe": 1400,
+      "bytes": 1809862,
+      "bilder": 53,
+      "dauerMs": 3819,
+      "schleife": true,
+      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett; kurze Schleife mit zwei Kombos",
+      "poster": "buehne-poster.webp"
+    },
+    {
+      "marke": "nuessje",
+      "datei": "buehne-schleife-720.webp",
+      "pfad": "produkte/nuessje/brand-game/buehne-schleife-720.webp",
+      "art": "schleife",
+      "breite": 351,
+      "hoehe": 720,
+      "bytes": 880916,
+      "bilder": 53,
+      "dauerMs": 3819,
+      "schleife": true,
+      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett; kurze Schleife mit zwei Kombos",
+      "poster": "buehne-poster-720.webp"
+    },
+    {
+      "marke": "nuessje",
+      "datei": "buehne-poster.webp",
+      "pfad": "produkte/nuessje/brand-game/buehne-poster.webp",
+      "art": "poster",
+      "breite": 682,
+      "hoehe": 1400,
+      "bytes": 118042,
+      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "nuessje",
+      "datei": "buehne-poster-720.webp",
+      "pfad": "produkte/nuessje/brand-game/buehne-poster-720.webp",
+      "art": "poster",
+      "breite": 351,
+      "hoehe": 720,
+      "bytes": 50534,
+      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "spruedje",
+      "datei": "handy-spiel.webp",
+      "pfad": "produkte/spruedje/brand-game/handy-spiel.webp",
+      "art": "handy",
+      "breite": 682,
+      "hoehe": 1400,
+      "bytes": 115490,
+      "alt": "Handy mit dem sprüdje Brand Game mitten im Spiel: sprüdje-Logo im Kopf, VS in sprüdje-Teal, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Zitrone, Minze und Teal mit Bläschen, Schild „Kombo ×3“, Zitronenscheiben, Minzblätter und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "spruedje",
+      "datei": "handy-spiel-720.webp",
+      "pfad": "produkte/spruedje/brand-game/handy-spiel-720.webp",
+      "art": "handy",
+      "breite": 351,
+      "hoehe": 720,
+      "bytes": 48796,
+      "alt": "Handy mit dem sprüdje Brand Game mitten im Spiel: sprüdje-Logo im Kopf, VS in sprüdje-Teal, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Zitrone, Minze und Teal mit Bläschen, Schild „Kombo ×3“, Zitronenscheiben, Minzblätter und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "spruedje",
+      "datei": "bildschirm-spiel.webp",
+      "pfad": "produkte/spruedje/brand-game/bildschirm-spiel.webp",
+      "art": "bildschirm",
+      "breite": 780,
+      "hoehe": 1690,
+      "bytes": 133916,
+      "alt": "Bildschirm ohne Gerät mit dem sprüdje Brand Game mitten im Spiel: sprüdje-Logo im Kopf, VS in sprüdje-Teal, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Zitrone, Minze und Teal mit Bläschen, Schild „Kombo ×3“, Zitronenscheiben, Minzblätter und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "spruedje",
+      "datei": "bildschirm-spiel-360.webp",
+      "pfad": "produkte/spruedje/brand-game/bildschirm-spiel-360.webp",
+      "art": "bildschirm",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 39424,
+      "alt": "Bildschirm ohne Gerät mit dem sprüdje Brand Game mitten im Spiel: sprüdje-Logo im Kopf, VS in sprüdje-Teal, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Zitrone, Minze und Teal mit Bläschen, Schild „Kombo ×3“, Zitronenscheiben, Minzblätter und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "beerle",
+      "datei": "handy-spiel.webp",
+      "pfad": "produkte/beerle/brand-game/handy-spiel.webp",
+      "art": "handy",
+      "breite": 682,
+      "hoehe": 1400,
+      "bytes": 107598,
+      "alt": "Handy mit dem Beerle Brand Game mitten im Spiel: Beerle-Logo im Kopf, VS in Beerle-Indigo, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Heidelbeere, Hafer, Creme und Blattgrün, Schild „Kombo ×3“, Heidelbeeren, Haferflocken und der Riegel fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "beerle",
+      "datei": "handy-spiel-720.webp",
+      "pfad": "produkte/beerle/brand-game/handy-spiel-720.webp",
+      "art": "handy",
+      "breite": 351,
+      "hoehe": 720,
+      "bytes": 47156,
+      "alt": "Handy mit dem Beerle Brand Game mitten im Spiel: Beerle-Logo im Kopf, VS in Beerle-Indigo, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Heidelbeere, Hafer, Creme und Blattgrün, Schild „Kombo ×3“, Heidelbeeren, Haferflocken und der Riegel fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "beerle",
+      "datei": "bildschirm-spiel.webp",
+      "pfad": "produkte/beerle/brand-game/bildschirm-spiel.webp",
+      "art": "bildschirm",
+      "breite": 780,
+      "hoehe": 1690,
+      "bytes": 122376,
+      "alt": "Bildschirm ohne Gerät mit dem Beerle Brand Game mitten im Spiel: Beerle-Logo im Kopf, VS in Beerle-Indigo, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Heidelbeere, Hafer, Creme und Blattgrün, Schild „Kombo ×3“, Heidelbeeren, Haferflocken und der Riegel fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "marke": "beerle",
+      "datei": "bildschirm-spiel-360.webp",
+      "pfad": "produkte/beerle/brand-game/bildschirm-spiel-360.webp",
+      "art": "bildschirm",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 39642,
+      "alt": "Bildschirm ohne Gerät mit dem Beerle Brand Game mitten im Spiel: Beerle-Logo im Kopf, VS in Beerle-Indigo, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Heidelbeere, Hafer, Creme und Blattgrün, Schild „Kombo ×3“, Heidelbeeren, Haferflocken und der Riegel fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    }
+  ]
+}
