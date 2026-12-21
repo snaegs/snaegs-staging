@@ -1,0 +1,1 @@
+import{d as e}from"./tinte-CLfbTGmv.js";export{e as tinteSofort};
