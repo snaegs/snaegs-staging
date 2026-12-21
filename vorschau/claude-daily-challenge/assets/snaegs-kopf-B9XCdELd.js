@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-daily-challenge/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};

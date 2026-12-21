@@ -1,0 +1,85 @@
+/* ================================================================
+   Daily Challenge (Christian Scholz, Daily-Challenge-Briefing 12/2026 §10–§12): was die Seite gegenüber der Game Arena neu
+   braucht. Hero mit dem Daily-Challenge-Handy (site/v2/challenge) statt des Trailers, die Formate-Sektion „Jeden Tag etwas
+   Neues.“, das kleine Handy am Spielzettel, Brand-Challenge-Bilder im Format des Handy-Rahmens (480 × 890), Founder-Frist am
+   Schluss. CI-Töne, Motive und Bilder wie überall; kein filter, kein backdrop-filter.
+   ================================================================ */
+
+/* Hero: Hinweis unter dem Satz, das Handy steht statt des Trailers auf der Bühne */
+.ar-held__tempo { margin: 8px 0 0; font-size: 15.5px; font-weight: 680; line-height: 1.35; color: var(--grafit); max-width: 34ch; }
+.ar-buehne__teaser--challenge { display: grid; place-items: center; height: auto; padding: 6px 0 2px; -webkit-mask-image: none; mask-image: none; --dc-w: min(66vw, 268px); }
+.ar-buehne__teaser--challenge .dc-handy { margin: 0 auto; }
+.ar-buehne:has(.ar-buehne__teaser--challenge) .ar-stempel { top: 4px; width: min(250px, 72%); }
+.ar-buehne:has(.ar-buehne__teaser--challenge) .ar-stempel__text { font-size: 14.5px; letter-spacing: 0.03em; }
+@media (min-width: 900px) {
+  .ar-held__tempo { font-size: 17px; max-width: 30ch; }
+  .ar-buehne__teaser--challenge { height: auto; --dc-w: min(28vw, 320px); }
+  .ar-buehne:has(.ar-buehne__teaser--challenge) .ar-stempel { width: 320px; top: 6%; }
+  .ar-buehne:has(.ar-buehne__teaser--challenge) .ar-stempel__text { font-size: 19px; }
+}
+
+/* 10.2 · Jeden Tag etwas Neues: vier Formate als Karten mit kleinem Spielfeld (echte Produktmotive) */
+.ar-formate { display: grid; gap: 22px; }
+.ar-formate__titel { font-size: clamp(40px, 11vw, 84px); max-width: 14ch; }
+.ar-formate__unter { margin: 12px 0 0; font-size: 18px; line-height: 1.42; max-width: 40ch; color: var(--tinte); text-wrap: pretty; }
+.ar-formate__liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.ar-format {
+  display: grid; align-content: start; gap: 10px; padding: 10px 10px 14px; border-radius: 16px; background: var(--papier-tief, #ecebe5);
+  box-shadow: inset 0 0 0 1px rgb(25 29 22 / 0.06);
+}
+.ar-format:nth-child(odd) { rotate: -0.6deg; }
+.ar-format:nth-child(even) { rotate: 0.5deg; }
+.ar-format__bild { display: block; }
+.ar-format__bild .dc-bild { border-radius: 11px; box-shadow: 0 1px 0 rgb(25 29 22 / 0.1); }
+.ar-format__text { display: grid; gap: 4px; padding-inline: 2px; }
+.ar-format__text b { font-size: 19px; font-weight: 820; font-variation-settings: "opsz" 22, "wdth" 86; line-height: 1.05; }
+.ar-format__text span { font-size: 14.5px; line-height: 1.35; color: var(--grafit); text-wrap: pretty; }
+.ar-formate__bsp { margin: 0; }
+@media (min-width: 900px) {
+  .ar-formate__kopf { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 40ch); column-gap: 64px; align-items: end; }
+  .ar-formate__unter { font-size: 20px; margin: 0; }
+  .ar-formate__liste { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .ar-format { padding: 12px 12px 18px; }
+  .ar-format__text b { font-size: 22px; }
+  .ar-format__text span { font-size: 15.5px; }
+}
+
+/* 10.3 · das kleine Handy am Spielzettel: Tagesübersicht, die mit dem Zettel mitzählt */
+.ar-punkte__handy:has(.dc-handy) { height: auto; --dc-w: 100%; }
+.ar-punkte__handy > .dc-handy { position: relative; top: auto; translate: none; padding-top: 0; }
+.ar-zeile[data-fertig] .ar-zeile__wie, .ar-zeile.ist-gezaehlt .ar-zeile__wie { color: var(--tinte); font-weight: 680; }
+
+/* 11 · Brand Challenges: Bilder im Format des Handy-Rahmens */
+.bg-buehne__handy--challenge { aspect-ratio: 480 / 890; rotate: 1.6deg; }
+.bg-mini__handy:has(img[src*="brand-challenge"]) { aspect-ratio: 480 / 890; }
+.bg-schirm--challenge { aspect-ratio: 480 / 890; }
+.ar-anker { position: absolute; top: 0; left: 0; width: 1px; height: 1px; }
+
+/* 12 · Schluss: Frist der Founder-Aktion unter dem Satz */
+.ar-fest__frist { margin: 6px 0 0; font-size: 15px; font-weight: 720; color: var(--tinte); }
+
+/* G30 (Headlines ≤ 3 Zeilen bei 390, Wortlaut aus dem Briefing bleibt): Größen für die langen Headlines der Seite */
+.plakat.ar-held__titel { max-width: none; font-size: clamp(36px, 10.4vw, 100px); }
+.ar-doppelt__vor { display: block; margin-bottom: 0.14em; font-size: 0.56em; line-height: 1.05; }
+.ar .plakat.ar-doppelt__titel { font-size: clamp(34px, 9.4vw, 80px); max-width: none; }
+@media (max-width: 899px) { .plakat.ar-brand__titel { font-size: clamp(24px, 7.2vw, 44px); } .ar-brand__umbruch { display: none; } }
+@media (min-width: 900px) {
+  .plakat.ar-held__titel { font-size: clamp(56px, 5.4vw, 96px); }
+  .plakat.ar-punkte__titel { font-size: clamp(44px, 4vw, 64px); }
+  .ar .plakat.ar-doppelt__titel { font-size: clamp(48px, 4.6vw, 72px); max-width: 20ch; }
+}
+
+/* 10.3 · Zeilen mit Challenge-Namen: Stand („abgeschlossen“, „offen“) unter dem Namen, Punkte rechts */
+.ar-punkte .ar-zeile { grid-template-columns: 24px minmax(0, 1fr) auto; grid-template-areas: "k n p" "k w p"; row-gap: 1px; }
+.ar-punkte .ar-zeile > .sb-kasten { grid-area: k; }
+.ar-punkte .ar-zeile__name { grid-area: n; }
+.ar-punkte .ar-zeile__wie { grid-area: w; font-size: 13.5px; line-height: 1.2; }
+.ar-punkte .ar-zeile__plus { grid-area: p; }
+.ar-zettel__kopf { flex-wrap: wrap; row-gap: 2px; }
+
+/* 11 · Karten: „Brand Challenge“ bleibt eine Zeile */
+.bg-karte__art { white-space: nowrap; }
+.bg-buehne .bg-karte--marke .bg-karte__marke { font-size: 14.5px; font-variation-settings: "opsz" 18, "wdth" 86; }
+
+/* App-Knöpfe: „Ab Ende Januar für“ ist länger als „Ab Januar für“; schmale Handys (320) setzen es kleiner */
+@media (max-width: 374px) { .ar-app__text small { font-size: 10.5px; letter-spacing: -0.01em; } .ar-app { gap: 7px; padding-inline: 10px; } }

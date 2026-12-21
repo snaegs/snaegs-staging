@@ -1,0 +1,139 @@
+/* ================================================================
+   SNÄGS Wochenchallenge (23.11.2026, Christian Scholz): Bausteine für Game Arena und Gewinnspiele. Handy 390 × 844 zuerst.
+   Dunkle Optik mit weißen Überschriften und Gold für das, was man holt (§11, §27); Violett = dein Fortschritt.
+   Schritte · Verteilung der 50 Winner Boxen (echte Boxen, Standbilder aus site/rewards/boxen3d.js) · Fortschritt (Beispiel).
+   Nur CI-Farben, kein Glow; Zeichen aus der Asset-Datenbank (woche.js motive).
+   ================================================================ */
+
+/* ── Kopf ── */
+.wc-kopf { display: grid; gap: 12px; }
+.wc-titel { font-size: clamp(34px, 11.4vw, 92px); max-width: none; }
+.v2-nacht .wc-titel { color: var(--papier); }
+.wc-gold { color: var(--gold); }
+.wc-unter { font-size: 17.5px; line-height: 1.38; max-width: 34ch; color: var(--tinte); text-wrap: pretty; }
+.v2-nacht .wc-unter { color: var(--nacht-papier); }
+
+/* ── Drei Schritte (§11) ── */
+.wc-schritte { display: grid; gap: 18px; }
+.wc-schritt { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; align-items: start; }
+.wc-schritt__bild { position: relative; display: block; width: 56px; aspect-ratio: 1; }
+.wc-schritt__text { display: grid; gap: 4px; padding-top: 4px; }
+.wc-schritt__text b { font-size: 19px; line-height: 1.2; font-weight: 720; color: var(--tinte); text-wrap: balance; }
+.wc-schritt__text span { font-size: 15px; line-height: 1.38; color: var(--neben); max-width: 36ch; }
+.v2-nacht .wc-schritt__text b { color: var(--nacht-papier); }
+.v2-nacht .wc-schritt__text span { color: var(--nacht-neben); }
+
+/* ── Verteilung der 50 Winner Boxen (§10): Hauptgewinne, weitere Winner Boxen; keine Plätze ── */
+.wc-verteilung { position: relative; display: grid; gap: 8px; }
+.wc-verteilung__sitz { position: absolute !important; right: 0; top: 4px; width: 64px; height: 4px; pointer-events: none; }
+.wc-verteilung__titel { font-size: 19px; line-height: 1.2; font-weight: 760; font-variation-settings: "opsz" 24, "wdth" 88; color: var(--papier); max-width: calc(100% - 72px); }
+.wc-gruppe { margin-top: 10px !important; font-size: 12.5px; line-height: 1.2; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--nacht-neben); }
+.wc-haupt { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; align-items: start; }
+.wc-preis { display: grid; justify-items: center; gap: 3px; text-align: center; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+/* Boxengröße folgt dem Warenwert (§13: „Boxengrößen … passen zu den Warenwerten“): Breite = Grundbreite × --g, eine Standlinie */
+.wc-preis__boxen { --bmax: min(100%, 112px); display: flex; align-items: flex-end; justify-content: center; width: 100%; height: 96px; }
+.wc-preis__boxen .wc-box { width: calc(var(--bmax) * var(--g, 1)); }
+.wc-preis__wert { font-size: 24px; line-height: 1.05; font-weight: 820; font-variation-settings: "opsz" 24, "wdth" 80; font-variant-numeric: tabular-nums; color: var(--gold); white-space: nowrap; }
+.wc-preis__name { font-size: 13px; line-height: 1.2; color: var(--nacht-neben); text-wrap: balance; }
+.wc-weitere { display: grid; }
+.wc-reihe { display: grid; gap: 8px; padding: 12px 0 14px; border-top: 1px solid rgb(247 246 242 / 0.16); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.wc-reihe__text { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: 15.5px; line-height: 1.3; color: var(--nacht-neben); }
+.wc-reihe__text b { font-weight: 680; color: var(--nacht-papier); }
+.wc-reihe__wert { font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wc-reihe__boxen { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 3px 4px; }
+.wc-reihe__boxen .wc-box { width: var(--bw, 26px); height: auto; }
+.wc-reihe--20 { --bw: 36px; }
+.wc-reihe--15 { --bw: 30px; }
+.wc-reihe--10 { --bw: 24px; }
+/* 23.11. (Chris): kostenloser Versand nach vorn, an der Stelle des früheren Gesamtwert-Satzes */
+.wc-versand { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: center; margin-top: 6px !important; padding: 14px 16px; border: 1.5px solid var(--gold); border-radius: 14px; font-size: 17px; line-height: 1.35; color: var(--nacht-papier); }
+.wc-versand__bild { position: relative; display: block; width: 52px; aspect-ratio: 1; }
+.wc-versand b { color: var(--gold); font-weight: 760; }
+.wc-verteilung .v2-klein { max-width: 40ch; }
+
+/* Boxen: treten Stufe für Stufe auf (woche.js setzt --s je Stufe; animiert wird die Stufe, nicht jede der 50 Boxen:
+   sechs Ebenen statt fünfzig, am Handy mit 4× CPU gemessen), Antippen: die Boxen einer Stufe hüpfen kurz */
+.wc-box { display: block; height: auto; user-select: none; -webkit-user-drag: none; pointer-events: none; transform-origin: 50% 100%; }
+.wc-verteilung [data-wc-boxen] { opacity: 0; transform: translateY(12px) scale(0.86); transform-origin: 50% 100%; transition: opacity 260ms var(--aus), transform 520ms var(--feder); transition-delay: calc(var(--s, 0) * 130ms); }
+.wc-verteilung.ist-da [data-wc-boxen] { opacity: 1; transform: none; }
+.wc-box.ist-hopp { animation: wc-hopp 520ms cubic-bezier(0.3, 1.3, 0.5, 1) both; }
+@keyframes wc-hopp {
+  0% { transform: none; }
+  32% { transform: translateY(-8px) rotate(-3deg); }
+  62% { transform: translateY(0) scale(1.05, 0.94); }
+  100% { transform: none; }
+}
+
+/* Wege weiter (Rewards, Wiki): unterstrichener Satz mit gezeichnetem Pfeil, wie .ar-weg der Game Arena */
+.wc-wege { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.wc-weg {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; color: var(--tinte); font-size: 16px; font-weight: 640;
+  text-decoration: underline rgb(25 29 22 / 0.4) 1.5px; text-underline-offset: 5px; white-space: nowrap;
+}
+.wc-weg__pfeil { position: relative; width: 28px; height: 16px; flex: none; }
+.v2-nacht .wc-weg { color: var(--papier); text-decoration-color: rgb(247 246 242 / 0.42); }
+@media (hover: hover) { .wc-weg:hover { text-decoration-color: currentColor; } }
+
+/* ── Fortschritt als Beispiel (§12): Karte im Papier-Stil, zwei Zustände in derselben Zelle (keine Höhensprünge) ── */
+.wc-fortschritt { position: relative; margin: 0; display: grid; gap: 10px; width: min(100%, 420px); }
+.wc-karte {
+  --anteil: 0.68;
+  position: relative; display: grid; gap: 12px; padding: 16px 18px 18px; border-radius: var(--karte-r, 16px);
+  background: var(--v2-bogen, var(--papier)); color: var(--tinte); box-shadow: var(--karte-schatten), inset 0 0 0 1px rgb(25 29 22 / 0.12);
+}
+.wc-karte__sitz { position: absolute; left: 0; right: 0; top: -2px; height: 4px; pointer-events: none; }
+.wc-karte__kopf { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wc-karte__titel { font-size: 13px; line-height: 1.2; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grafit); }
+.wc-karte__bsp { font-size: 12.5px; line-height: 1; font-weight: 640; padding: 5px 9px; border-radius: 999px; border: 1.2px dashed rgb(25 29 22 / 0.4); color: var(--grafit); }
+.wc-wechsel { display: grid; }
+.wc-wechsel > * { grid-area: 1 / 1; display: grid; gap: 4px; align-content: start; transition: opacity 260ms var(--aus); }
+.wc-karte[data-zustand="laeuft"] [data-wc-geschafft],
+.wc-karte[data-zustand="geschafft"] [data-wc-laeuft] { opacity: 0; visibility: hidden; }
+.wc-karte__zahl { position: relative; font-size: 17px; line-height: 1.3; color: var(--tinte); }
+.wc-karte__zahl b { font-size: 32px; line-height: 1; font-weight: 820; font-variation-settings: "opsz" 24, "wdth" 80; font-variant-numeric: tabular-nums; margin-right: 2px; }
+.wc-karte__noch { font-size: 17px; line-height: 1.3; font-weight: 720; color: var(--tinte); }
+.wc-karte__geschafft { display: flex; align-items: center; gap: 10px; font-size: 22px; line-height: 1.15; font-weight: 800; font-variation-settings: "opsz" 24, "wdth" 86; color: var(--tinte); }
+.wc-karte__geschafft .sb-kasten { flex: none; }
+/* +5 je Schritt, kurz über der Zahl */
+.wc-plus { position: absolute; left: 3.4em; top: -4px; font-size: 14px; font-weight: 760; color: var(--violett); opacity: 0; pointer-events: none; }
+.wc-plus.ist-da { animation: wc-plus 340ms ease-out both; }
+@keyframes wc-plus { 0% { opacity: 0; transform: translateY(6px); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(-8px); } }
+.wc-weg { display: grid; grid-template-columns: minmax(0, 1fr) 40px; align-items: center; gap: 10px; }
+.wc-balken { position: relative; height: 14px; border-radius: 999px; background: var(--papier-tief); box-shadow: inset 0 0 0 1.5px var(--tinte); overflow: hidden; }
+.wc-balken__fuell { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--anteil) * 100%); border-radius: inherit; background: var(--violett); box-shadow: inset 0 0 0 1.5px var(--tinte); transition: width 300ms var(--aus), background-color 300ms; }
+.wc-karte[data-zustand="geschafft"] .wc-balken__fuell { width: 100%; background: var(--gold); }
+.wc-weg__box { width: 40px; height: auto; }
+.wc-karte__frist { font-size: 15px; line-height: 1.35; color: var(--grafit); }
+.wc-karte__frist b { color: var(--tinte); font-weight: 700; }
+.wc-fortschritt__fuss { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; min-height: 48px; }
+
+@media (min-width: 900px) {
+  .wc-titel { font-size: clamp(52px, 4.6vw, 72px); }
+  .wc-unter { font-size: 19px; max-width: 36ch; }
+  .wc-schritte { gap: 22px; }
+  .wc-schritt { grid-template-columns: 64px minmax(0, 1fr); gap: 18px; }
+  .wc-schritt__bild { width: 64px; }
+  .wc-schritt__text b { font-size: 21px; }
+  .wc-schritt__text span { font-size: 16px; }
+  .wc-preis__boxen { --bmax: min(100%, 176px); height: 150px; }
+  .wc-preis__wert { font-size: 28px; }
+  .wc-preis__name { font-size: 14px; }
+  .wc-reihe--20 { --bw: 44px; }
+  .wc-reihe--15 { --bw: 38px; }
+  .wc-reihe--10 { --bw: 30px; }
+  .wc-karte { padding: 20px 22px 22px; }
+}
+@media (max-width: 340px) {
+  .wc-reihe--20 { --bw: 31px; }
+  .wc-reihe--15 { --bw: 25px; }
+  .wc-reihe--10 { --bw: 21px; }
+  .wc-preis__wert { font-size: 21px; }
+}
+@media (hover: hover) {
+  .wc-preis:hover .wc-preis__name, .wc-reihe:hover .wc-reihe__text b { text-decoration: underline 1.5px rgb(247 246 242 / 0.4); text-underline-offset: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wc-verteilung [data-wc-boxen] { opacity: 1; transform: none; transition: none; }
+  .wc-box.ist-hopp, .wc-plus.ist-da { animation: none; }
+  .wc-balken__fuell, .wc-wechsel > * { transition: none; }
+}
