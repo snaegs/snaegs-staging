@@ -1,0 +1,1 @@
+import{n as e}from"./seitenspiel-Dpniy3AH.js";export{e as SEITENSPIEL};
