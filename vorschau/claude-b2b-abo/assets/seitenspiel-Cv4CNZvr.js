@@ -1,0 +1,1 @@
+import{n as e}from"./seitenspiel-Cig2ZML3.js";export{e as SEITENSPIEL};

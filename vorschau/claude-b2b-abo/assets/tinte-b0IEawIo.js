@@ -1,0 +1,1 @@
+import{d as e}from"./tinte-05Wf9M04.js";export{e as tinteSofort};
