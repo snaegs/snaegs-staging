@@ -35,6 +35,7 @@ import { entstehung } from "./entstehung.js";
 import { ton } from "./klang.js";
 import { marke, markiere } from "../../src/klecks/leitmotiv.js";
 import { founderAktiv, founderRest } from "../founder.js";
+import { belebeBoxen } from "../status/boxen.js";
 import { challengeHandy } from "../v2/challenge/handy.js";
 import { introGewuenscht, klaegsIntro } from "./klaegs-intro.js";
 
@@ -677,7 +678,8 @@ STRICH.then((B) => {
 
 /* ── Founder-Aktion, Kern beim Eintritt: Klägs tippt die doppelte erste Reward Box an und funkelt (31.12.2026, Chris: „Mehr
    box, weniger badge“; vorher zeichnete er hier das Founder-Abzeichen). Nach der Aktion ist die Box verborgen. ── */
-const founderBox = founderAktiv() ? $("[data-st-founder-box] img") : null;
+const founderBox = founderAktiv() ? $("[data-st-founder-box] [data-rb]") : null;
+if (founderBox) belebeBoxen(founderBox.parentElement, { halt: s.halt, onTipp: (box) => E.antwort(box, { gefuehl: "vorfreude", ersatz: "aufgeregt", bezug: "blick" }) }); // site/status/boxen.js
 if (founderBox) E.kern("founder", founderBox, { gefuehl: "funkeln", ersatz: "stolz", bezug: "tippen", dauer: 1200 });
 
 /* ── Founder-Aktion: Countdown bis einschließlich 15.01.2027 (Berlin, site/founder.js), danach verschwinden Zähler und
@@ -694,7 +696,7 @@ for (const k of $$("[data-st-weg]")) s.tippbar(k, { art: "knopf" });
 const folgeLief = () => (window.__ctaBoost?.protokoll ?? []).some((e) => e.was === "start" && /folge/.test(String(e.art ?? "")));
 if (tageEl && !tageEl.hidden) E.nachspiel("founder", tageEl, { gefuehl: "daumen-druecken", ersatz: "vorfreude", bezug: "blick", dauer: 1200 }, { wenn: () => !folgeLief(), sitzung: "start-tage" });
 
-/* ── Punkte: die größte Reward Box als Bild (31.12.2026, site/status; vorher eine 3D-Box mit gezeichneten Waren) ── */
+/* ── Punkte: die vier Reward Boxen als Bild (31.12.2026, site/status/boxen; vorher eine 3D-Box mit gezeichneten Waren) ── */
 const rewardEl = $("[data-st-reward]");
 
 /* FB1-D 11.11.: „Dein eigener Bereich“ (Handy mit App-Schirm in #punkte) steuert /snaegs-staging/vorschau/claude-site-status/site/v2/bereich/bereich.js, eigenes
