@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="de" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<title>Voranmeldung angekommen, du bist dabei</title>
+<!--VORSCHAU
+  Mail Voranmeldung SNÄGS Testerclub (23.11.2026). Vorschau-Fassung für Staging: Bilder und Schrift relativ.
+  Versand: node werkzeug/mail/versandfertig.mjs schreibt dist-mail/voranmeldung.html (absolute Basis www.snaegs.de, ohne diesen Block).
+  Texte 1:1 aus docs/konzepte/mail-voranmeldung/inhalt.md (Variante A: kein schwarzer Knopf). Platzhalter: {{vorname}}.
+  03.12.2026 (Chris: „ALLES ZU FREUNDE EMPFEHLEN MUSS ÜBERALL RAUS“): Eintrag „Bis zu 125 Punkte für Freunde“ gestrichen;
+  „Abzeichen und Avatar“ steht dafür als zwei Einträge im 2 × 2 (wie Startseite und Wiki).
+  21.12.2026 (Christian Scholz, Daily-Challenge-Briefing §2 und §15): Founder-Aktion bis 15.01.2027, Start Ende Januar 2027,
+  Daily Challenge statt Game Arena. Dieselben Texte stehen in snaegs-website/server/vorlagen/willkommen.html und .txt.
+  Bau: fluid bis 600 px (Handy zuerst), Tabellen role=presentation, Inline-Styles, Spalten als Hybrid (inline-block +
+  Outlook-Geistertabelle, stapeln auch ohne Media Query); <style> nur für Handy-Feinheiten, Dark Mode, Programm-Eigenheiten.
+VORSCHAU-->
+<!--[if mso]>
+<noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+<style>table, td, div, p, a, span, h1, h2 { font-family: Arial, Helvetica, sans-serif !important; }</style>
+<![endif]-->
+<style>
+  /* Grundlage und Handy (Gmail, Apple, Outlook.com, GMX/Web.de) */
+  body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+  table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+  img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+  @media screen and (max-width: 480px) {
+    .m-rand { padding-left: 20px !important; padding-right: 20px !important; }
+    .m-innen { padding-left: 18px !important; padding-right: 18px !important; }
+    .m-h1 { font-size: 36px !important; line-height: 40px !important; }
+    .m-h2 { font-size: 24px !important; line-height: 29px !important; }
+    .m-zahl { font-size: 64px !important; line-height: 62px !important; }
+    .m-klaegs { width: 80px !important; height: auto !important; }
+    .m-haufen { width: 100px !important; height: auto !important; }
+    .m-spalte { max-width: 100% !important; }
+  }
+</style>
+<style>
+  /* Dark Mode: Apple Mail (iOS/macOS), Outlook macOS/iOS, Thunderbird, Samsung; Gmail-App und Outlook Windows kehren selbst um */
+  :root { color-scheme: light dark; supported-color-schemes: light dark; }
+  @media (prefers-color-scheme: dark) {
+    .d-grund { background-color: #151812 !important; }
+    .d-karte { background-color: #151812 !important; border-color: #f7f6f2 !important; }
+    .d-band { background-color: #191d16 !important; border-color: #3a3d37 !important; }
+    .d-nacht { background-color: #191d16 !important; border-color: #3a3d37 !important; }
+    .d-text { color: #f7f6f2 !important; }
+    .d-neben { color: #aaaaa6 !important; }
+    .d-linie { border-color: #3a3d37 !important; }
+    .d-strich { border-color: #f7f6f2 !important; }
+    .d-faden { border-color: #55534a !important; }
+    .d-link { color: #f7f6f2 !important; }
+  }
+</style>
+<style>
+  /* Outlook.com / Outlook Web im Dark Mode */
+  [data-ogsc] .d-text { color: #f7f6f2 !important; }
+  [data-ogsc] .d-neben { color: #aaaaa6 !important; }
+  [data-ogsc] .d-link { color: #f7f6f2 !important; }
+  [data-ogsb] .d-grund, [data-ogsb] .d-karte { background-color: #151812 !important; }
+  [data-ogsb] .d-band, [data-ogsb] .d-nacht { background-color: #191d16 !important; }
+</style>
+<style>
+  /* Links, die Apple und Gmail selbst setzen (Datum, Adresse), nicht einfärben */
+  a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+  u + #body a { color: inherit; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; }
+  #MessageViewBody a { color: inherit; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; }
+</style>
+<style>
+  /* Markenschrift, wo das Programm Webfonts lädt (Apple Mail, iOS Mail); sonst Systemschrift */
+  @font-face { font-family: "TikTok Sans"; font-style: normal; font-weight: 300 900; font-display: swap; src: url("../../fonts/tiktok-sans-latin-var.woff2") format("woff2"); }
+</style>
+</head>
+<body id="body" class="d-grund" style="margin:0; padding:0; width:100%; background-color:#f7f6f2; word-spacing:normal;">
+
+<!-- PREHEADER (unsichtbar, steht in der Postfach-Liste neben dem Betreff) -->
+<div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden; mso-hide:all;">Deine 150 Early-Bird-Punkte sind gesichert. Bis Ende Januar musst du nichts tun.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="d-grund" style="width:100%; background-color:#f7f6f2;" bgcolor="#f7f6f2">
+<tr>
+<td align="center" style="padding:0;">
+<!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td width="600"><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; max-width:600px; margin:0 auto;">
+
+  <!-- Kopf: Wortmarke -->
+  <tr>
+    <td class="m-rand" style="padding:28px 32px 0 32px;" align="left">
+      <a href="https://www.snaegs.de/site/index.html" target="_blank" style="text-decoration:none;"><img src="./snaegs-logo.png" width="140" height="39" alt="SNÄGS" style="display:block; width:140px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:30px; font-weight:bold; color:#191d16;"></a>
+    </td>
+  </tr>
+
+  <!-- B1 Bestätigung -->
+  <tr>
+    <td class="m-rand" style="padding:30px 32px 0 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td valign="bottom" style="padding:0;">
+            <h1 class="m-h1 d-text" style="margin:0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:44px; line-height:48px; font-weight:800; letter-spacing:-0.6px; mso-line-height-rule:exactly; color:#191d16;">Du bist dabei, {{vorname}}.</h1>
+          </td>
+          <td width="96" valign="bottom" align="right" style="padding:0 0 2px 10px; width:96px;">
+            <img src="./klaegs-winkt.png" width="96" height="100" alt="Klägs winkt dir zu" class="m-klaegs" style="display:block; width:96px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:16px; color:#6b6a66;">
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="m-rand d-text" style="padding:16px 32px 0 32px; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:18px; line-height:27px; color:#191d16;">
+      Deine Voranmeldung zum SNÄGS Testerclub ist angekommen. Damit bist du Founder und startest Ende Januar 2027 mit 150&nbsp;Early-Bird-Punkten.
+    </td>
+  </tr>
+
+  <!-- B2 Punkte gesichert -->
+  <tr>
+    <td class="m-rand" style="padding:40px 32px 0 32px;">
+      <h2 class="m-h2 d-text" style="margin:0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:27px; line-height:32px; font-weight:800; letter-spacing:-0.3px; color:#191d16;">Deine 150 Punkte sind gesichert.</h2>
+    </td>
+  </tr>
+  <tr>
+    <td class="m-rand" style="padding:18px 32px 0 32px;">
+      <!-- Karte: Kontoauszug wie auf der Danke-Seite (Anmeldung.jsx), Zahlen als Text -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="d-karte" style="width:100%; background-color:#fbfaf7; border:2px solid #191d16; border-radius:18px; border-collapse:separate;" bgcolor="#fbfaf7">
+        <tr>
+          <td class="m-innen" style="padding:20px 22px 0 22px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="38" valign="middle" style="width:38px; padding:0;"><img src="./muenze.png" width="28" height="29" alt="SNÄGS-Münze" style="display:block; width:28px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#6b6a66;"></td>
+                <td valign="middle" class="d-text" style="padding:0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:22px; font-weight:700; color:#191d16;">Deine <span style="white-space:nowrap;">Early-Bird-Punkte</span></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="m-innen" style="padding:16px 22px 0 22px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:22px;">
+              <tr>
+                <td class="d-text d-linie" style="padding:11px 0; border-top:1px solid #c6c6c2; color:#191d16;">Quick-Check, 8&nbsp;Antworten</td>
+                <td class="d-text d-linie" align="right" style="padding:11px 0 11px 12px; border-top:1px solid #c6c6c2; color:#191d16; font-weight:700; white-space:nowrap;">+80</td>
+              </tr>
+              <tr>
+                <td class="d-text d-linie" style="padding:11px 0; border-top:1px solid #c6c6c2; color:#191d16;">Halbzeit- und Komplett-Bonus</td>
+                <td class="d-text d-linie" align="right" style="padding:11px 0 11px 12px; border-top:1px solid #c6c6c2; color:#191d16; font-weight:700; white-space:nowrap;">+20</td>
+              </tr>
+              <tr>
+                <td class="d-text d-linie" style="padding:11px 0; border-top:1px solid #c6c6c2; color:#191d16;">Voranmeldung als Founder</td>
+                <td class="d-text d-linie" align="right" style="padding:11px 0 11px 12px; border-top:1px solid #c6c6c2; color:#191d16; font-weight:700; white-space:nowrap;">+50</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="m-innen" style="padding:0 22px 18px 22px;">
+            <!-- Summenzeile: die große Zahl ist die 150 -->
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td valign="bottom" class="d-strich" style="padding:14px 0 0 0; border-top:2px solid #191d16;">
+                  <img src="./muenzhaufen.png" width="112" height="67" alt="" class="m-haufen" style="display:block; width:112px; height:auto; border:0;">
+                  <p class="d-text" style="margin:6px 0 0 0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:22px; font-weight:800; color:#191d16;"><span style="white-space:nowrap;">Early-Bird-Punkte</span></p>
+                </td>
+                <td valign="bottom" align="right" class="d-strich" style="padding:14px 0 0 12px; border-top:2px solid #191d16;">
+                  <!-- Stempel „Gesichert“ an der Summe -->
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="right">
+                    <tr>
+                      <td align="right" style="padding:0 0 8px 0;">
+                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="right" class="d-strich" style="border:2px solid #191d16; border-radius:999px; border-collapse:separate;">
+                          <tr>
+                            <td valign="middle" style="padding:4px 5px 4px 9px;"><img src="./haken.png" width="22" height="18" alt="" style="display:block; width:22px; height:auto; border:0;"></td>
+                            <td valign="middle" class="d-text" style="padding:4px 12px 4px 0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:800; color:#191d16; white-space:nowrap;">Gesichert</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="right" style="padding:0;">
+                        <p class="m-zahl d-text" style="margin:0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:80px; line-height:76px; font-weight:800; letter-spacing:-2.5px; mso-line-height-rule:exactly; color:#191d16; white-space:nowrap;">150</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="m-innen d-band d-neben" style="padding:12px 22px 13px 22px; background-color:#ecebe5; border-top:1px solid #ecebe5; border-radius:0 0 16px 16px; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:20px; color:#55534a;" bgcolor="#ecebe5">
+            Gutschrift mit deiner ersten Anmeldung in der SNÄGS-App
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="m-rand d-text" style="padding:18px 32px 0 32px; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:24px; color:#191d16;">
+      Die Punkte hängen an dieser E-Mail-Adresse. Meldest du dich ab Ende Januar mit ihr in der SNÄGS-App an, schreiben wir sie deinem SNÄGS-Punktekonto gut. Bis dahin musst du nichts tun.
+    </td>
+  </tr>
+
+  <!-- B3 Timeline: Kästchen wie die Ä-Punkte der Wortmarke, Station 1 abgehakt -->
+  <tr>
+    <td class="m-rand" style="padding:48px 32px 0 32px;">
+      <h2 class="m-h2 d-text" style="margin:0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:27px; line-height:32px; font-weight:800; letter-spacing:-0.3px; color:#191d16;">So geht es weiter</h2>
+    </td>
+  </tr>
+  <tr>
+    <td class="m-rand" style="padding:22px 32px 0 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+        <!-- 1 Heute (erledigt) -->
+        <tr>
+          <td colspan="2" width="44" valign="top" align="center" style="width:44px; padding:0;"><img src="./checkbox-haken.png" width="36" height="35" alt="✓" style="display:block; width:36px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:22px; line-height:28px; font-weight:bold; color:#191d16;"></td>
+          <td valign="top" style="padding:0 0 0 14px;">
+            <p class="d-neben" style="margin:0; font-size:14px; line-height:18px; font-weight:700; color:#55534a;">Heute</p>
+            <p class="d-text" style="margin:1px 0 0 0; font-size:18px; line-height:23px; font-weight:800; color:#191d16;">Du bist Founder</p>
+          </td>
+        </tr>
+        <tr>
+          <td width="21" style="width:21px; padding:0; font-size:0; line-height:0;">&nbsp;</td>
+          <td width="23" class="d-strich" style="width:23px; padding:0; border-left:2px solid #191d16; font-size:0; line-height:0;">&nbsp;</td>
+          <td class="d-neben" style="padding:4px 0 24px 14px; font-size:16px; line-height:23px; color:#55534a;">Voranmeldung angekommen, 150&nbsp;Punkte gesichert.</td>
+        </tr>
+        <!-- 2 Founder-Aktion endet -->
+        <tr>
+          <td colspan="2" width="44" valign="top" align="center" style="width:44px; padding:0;"><img src="./checkbox.png" width="36" height="36" alt="" style="display:block; width:36px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:0 0 0 14px;">
+            <p class="d-neben" style="margin:0; font-size:14px; line-height:18px; font-weight:700; color:#55534a;">15.01.2027</p>
+            <p class="d-text" style="margin:1px 0 0 0; font-size:18px; line-height:23px; font-weight:800; color:#191d16;">Founder-Aktion endet</p>
+          </td>
+        </tr>
+        <tr>
+          <td width="21" style="width:21px; padding:0; font-size:0; line-height:0;">&nbsp;</td>
+          <td width="23" class="d-faden" style="width:23px; padding:0; border-left:2px solid #c6c6c2; font-size:0; line-height:0;">&nbsp;</td>
+          <td class="d-neben" style="padding:4px 0 24px 14px; font-size:16px; line-height:23px; color:#55534a;">Danach vergeben wir keine Founder-Vorteile mehr.</td>
+        </tr>
+        <!-- 3 Mail mit allen Schritten -->
+        <tr>
+          <td colspan="2" width="44" valign="top" align="center" style="width:44px; padding:0;"><img src="./checkbox.png" width="36" height="36" alt="" style="display:block; width:36px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:0 0 0 14px;">
+            <p class="d-neben" style="margin:0; font-size:14px; line-height:18px; font-weight:700; color:#55534a;">Ende Januar 2027</p>
+            <p class="d-text" style="margin:1px 0 0 0; font-size:18px; line-height:23px; font-weight:800; color:#191d16;">Mail mit allen Schritten</p>
+          </td>
+        </tr>
+        <tr>
+          <td width="21" style="width:21px; padding:0; font-size:0; line-height:0;">&nbsp;</td>
+          <td width="23" class="d-faden" style="width:23px; padding:0; border-left:2px solid #c6c6c2; font-size:0; line-height:0;">&nbsp;</td>
+          <td class="d-neben" style="padding:4px 0 24px 14px; font-size:16px; line-height:23px; color:#55534a;">Kurz vor dem Start, an diese Adresse.</td>
+        </tr>
+        <!-- 4 App startet -->
+        <tr>
+          <td colspan="2" width="44" valign="top" align="center" style="width:44px; padding:0;"><img src="./checkbox.png" width="36" height="36" alt="" style="display:block; width:36px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:0 0 0 14px;">
+            <p class="d-neben" style="margin:0; font-size:14px; line-height:18px; font-weight:700; color:#55534a;">Ende Januar 2027</p>
+            <p class="d-text" style="margin:1px 0 0 0; font-size:18px; line-height:23px; font-weight:800; color:#191d16;">SNÄGS-App startet</p>
+          </td>
+        </tr>
+        <tr>
+          <td width="21" style="width:21px; padding:0; font-size:0; line-height:0;">&nbsp;</td>
+          <td width="23" style="width:23px; padding:0; font-size:0; line-height:0;">&nbsp;</td>
+          <td class="d-neben" style="padding:4px 0 0 14px; font-size:16px; line-height:23px; color:#55534a;">Mit deiner ersten Anmeldung bekommst du Punkte, Abzeichen und Avatar.</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- B4 Was dich als Founder erwartet -->
+  <tr>
+    <td class="m-rand" style="padding:48px 32px 0 32px;">
+      <h2 class="m-h2 d-text" style="margin:0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:27px; line-height:32px; font-weight:800; letter-spacing:-0.3px; color:#191d16;">Was dich als Founder erwartet</h2>
+    </td>
+  </tr>
+  <tr>
+    <td class="m-rand" style="padding:6px 32px 0 32px; font-size:0; line-height:0;">
+      <!-- zwei Spalten ab 536 px Inhaltsbreite, darunter gestapelt (ohne Media Query) -->
+      <!--[if mso]><table role="presentation" width="536" cellpadding="0" cellspacing="0" border="0"><tr><td width="268" valign="top"><![endif]-->
+      <div class="m-spalte" style="display:inline-block; width:100%; max-width:268px; vertical-align:top;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;"><tr>
+          <td width="56" valign="top" style="width:56px; padding:18px 0 0 0;"><img src="./founder-abzeichen.png" width="48" height="45" alt="" style="display:block; width:48px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:20px 14px 0 10px;">
+            <p class="d-text" style="margin:0; font-size:16px; line-height:21px; font-weight:800; color:#191d16;">Founder-Abzeichen</p>
+            <p class="d-neben" style="margin:3px 0 0 0; font-size:15px; line-height:21px; color:#55534a;">Nur für Founder, dauerhaft in deinem Profil.</p>
+          </td>
+        </tr></table>
+      </div>
+      <!--[if mso]></td><td width="268" valign="top"><![endif]-->
+      <div class="m-spalte" style="display:inline-block; width:100%; max-width:268px; vertical-align:top;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;"><tr>
+          <td width="56" valign="top" style="width:56px; padding:18px 0 0 0;"><img src="./founder-avatar.png" width="48" height="50" alt="" style="display:block; width:48px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:20px 0 0 10px;">
+            <p class="d-text" style="margin:0; font-size:16px; line-height:21px; font-weight:800; color:#191d16;">Founder-Avatar</p>
+            <p class="d-neben" style="margin:3px 0 0 0; font-size:15px; line-height:21px; color:#55534a;">Limitiert, nach dem 15.01.2027 vergeben wir ihn nicht mehr.</p>
+          </td>
+        </tr></table>
+      </div>
+      <!--[if mso]></td></tr><tr><td width="268" valign="top"><![endif]-->
+      <div class="m-spalte" style="display:inline-block; width:100%; max-width:268px; vertical-align:top;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;"><tr>
+          <td width="56" valign="top" style="width:56px; padding:18px 0 0 0;"><img src="./paket-offen.png" width="48" height="45" alt="" style="display:block; width:48px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:20px 14px 0 10px;">
+            <p class="d-text" style="margin:0; font-size:16px; line-height:21px; font-weight:800; color:#191d16;">Erste Reward Box doppelt</p>
+            <p class="d-neben" style="margin:3px 0 0 0; font-size:15px; line-height:21px; color:#55534a;">Markenprodukte für 40&nbsp;€ statt 20&nbsp;€ UVP, Versand kostenlos.</p>
+          </td>
+        </tr></table>
+      </div>
+      <!--[if mso]></td><td width="268" valign="top"><![endif]-->
+      <div class="m-spalte" style="display:inline-block; width:100%; max-width:268px; vertical-align:top;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;"><tr>
+          <td width="56" valign="top" style="width:56px; padding:18px 0 0 0;"><img src="./reward-box.png" width="48" height="48" alt="" style="display:block; width:48px; height:auto; border:0;"></td>
+          <td valign="top" style="padding:20px 0 0 10px;">
+            <p class="d-text" style="margin:0; font-size:16px; line-height:21px; font-weight:800; color:#191d16;">10 × 100&nbsp;€ Reward Boxen zu gewinnen</p>
+            <p class="d-neben" style="margin:3px 0 0 0; font-size:15px; line-height:21px; color:#55534a;">Dein Los ist drin, wir ziehen im Januar 2027.</p>
+          </td>
+        </tr></table>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+  </tr>
+  <tr>
+    <td class="m-rand" style="padding:24px 32px 0 32px; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:24px;">
+      <a href="https://www.snaegs.de/site/wiki.html#/punktekonto" target="_blank" class="d-link" style="color:#191d16; font-weight:700; text-decoration:underline; text-underline-offset:3px;">Alle Details zu Punkten</a>
+    </td>
+  </tr>
+
+  <!-- B5 Nächste Mail im Januar -->
+  <tr>
+    <td class="m-rand" style="padding:44px 32px 0 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="d-nacht" style="width:100%; background-color:#151812; border:1px solid #151812; border-radius:18px; border-collapse:separate;" bgcolor="#151812">
+        <tr>
+          <td class="m-innen" style="padding:24px 24px 26px 24px; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <img src="./stempel-januar.png" width="80" height="30" alt="" style="display:block; width:80px; height:auto; border:0;">
+            <h2 style="margin:16px 0 0 0; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:22px; line-height:28px; font-weight:800; color:#f7f6f2;">Die nächste Mail kommt Ende Januar</h2>
+            <p style="margin:8px 0 0 0; font-size:16px; line-height:24px; color:#f7f6f2;">Bevor der SNÄGS Testerclub Ende Januar 2027 startet, bekommst du noch eine Mail von uns. Darin steht jeder Schritt, mit dem du die Punkte von heute direkt nutzt.</p>
+            <p style="margin:12px 0 0 0; font-size:14px; line-height:21px; color:#aaaaa6;">Ab dann sammelst du Punkte im Testerclub und mit der Daily Challenge, zusammen bis zu 35 am Tag.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Gruß -->
+  <tr>
+    <td class="m-rand d-text" style="padding:32px 32px 0 32px; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:25px; color:#191d16;">
+      Bis Ende Januar<br>Dein SNÄGS-Team
+    </td>
+  </tr>
+
+  <!-- FUSS -->
+  <tr>
+    <td class="m-rand" style="padding:40px 32px 44px 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td class="d-neben d-linie" style="padding:20px 0 0 0; border-top:1px solid #c6c6c2; font-family:'TikTok Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#6b6a66;">
+          <p style="margin:0;">Du bekommst diese Mail, weil du dich auf unserer Website zum SNÄGS Testerclub vorangemeldet hast. Warst du das nicht? Antworte einfach auf diese Mail, dann löschen wir die Anmeldung.</p>
+          <p style="margin:10px 0 0 0;">Die Mail zum Start bekommst du, weil du das Häkchen dafür gesetzt hast. Möchtest du sie doch nicht, genügt eine kurze Nachricht: <a href="mailto:testerclub@snaegs.de?subject=Start-Mail%20abbestellen" class="d-link" style="color:#191d16; text-decoration:underline;">Start-Mail abbestellen</a></p>
+          <p style="margin:10px 0 0 0;">SNÄGS ist eine Marke der Prime Fusion B.V. · Lindenstraat 3 · 6291 AE Vaals · Niederlande · vertreten durch Christian Scholz, Geschäftsführer · KvK 97395196</p>
+          <p style="margin:14px 0 0 0;"><a href="https://www.snaegs.de/site/index.html" target="_blank" class="d-link" style="color:#191d16; text-decoration:underline;">snaegs.de</a> · <a href="https://www.snaegs.de/recht/impressum.html" target="_blank" class="d-link" style="color:#191d16; text-decoration:underline;">Impressum</a> · <a href="https://www.snaegs.de/recht/datenschutz.html" target="_blank" class="d-link" style="color:#191d16; text-decoration:underline;">Datenschutz</a> · <a href="https://www.snaegs.de/recht/teilnahmebedingungen.html#founder-aktion" target="_blank" class="d-link" style="color:#191d16; text-decoration:underline;">Teilnahmebedingungen</a></p>
+        </td>
+      </tr></table>
+    </td>
+  </tr>
+
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</body>
+</html>

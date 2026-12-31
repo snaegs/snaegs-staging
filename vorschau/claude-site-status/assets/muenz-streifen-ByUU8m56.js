@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-site-status/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};
