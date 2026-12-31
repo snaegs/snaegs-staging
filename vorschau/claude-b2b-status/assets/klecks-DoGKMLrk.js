@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./klecks-G4slYoSX.js";export{n as Klecks,e as ROLLEN,t as rolleR};
