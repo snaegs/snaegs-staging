@@ -14,13 +14,13 @@ pdf: https://snägs.de/presse/snaegs-pressemitteilung-aus-frugends-wird-snaegs.p
 
 **Prime Fusion B.V. richtet ihr Geschäftsmodell neu aus. Mit SNÄGS entsteht eine Plattform, auf der Menschen kostenlos Produkte entdecken, Marken kennenlernen und spielen können.**
 
-Aktualisiert am 31.12.2026: Die Game Arena heißt jetzt Daily Challenge und bringt jeden Tag vier neue Challenges, die jedes Mitglied für sich spielt. Dazu kommen Brand Challenges der Markenpartner. Mit ihren Punkten erreichen Mitglieder jetzt Stufen von Bronze bis Legende und bekommen dafür garantierte Reward-Boxen. Die SNÄGS-App startet Ende Januar 2027, die Founder-Aktion läuft bis einschließlich 15.01.2027.
+Aktualisiert am 31.12.2026: Die Daily Challenge bringt jeden Tag vier neue Challenges, die jedes Mitglied für sich spielt. Dazu kommen Brand Challenges der Markenpartner. Mit ihren Punkten erreichen Mitglieder jetzt Stufen von Bronze bis Legende und bekommen dafür garantierte Reward Boxen. Die SNÄGS-App startet Ende Januar 2027, die Founder-Aktion läuft bis einschließlich 15.01.2027.
 
 Vaals, 16. November 2026 – Aus FRUGENDS wird SNÄGS. Die Prime Fusion B.V. stellt ihre bisherige Marke ein und startet mit einem neuen Konzept. Unter dem Claim „Where Brands Meet Friends“ verbindet SNÄGS künftig zwei Bereiche auf einer gemeinsamen Plattform: einen Testerclub für Produkttests und Markeninteraktionen sowie die Daily Challenge mit täglich wechselnden, kostenlosen Challenges.
 
 ## Zwei Bereiche, eine Plattform
 
-Im Testerclub entdecken Mitglieder Produkte verschiedener Marken, beantworten Fragen und können sich für Produkttests bewerben. Mit beantworteten Fragen sammeln sie Punkte und erreichen neue Mitgliedsstufen. Von Bronze bis Legende gehört zu jeder Stufe einmalig eine garantierte Reward-Box mit Produkten der Markenpartner.
+Im Testerclub entdecken Mitglieder Produkte verschiedener Marken, beantworten Fragen und können sich für Produkttests bewerben. Mit beantworteten Fragen sammeln sie Punkte und erreichen neue Mitgliedsstufen. Von Bronze bis Legende gehört zu jeder Stufe einmalig eine garantierte Reward Box mit Produkten der Markenpartner.
 
 In der Daily Challenge warten jeden Tag vier wechselnde Challenges: kurze Minispiele und Rätsel mit integrierten Produktfragen. Jedes Mitglied spielt für sich, im eigenen Tempo und ohne feste Spieltermine, und sammelt dabei Punkte für seinen Mitgliedsstatus und die wöchentliche Verlosung. Zusätzliche Brand Challenges der Markenpartner bringen Brand Stars für eigene Markenverlosungen. Beide Bereiche sind über ein gemeinsames Benutzerkonto miteinander verbunden.
 
@@ -63,7 +63,7 @@ Vorregistrierung: https://snägs.de/vorregistrierung
 
 SNÄGS ist eine Marke der Prime Fusion B.V. mit Sitz in Vaals, Niederlande.
 
-Die digitale Plattform verbindet Produkttests, Markeninteraktionen und Gaming in einem gemeinsamen Konzept. Im Testerclub entdecken Mitglieder Produkte, beantworten Markenfragen und sammeln Punkte für ihren Mitgliedsstatus und garantierte Reward-Boxen. In der Daily Challenge warten jeden Tag vier wechselnde Challenges mit integrierten Produktfragen, dazu kommen Brand Challenges der Markenpartner mit eigenen Markenverlosungen.
+Die digitale Plattform verbindet Produkttests, Markeninteraktionen und Gaming in einem gemeinsamen Konzept. Im Testerclub entdecken Mitglieder Produkte, beantworten Markenfragen und sammeln Punkte für ihren Mitgliedsstatus und garantierte Reward Boxen. In der Daily Challenge warten jeden Tag vier wechselnde Challenges mit integrierten Produktfragen, dazu kommen Brand Challenges der Markenpartner mit eigenen Markenverlosungen.
 
 Die Teilnahme ist für Mitglieder ab 18 Jahren kostenlos.
 

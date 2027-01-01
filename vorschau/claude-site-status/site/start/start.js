@@ -37,6 +37,7 @@ import { marke, markiere } from "../../src/klecks/leitmotiv.js";
 import { founderAktiv, founderRest } from "../founder.js";
 import { belebeBoxen } from "../status/boxen.js";
 import { challengeHandy } from "../v2/challenge/handy.js";
+import { kachel } from "../v2/challenge/schirme.js";
 import { introGewuenscht, klaegsIntro } from "./klaegs-intro.js";
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -626,7 +627,8 @@ async function motive(wurzel) {
 }
 for (const id of ["#founder", "#arena", "#punkte"]) imBild($(id), () => motive($(id)), { rand: "0px 0px 150% 0px" });
 
-/* ── „Play it“: die Daily Challenge im kleinen Handy (Christian Scholz, Daily-Challenge-Briefing 12/2026 §6) ── */
+/* ── „Play it“: die Daily Challenge im großen Handy, daneben die Bretter der drei anderen Challenges des Tages (Christian
+   Scholz, Daily-Challenge-Briefing 12/2026 §6; seit 01.01.2027 Briefing B2C §5: „Mechaniken … besser erkennbar“) ── */
 const arenaHandy = $("[data-st-arena-handy]");
 // 12.11. (Chris' iPad-Video: „Play it“ 5 s schwarz): Der Ausschnitt ist ein zweiter voller Teaser (eigener WebGL-Kontext,
 // rund 15 Leinwände); sein Aufbau blockierte am iPad den Hauptfaden genau beim Eintritt in die Sektion. Auf iPhone/iPad
@@ -640,6 +642,13 @@ if (arenaHandy) {
     console.warn("[start] Daily Challenge", e);
   }
 }
+// dieselben Spielbretter wie in „Jeden Tag etwas Neues“ auf der Seite Daily Challenge
+for (const host of $$("[data-st-brett]")) host.innerHTML = kachel(host.dataset.stBrett);
+STRICH.then((B) => {
+  if (!B?.zeichne) return;
+  for (const m of $$("[data-st-brett] [data-bereich-motiv]"))
+    auftritt(m, vorbau(() => B.zeichne(m, m.dataset.bereichMotiv, { groesse: (m.clientWidth || 40) * 0.94, art: "filz", ms: 900, start: false }), "Spielbrett"));
+});
 
 /* ── K1 16.11. (KONZEPT 5 Start #arena): Vorfreude aufs Game. Kern: squee (Ersatz aufgeregt) mit Blick aufs Handy;
    Nachspiel beim Verweilen: er stupst den Schloss-Hinweis an, ein kurzes „ups“ (zu bis Januar), dann zwinkert er ── */
@@ -900,8 +909,8 @@ async function dabeiAbhaken() {
       const r = $(".st-dabei__aufruf", dabei).getBoundingClientRect();
       return [Math.min(innerWidth - K.R - 10, r.right - K.R * 1.2), r.top - K.R + 3];
     };
-    // 08.11. (Chris): die beiden Haken (FB1 11.11.: „Jetzt kostenlos voranmelden“, „150 Early-Bird-Punkte sichern“, vorher
-    // „Alles kostenlos“, „Start im Januar 2027“) werden zuerst abgehakt (oben); das kleine „Ja!“ kommt
+    // 08.11. (Chris): die Haken (seit 01.01.2027 die sechs Vorteile, Briefing B2C §10) werden zuerst abgehakt (oben); das
+    // kleine „Ja!“ kommt
     // danach nur manchmal (Zufall), und zwar unter der Frage im freien Platz [data-st-ja], nie neben den Haken
     const jaPlatz = $("[data-st-ja]", dabei);
     if (jaPlatz && Math.random() < 0.5) {

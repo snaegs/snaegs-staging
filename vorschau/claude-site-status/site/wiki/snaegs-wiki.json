@@ -17,21 +17,111 @@
           "body": [
             {
               "t": "p",
-              "x": "Ist die Mitgliedschaft bei SNÄGS kostenlos?",
+              "x": "Ist SNÄGS wirklich kostenlos?",
               "frage": true
             },
             {
               "t": "p",
-              "x": "Ja. Die Registrierung und die Mitgliedschaft bei SNÄGS sind dauerhaft kostenlos. Teilnehmen können Personen ab 18 Jahren."
+              "x": "Ja. Die Mitgliedschaft bei SNÄGS ist vollständig kostenlos. Du zahlst weder Mitgliedsbeiträge noch Teilnahmegebühren. Auch der Versand deiner Reward Boxen, Winner Boxen und Produkttestprodukte ist kostenlos."
             },
             {
               "t": "p",
-              "x": "Gibt es eine begrenzte Anzahl an Mitgliedschaften?",
+              "x": "Muss ich etwas kaufen, um Punkte zu sammeln?",
               "frage": true
             },
             {
               "t": "p",
-              "x": "Nein. SNÄGS ist eine offene Verbrauchercommunity ohne festgelegte Mitgliederbegrenzung."
+              "x": "Nein. Du sammelst Punkte, indem du Produktfragen beantwortest und Daily Challenges meisterst. Ein Kauf ist dafür nicht erforderlich."
+            },
+            {
+              "t": "p",
+              "x": "Muss ich meine Reward Box gewinnen?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Sobald du die entsprechende Statusstufe erreichst, erhältst du deine garantierte Reward Box. Die wöchentlichen Winner Boxen und die Gewinne aus den Brand Challenges sind zusätzliche Gewinnmöglichkeiten."
+            },
+            {
+              "t": "p",
+              "x": "Welchen Warenwert haben die Reward Boxen?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Über die vier Statusstufen hinweg kannst du dir garantierte Reward Boxen im Gesamtwarenwert von 200 € sichern. Als Founder erhöht sich dieser Gesamtwarenwert auf 220 €, da du deine erste Reward Box im doppelten Warenwert erhältst."
+            },
+            {
+              "t": "p",
+              "x": "Was ist der Unterschied zwischen einer Reward Box und einer Winner Box?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Eine Reward Box erhältst du garantiert beim Erreichen der jeweiligen Statusstufe. Eine Winner Box kannst du bei unserer wöchentlichen Sonntagsverlosung gewinnen."
+            },
+            {
+              "t": "p",
+              "x": "Ist SNÄGS eine Gaming-App?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "SNÄGS verbindet kostenlose Produkttests, Verbraucherfeedback, spielerische Challenges und ein Belohnungssystem. Die Daily Challenges sind abwechslungsreiche Minispiele und kleine Aufgaben, mit denen du zusätzlich Punkte sammeln kannst."
+            },
+            {
+              "t": "p",
+              "x": "Ist die Anzahl der Mitglieder begrenzt?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Die Mitgliedschaft bei SNÄGS ist nicht auf eine bestimmte Mitgliederzahl begrenzt. Lediglich besondere Aktionen, wie unsere Founder-Aktion, können zeitlich begrenzt sein."
+            },
+            {
+              "t": "p",
+              "x": "Was passiert nach dem 15.01.2027?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Die Founder-Aktion endet. Eine kostenlose Mitgliedschaft bei SNÄGS ist weiterhin möglich, jedoch ohne die exklusiven Founder-Vorteile."
+            },
+            {
+              "t": "p",
+              "x": "Was sind Klägs-Avatare?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Klägs-Avatare sind digitale Charaktere, mit denen du dein persönliches SNÄGS-Profil individualisieren kannst. Mit jeder neuen Statusstufe schaltest du weitere exklusive Klägs-Editionen frei."
+            },
+            {
+              "t": "p",
+              "x": "Sind die Klägs-Avatare kostenlos?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Ja. Du schaltest die verschiedenen Klägs-Editionen durch deine Aktivität und das Erreichen neuer Statusstufen kostenlos frei."
+            },
+            {
+              "t": "p",
+              "x": "Wie bekomme ich den exklusiven Founder-Avatar?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Wenn du dich bis einschließlich 15.01.2027 kostenlos bei SNÄGS voranmeldest, erhältst du zum Launch den exklusiven Klägs-Founder-Avatar. Nach Ablauf der Founder-Aktion ist dieser Avatar nicht mehr erhältlich."
+            },
+            {
+              "t": "p",
+              "x": "Behalte ich meinen Founder-Avatar dauerhaft?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Ja. Dein Founder-Avatar bleibt dauerhaft verfügbar, unabhängig davon, welche Statusstufe du später erreichst. Auch dein exklusives Founder-Abzeichen bleibt erhalten."
             },
             {
               "t": "p",
@@ -49,7 +139,7 @@
             },
             {
               "t": "p",
-              "x": "Mit deinen Punkten erreichst du neue Mitgliedsstufen, schaltest exklusive Avatare frei und erhältst beim erstmaligen Erreichen bestimmter Stufen garantierte Reward Boxen. Außerdem kannst du dich durch deine wöchentliche Aktivität für unsere Reward-Verlosungen qualifizieren."
+              "x": "Mit deinen Punkten erreichst du neue Mitgliedsstufen, schaltest exklusive Klägs-Avatare frei und erhältst beim erstmaligen Erreichen bestimmter Stufen garantierte Reward Boxen. Außerdem kannst du dich durch deine wöchentliche Aktivität für unsere wöchentliche Sonntagsverlosung qualifizieren."
             },
             {
               "t": "p",
@@ -76,44 +166,17 @@
             },
             {
               "t": "p",
-              "x": "Wenn du dich bis zum 15. Januar 2027 vorregistrierst, erhältst du deine erste Reward Box mit dem doppelten Warenwert – 40 Euro statt 20 Euro.",
+              "x": "Wenn du dich bis einschließlich 15.01.2027 voranmeldest, erhältst du deine erste Reward Box mit dem doppelten Warenwert – 40 Euro statt 20 Euro.",
               "founder": true
             },
             {
               "t": "p",
-              "x": "Wer sich bis zum 15. Januar 2027 vorregistriert hat, erhält die erste Reward Box mit dem doppelten Warenwert: 40 Euro statt 20 Euro.",
+              "x": "Wer sich bis einschließlich 15.01.2027 vorangemeldet hat, erhält die erste Reward Box mit dem doppelten Warenwert: 40 Euro statt 20 Euro.",
               "founderNach": true
             },
             {
               "t": "p",
-              "x": "Welche Reward Boxen kann ich durch meinen Status erhalten?",
-              "frage": true
-            },
-            {
-              "t": "p",
-              "x": "Bei Bronze erhältst du eine Reward Box im Wert von 20 Euro, bei Silber im Wert von 30 Euro, bei Gold im Wert von 50 Euro und bei Legende im Wert von 100 Euro."
-            },
-            {
-              "t": "p",
-              "x": "Sind die Statusboxen garantiert?",
-              "frage": true
-            },
-            {
-              "t": "p",
-              "x": "Ja. Beim erstmaligen Erreichen der jeweiligen Statusstufe erhältst du die entsprechende garantierte Reward Box. Jede Statusbox wird einmalig vergeben."
-            },
-            {
-              "t": "p",
-              "x": "Muss ich für den Versand meiner Reward Box bezahlen?",
-              "frage": true
-            },
-            {
-              "t": "p",
-              "x": "Nein. Der Versand deiner SNÄGS Reward Box ist kostenlos."
-            },
-            {
-              "t": "p",
-              "x": "Verliere ich meine Punkte, wenn ich eine Statusbox erhalte?",
+              "x": "Verliere ich meine Punkte, wenn ich eine Reward Box erhalte?",
               "frage": true
             },
             {
@@ -122,21 +185,12 @@
             },
             {
               "t": "p",
-              "x": "Wie funktionieren die wöchentlichen Reward-Verlosungen?",
+              "x": "Wie funktioniert die wöchentliche Sonntagsverlosung?",
               "frage": true
             },
             {
               "t": "p",
               "x": "Durch deine Aktivität während der Woche kannst du dich für unsere Sonntagsverlosung qualifizieren. Dort hast du die Chance auf attraktive Winner Boxen und weitere Partnerpreise."
-            },
-            {
-              "t": "p",
-              "x": "Sind Gewinne bei der wöchentlichen Verlosung garantiert?",
-              "frage": true
-            },
-            {
-              "t": "p",
-              "x": "Nein. Die wöchentlichen Reward-Verlosungen bieten qualifizierten Mitgliedern eine Gewinnchance. Davon unabhängig sind die garantierten Reward Boxen beim erstmaligen Erreichen der jeweiligen Statusstufe."
             },
             {
               "t": "p",
@@ -155,15 +209,6 @@
             {
               "t": "p",
               "x": "Points Booster sind zeitlich begrenzte Sonderaktionen, bei denen du durch bestimmte Aktivitäten zusätzliche Punkte sammeln kannst."
-            },
-            {
-              "t": "p",
-              "x": "Wie erhalte ich neue Avatare?",
-              "frage": true
-            },
-            {
-              "t": "p",
-              "x": "Du erhältst bereits bei deiner Registrierung einen Starter-Avatar. Bei jeder weiteren erreichten Mitgliedsstufe schaltest du einen neuen exklusiven Status-Avatar frei."
             },
             {
               "t": "p",
@@ -199,7 +244,7 @@
             },
             {
               "t": "p",
-              "x": "Du erhältst deinen exklusiven Legenden-Avatar und deine einmalige Legenden-Reward-Box im Wert von 100 Euro. Anschließend kannst du weiterhin an Daily Challenges, Produkttests, Brand Challenges, wöchentlichen Verlosungen und exklusiven Partneraktionen teilnehmen."
+              "x": "Du erhältst deinen exklusiven Legenden-Avatar und deine einmalige Reward Box im Wert von 100 Euro. Anschließend kannst du weiterhin an Daily Challenges, Produkttests, Brand Challenges, wöchentlichen Verlosungen und exklusiven Partneraktionen teilnehmen."
             }
           ],
           "faq": true
@@ -242,7 +287,7 @@
             },
             {
               "t": "p",
-              "x": "Jeden Tag warten vier neue Challenges aus ständig wechselnden Games auf dich, zum Beispiel Snäg Memory oder Snäg Puzzle, dazu kurze Produktfragen. Du spielst für dich und wann es dir passt. Mitmachen ist kostenlos und ab 18, los geht's Ende Januar 2027."
+              "x": "Jeden Tag warten vier neue, abwechslungsreiche Challenges auf dich, zum Beispiel Snäg Memory oder Snäg Puzzle, dazu kurze Produktfragen. Du spielst für dich und wann es dir passt. Mitmachen ist kostenlos und ab 18, los geht's Ende Januar 2027."
             },
             {
               "t": "p",
@@ -323,11 +368,11 @@
       "n": 2,
       "title": "Founder-Aktion",
       "slug": "founder",
-      "subtitle": "Bis 15.01.2027 registrieren und Founder werden.",
+      "subtitle": "Bis einschließlich 15.01.2027 kostenlos Founder werden.",
       "icon": "",
       "motiv": "founder-abzeichen",
       "weiter": {
-        "text": "Jetzt Founder werden",
+        "text": "Jetzt kostenlos Founder werden",
         "href": "/snaegs-staging/vorschau/claude-site-status/vorregistrierung.html?von=wiki-founder"
       },
       "intro": [],
@@ -338,12 +383,12 @@
           "body": [
             {
               "t": "p",
-              "x": "Wer sich bis 15.01.2027 kostenlos registriert, ist Founder und bekommt:",
+              "x": "Wer sich bis einschließlich 15.01.2027 kostenlos voranmeldet, ist Founder und bekommt:",
               "founder": true
             },
             {
               "t": "p",
-              "x": "Wer sich bis 15.01.2027 registriert hat, ist Founder und bekommt:",
+              "x": "Wer sich bis einschließlich 15.01.2027 vorangemeldet hat, ist Founder und bekommt:",
               "founderNach": true
             },
             {
@@ -356,7 +401,7 @@
             },
             {
               "t": "li",
-              "x": "einen limitierten Founder-Avatar"
+              "x": "den limitierten Klägs-Founder-Avatar"
             },
             {
               "t": "li",
@@ -368,7 +413,7 @@
             },
             {
               "t": "p",
-              "x": "Den Versand der Reward Boxen übernehmen wir."
+              "x": "Mit den drei weiteren Status-Boxen kommst du als Founder auf Reward Boxen im Warenwert von 220 € statt 200 €. Den Versand übernehmen wir."
             }
           ],
           "lernen": "zahlen"
@@ -424,16 +469,20 @@
           "body": [
             {
               "t": "p",
-              "x": "Abzeichen und Founder-Avatar findest du ab Ende Januar in der SNÄGS-App in deinem Profil. Sie zeigen, dass du von Anfang an dabei bist, und haben keinen Punktewert."
+              "x": "Founder-Abzeichen und Klägs-Founder-Avatar findest du ab Ende Januar in der SNÄGS-App in deinem Profil. Sie zeigen, dass du von Anfang an dabei bist, und haben keinen Punktewert."
+            },
+            {
+              "t": "p",
+              "x": "Das Abzeichen ist unabhängig von deinem Avatar. Zeigst du lieber einen Status-Avatar, bleibst du am Abzeichen trotzdem als Founder erkennbar."
             }
           ]
         }
       ],
       "missing": [],
       "nachFounder": {
-        "subtitle": "Die Aktion lief bis 15.01.2027. Founder behalten alle Vorteile.",
+        "subtitle": "Die Aktion lief bis einschließlich 15.01.2027. Founder behalten alle Vorteile.",
         "weiter": {
-          "text": "Jetzt voranmelden",
+          "text": "Jetzt kostenlos voranmelden",
           "href": "/snaegs-staging/vorschau/claude-site-status/vorregistrierung.html?von=wiki-founder"
         }
       }
@@ -579,7 +628,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Jeden Tag warten vier neue Challenges aus ständig wechselnden Games auf dich, etwa Snäg Memory, Snäg Detektiv, Snäg Puzzle oder Snäg Suche. Kurze Produktfragen gehören dazu."
+              "x": "Jeden Tag warten vier neue, abwechslungsreiche Challenges auf dich, etwa Snäg Memory, Snäg Detektiv, Snäg Puzzle oder Snäg Suche. Kurze Produktfragen gehören dazu."
             },
             {
               "t": "p",
@@ -699,7 +748,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Deine Gesamtpunkte bestimmen deinen Status. Jede Stufe bringt dir einen eigenen Avatar, ab Bronze kommt jedes Mal eine garantierte Reward Box dazu."
+              "x": "Deine Gesamtpunkte bestimmen deinen Status. Jede Stufe bringt dir einen eigenen Klägs-Avatar, ab Bronze kommt jedes Mal eine garantierte Reward Box dazu."
             },
             {
               "t": "li",
@@ -1475,11 +1524,11 @@
           "body": [
             {
               "t": "p",
-              "x": "Mit der Registrierung bekommst du deinen Starter-Avatar. Bei Bronze, Silber, Gold und Legende schaltest du jeweils einen neuen frei."
+              "x": "Mit der Registrierung bekommst du den klassischen Klägs als Starter-Avatar. Bei Bronze, Silber, Gold und Legende schaltest du jeweils eine neue Klägs-Edition frei."
             },
             {
               "t": "p",
-              "x": "Avatare, die du freigeschaltet hast, bleiben dir. Kaufen musst du nichts."
+              "x": "Avatare, die du freigeschaltet hast, bleiben dir, und du entscheidest, welchen du zeigst. Kaufen musst du nichts."
             }
           ]
         },
@@ -1532,11 +1581,11 @@
       "n": 11,
       "title": "Registrierung & Start",
       "slug": "start",
-      "subtitle": "Jetzt voranmelden, Start Ende Januar 2027.",
+      "subtitle": "Jetzt kostenlos voranmelden, Start Ende Januar 2027.",
       "icon": "",
       "motiv": "muenze",
       "weiter": {
-        "text": "Jetzt voranmelden",
+        "text": "Jetzt kostenlos voranmelden",
         "href": "/snaegs-staging/vorschau/claude-site-status/vorregistrierung.html?von=wiki-start"
       },
       "intro": [],
@@ -1547,7 +1596,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Wer sich bis 15.01.2027 registriert, bekommt 150 Early-Bird-Punkte. Wir schreiben sie deinem SNÄGS-Punktekonto gut, sobald du nach dem Launch Ende Januar 2027 dein App-Konto aktivierst, spätestens bis 31.03.2027."
+              "x": "Wer sich bis einschließlich 15.01.2027 voranmeldet, bekommt 150 Early-Bird-Punkte. Wir schreiben sie deinem SNÄGS-Punktekonto gut, sobald du nach dem Launch Ende Januar 2027 dein App-Konto aktivierst, spätestens bis 31.03.2027."
             },
             {
               "t": "p",
@@ -1563,7 +1612,7 @@
           "body": [
             {
               "t": "p",
-              "x": "SNÄGS startet Ende Januar 2027. Mitmachen kannst du ab 18, alles ist kostenlos. SNÄGS ist eine offene Community ohne Mitgliederbegrenzung."
+              "x": "SNÄGS startet Ende Januar 2027. Mitmachen kannst du ab 18, alles ist kostenlos, ohne Mitgliedsbeiträge und ohne Kaufverpflichtung. SNÄGS ist eine offene Community ohne Mitgliederbegrenzung."
             }
           ]
         },
